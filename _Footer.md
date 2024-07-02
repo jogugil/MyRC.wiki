@@ -1,7 +1,7 @@
 ---
 
-**Sección:** [Nombre de la Sección]  
-**Página:** [Nombre de la Página]  
+**Sección:** MYRC ESN para el procesado de señales EEG  
+**Página:**  Introducción 
 **Autor:** José Javier Gutiérrez Gil  
 **Email de contacto:** jougil@gmail.com, jogugil@alumni.uv.es  
-**Fecha de creación:** [Fecha Actual]
+**Fecha de creación:** 02/06/2024
