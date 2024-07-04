@@ -17,12 +17,10 @@
      - [Filtro Notch](Filtro-Notch)
      - [Filtro Paso Banda](Filtro-Paso-Banda)
    - [Eliminación de Artefactos](Eliminación-de-Artefactos)
-     - [Técnicas de Eliminación](Técnicas-de-Eliminación)
      - [Tipos de Artefactos](Tipos-de-Artefactos)
-
-4. [Extracción de Características](Extracción-de-Características)
-   - [Métodos de Extracción](Métodos-de-Extracción)
-   - [Ejemplos y Aplicaciones](Ejemplos-y-Aplicaciones)
+     - [Técnicas de Eliminación](Técnicas-de-Eliminación)
+   - [Extracción de Características](Extracción-de-Características)
+   - [Módulos y funciones implementadas](Modulos-eeg-implementadas)
 
 5. [Reservoir Computing (RC)](Reservoir-Computing)
    - [Teoría de RC](Teoría-de-RC)
