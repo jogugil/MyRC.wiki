@@ -35,7 +35,7 @@ El proceso desarrollado para el uso de Reservoir Computing (RC) sobre los datos 
 
 - La matriz de similitud calculada permite identificar qué sujetos tienen patrones de actividad cerebral similares. Esta información es útil para entender cómo diferentes individuos pueden tener respuestas neuronales parecidas bajo ciertas condiciones experimentales o estímulos.
 
-### Agrupamientos de Sujetos
+### Agrupamientos de Sujetos                                                                       [Volver al Inicio](#párrafo-introductorio)
 
 - Al aplicar K-means a la matriz de similitud, se identifican subgrupos de sujetos con patrones de actividad cerebral similares. Esto puede ayudar a descubrir diferentes subtipos de respuestas neuronales en la población estudiada.
 
@@ -77,3 +77,4 @@ graph TD
     F --> G[Clusterización con K-means]
     G --> H[Interpretación de Resultados]
 
+[Volver al Inicio](#párrafo-introductorio)
