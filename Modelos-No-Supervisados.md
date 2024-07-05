@@ -61,23 +61,23 @@ También se han desarrollado otras funciones auxiliares con modelos de manifold 
 
 ### Usar Estados Neuronales de Reservoir Computing en vez de Matriz de Similitud
 
-    En lugar de calcular la matriz de similitud usando la distancia coseno entre los estados neuronales, podríamos directamente usar los estados neuronales obtenidos por Reservoir Computing para realizar la clusterización con K-means. Esto implica agrupar los sujetos según la similitud de sus estados internos generados por el modelo de Reservoir Computing, en lugar de basarse en la similitud calculada a partir de la distancia coseno entre pares de sujetos.
+En lugar de calcular la matriz de similitud usando la distancia coseno entre los estados neuronales, podríamos directamente usar los estados neuronales obtenidos por Reservoir Computing para realizar la clusterización con K-means. Esto implica agrupar los sujetos según la similitud de sus estados internos generados por el modelo de Reservoir Computing, en lugar de basarse en la similitud calculada a partir de la distancia coseno entre pares de sujetos.
 
-    - Razón: Los estados neuronales capturan directamente la representación interna de las dinámicas de las señales EEG procesadas por Reservoir Computing. Esto podría ofrecer una representación más precisa de las características neurofisiológicas subyacentes en comparación con la matriz de similitud basada en distancia coseno, que puede no capturar todas las complejidades de los datos neuronales.
+- Razón: Los estados neuronales capturan directamente la representación interna de las dinámicas de las señales EEG procesadas por Reservoir Computing. Esto podría ofrecer una representación más precisa de las características neurofisiológicas subyacentes en comparación con la matriz de similitud basada en distancia coseno, que puede no capturar todas las complejidades de los datos neuronales.
 
 #### Interpretación en Términos de Neurociencia
 
-    Similitud de Estados Neuronales: En este caso, los clusters obtenidos representan grupos de sujetos cuyos estados neuronales internos, generados por Reservoir Computing, son similares entre sí. Esta información permite identificar subgrupos con patrones neuronales internos comunes, indicando posibles correlaciones con características neurofisiológicas compartidas.
+Similitud de Estados Neuronales: En este caso, los clusters obtenidos representan grupos de sujetos cuyos estados neuronales internos, generados por Reservoir Computing, son similares entre sí. Esta información permite identificar subgrupos con patrones neuronales internos comunes, indicando posibles correlaciones con características neurofisiológicas compartidas.
 
-    Agrupamientos de Sujetos: Los clusters ahora no solo agrupan sujetos basados en similitud superficial (como en la matriz de similitud), sino que reflejan agrupaciones de sujetos con perfiles neuronales internos similares. Por ejemplo, podríamos descubrir que ciertos grupos de sujetos comparten patrones neuronales característicos durante ciertas actividades cognitivas, lo que podría implicar correlaciones más profundas con funciones cerebrales específicas.
+Agrupamientos de Sujetos: Los clusters ahora no solo agrupan sujetos basados en similitud superficial (como en la matriz de similitud), sino que reflejan agrupaciones de sujetos con perfiles neuronales internos similares. Por ejemplo, podríamos descubrir que ciertos grupos de sujetos comparten patrones neuronales característicos durante ciertas actividades cognitivas, lo que podría implicar correlaciones más profundas con funciones cerebrales específicas.
 
 #### Para implementar esta opción alternativa, adaptaríamos el flujo de trabajo de la siguiente manera:
 
-    - Obtención de Estados Neuronales: Utilizar Reservoir Computing para generar estados neuronales a partir de las señales EEG de cada sujeto.
+ - Obtención de Estados Neuronales: Utilizar Reservoir Computing para generar estados neuronales a partir de las señales EEG de cada sujeto.
 
-    - Clusterización con K-means: Aplicar K-means directamente a los estados neuronales obtenidos para agrupar a los sujetos en clusters basados en la similitud de sus perfiles neuronales internos.
+ - Clusterización con K-means: Aplicar K-means directamente a los estados neuronales obtenidos para agrupar a los sujetos en clusters basados en la similitud de sus perfiles neuronales internos.
 
-    - Evaluación: Evaluar los clusters obtenidos utilizando métricas de validación interna como el índice de silueta para asegurar la robustez y coherencia de los grupos identificados.
+ - Evaluación: Evaluar los clusters obtenidos utilizando métricas de validación interna como el índice de silueta para asegurar la robustez y coherencia de los grupos identificados.
 
 Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de las similitudes neuronales entre sujetos, sino que también podría proporcionar insights más profundos sobre las variaciones neurofisiológicas dentro de la población estudiada.
 
@@ -88,7 +88,7 @@ Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de
 
 - Validar los clusters te ayudará a asegurarte de que los grupos identificados son robustos y significativos.
 
-## Diagrama de Procesos en Formato Markdown [Volver al Inicio](#párrafo-introductorio)
+## Diagrama de Procesos No Supervisado [Volver al Inicio](#párrafo-introductorio)
 
 ```mermaid
 graph TD
