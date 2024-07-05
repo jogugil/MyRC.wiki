@@ -94,16 +94,6 @@ Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de
 graph TD
     A[Recolección de Señales EEG] --> B[Preprocesamiento]
     B --> C[Reservoir Computing]
-    C --> D[Obtención de Estados Neuronales]
-    D --> E[Cálculo de Distancia Coseno]
-    E --> F[Matriz de Similitud]
-    F --> G[Clusterización con K-means]
-    G --> H[Interpretación de Resultados]
-
-```mermaid
-graph TD
-    A[Recolección de Señales EEG] --> B[Preprocesamiento]
-    B --> C[Reservoir Computing]
     C --> D1[Obtención de Estados Neuronales]
     D1 --> E1[Clusterización con K-means usando Estados Neuronales]
     C --> D2[Cálculo de Distancia Coseno]
