@@ -29,7 +29,7 @@ El proceso desarrollado para el uso de Reservoir Computing (RC) sobre los datos 
 
 - El objetivo de K-means es dividir a los sujetos en K grupos (clusters) de tal manera que los sujetos dentro de cada grupo sean lo más similares posible entre sí en términos de sus estados neuronales.
 
-## Interpretación en Términos de Neurociencia
+## Interpretación en Términos de Neurociencia [Volver al Inicio](#párrafo-introductorio)
 
 ### Similitud de Estados Neuronales
 
@@ -41,9 +41,9 @@ El proceso desarrollado para el uso de Reservoir Computing (RC) sobre los datos 
 
 - Por ejemplo, podrías encontrar que ciertos grupos de sujetos tienen respuestas neuronales parecidas durante una tarea cognitiva específica, lo que podría indicar que estos sujetos comparten ciertas características neurofisiológicas o comportamentales.
 
-## Opciones y Razones
+## Opciones y Razones [Volver al Inicio](#párrafo-introductorio)
 
-### Usar Otros Métodos de Similaridad
+### Usar Otros Métodos de Similaridad 
 
 - Podrías considerar el uso de otras métricas de similitud, como la distancia Euclidiana o la correlación de Pearson, dependiendo de qué aspecto de la similitud neuronal sea más relevante para tu estudio. Hemos comprobado que la distancia coseno es la que mejores resultados nos aporta para la resolución del problema.
 
@@ -59,13 +59,13 @@ Notar que se han probado otros métodos como el clustering jerárquico, obtenien
 
 También se han desarrollado otras funciones auxiliares con modelos de manifold como ISomap, LLE o UMAP. Además, hemos creado también una representación visual con t-SNE. Los resultados obtenidos en todos los casos son muy similares a los obtenidos con K-means, por ello mostramos K-means, dejando las funciones auxiliares desarrolladas en las librerías Python implementadas por si alguien desea utilizar dichos métodos.
 
-### Validación de Clusters
+### Validación de Clusters [Volver al Inicio](#párrafo-introductorio)
 
 - Es importante validar los clusters obtenidos. Podrías usar métodos de validación interna como el índice de silueta o métodos de validación externa si tienes información adicional sobre los sujetos que podría correlacionarse con los clusters encontrados.
 
 - Validar los clusters te ayudará a asegurarte de que los grupos identificados son robustos y significativos.
 
-## Diagrama de Procesos en Formato Markdown
+## Diagrama de Procesos en Formato Markdown [Volver al Inicio](#párrafo-introductorio)
 
 ```mermaid
 graph TD
@@ -77,4 +77,3 @@ graph TD
     F --> G[Clusterización con K-means]
     G --> H[Interpretación de Resultados]
 
-[Volver al Inicio](#párrafo-introductorio)
