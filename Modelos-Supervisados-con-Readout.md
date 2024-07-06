@@ -6,21 +6,22 @@ Para utilizar MyRC con modelos supervisados y diferentes tipos de readouts como 
 
 ```mermaid
 graph TD
-    A[Recolección de Señales EEG] --> B[Preprocesamiento];
-    B --> C[Configuración - Reservoir Computing];
-    C --> D[Obtención de Estados Neuronales];
-    D --> E[Estados Neuronales (mts_state, mts_inter, mts_hilbert)];
-    E --> F1[Tratamiento Estados Neuronales];
-    F1 --> G1[Selección de Readout (svm, ovr, mlp, lin)];
-    G1 --> H1[Aplicación modelo supervisado];
-    H1 --> I[Interpretación de Resultados];
-
+   A[Recolección de Señales EEG] --> B[Preprocesamiento]
+    B --> C[Config - Reservoir Computing]
+    C --> D[Obtención de Estados Neuronales]
+    D --> E[mts_state, mts_inter, mts_hilbert]
+    E --> F1[Tratamiento Estados Neuronales]
+    F1 --> G[Selección de Readout (svm, ovr, mlp, lin)];
+    D --> H[Aplicación modelo supervisado];
+    H --> I[Métricas de Resultados];
+    I --> J[Evaluación de Resultados];
+    J --> K[Final];
     E --> F2[Cálculo de Distancia Coseno];
-    F2 --> G2[Selección de Readout (svm, ovr, mlp, lin)];
-    G2 --> H2[Aplicación modelo supervisado];
+    F2 --> G;
+    G --> H;
     H2 --> I;
-
-    I --> J[Final];
+    I --> J[Evaluación de Resultados];
+    J --> K[Final];
 ```
 
 ### Entrenamiento con Fit [Volver al Inicio](#párrafo-introductorio)
