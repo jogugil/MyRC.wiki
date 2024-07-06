@@ -49,7 +49,23 @@ La generación de señales EEG multivariantes a través de técnicas de deep lea
 
 Aunque estos métodos basados en deep learning han mostrado resultados prometedores, su implementación y entrenamiento pueden ser computacionalmente intensivos y requieren grandes volúmenes de datos para lograr un rendimiento óptimo. Además, la interpretación de los modelos generados y la garantía de su realismo sigue siendo un desafío.
 
-### Justificación del Proceso Utilizado Frente al Uso de TimeGAN o cosci.GAN [Volver al Inicio](#Generación-datos-sintéticos-EEG)
+### Generación Estocástica Vs TimeGAN o cosci.GAN [Volver al Inicio](#Generación-datos-sintéticos-EEG) [Volver al Inicio](#Generación-datos-sintéticos-EEG)
+
+Aunque los métodos de deep learning como TimeGAN y cosci.GAN tienen el potencial de generar señales EEG multivariantes realistas, hemos optado por un modelo generativo estocástico por varias razones:
+
+1. **Simplicidad y Eficiencia**: El modelo estocástico utilizado es más sencillo y menos exigente computacionalmente en comparación con los métodos de deep learning. Esto permite una generación de datos más rápida y accesible sin la necesidad de grandes infraestructuras de cómputo.
+
+2. **Objetivo del Proyecto**: El objetivo principal del proyecto es el uso de Reservoir Computing para la obtención de la dinámica temporal de las señales y los patrones distintivos entre jóvenes adultos y mayores en reposo. El modelo generativo estocástico nos proporciona un control más directo sobre las características de las señales generadas, asegurando que las diferencias entre los grupos sean claramente definidas y mensurables.
+
+3. **Interpretabilidad**: Los modelos estocásticos permiten una mayor interpretabilidad de los resultados, ya que se puede rastrear y ajustar fácilmente cada componente del proceso de generación. Esto es particularmente útil para validar y ajustar las señales sintéticas de acuerdo a los conocimientos previos sobre las características de las señales EEG reales.
+
+Por ello, aunque los modelos de deep learning como TimeGAN y cosci.GAN son herramientas poderosas para la generación de datos, el enfoque estocástico seleccionado proporciona una solución más práctica y adecuada para los objetivos específicos de nuestro proyecto.
+
+#### Eficacia y Limitaciones
+
+Aunque estos métodos basados en deep learning han mostrado resultados prometedores, su implementación y entrenamiento pueden ser computacionalmente intensivos y requieren grandes volúmenes de datos para lograr un rendimiento óptimo. Además, la interpretación de los modelos generados y la garantía de su realismo sigue siendo un desafío.
+
+### Justificación del Proceso Utilizado Frente al Uso de TimeGAN o cosci.GAN
 
 Aunque los métodos de deep learning como TimeGAN y cosci.GAN tienen el potencial de generar señales EEG multivariantes realistas, hemos optado por un modelo generativo estocástico por varias razones:
 
