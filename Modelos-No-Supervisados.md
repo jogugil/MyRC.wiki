@@ -90,14 +90,14 @@ Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de
 graph TD
     A[Recolección de Señales EEG] --> B[Preprocesamiento];
     B --> C[Reservoir Computing];
-    B --> Estados_Neuronales((mts_state, mts_inter, mts_hilbert));
+    C --> Estados_Neuronales((mts_state, mts_inter, mts_hilbert));
     C --> Tratamiento_Estados[Tratamiento de Estados Neuronales];
     Tratamiento_Estados --> Aplicacion_Kmeans[Aplicación de K-means en Estados Neuronales];
     Aplicacion_Kmeans --> Calculo_Metricas1[Cálculo de Métricas y Evaluación del Modelo];
     Calculo_Metricas1 --> Interpretacion1[Interpretación de Resultados];
     Interpretacion1 --> Final1[Final];
 
-    B --> Calculo_Distancia[Calculo de Distancia y Matriz de Similitud];
+    C --> Calculo_Distancia[Calculo de Distancia y Matriz de Similitud];
     Calculo_Distancia --> Aplicacion_Kmeans2[Aplicación de K-means en Matriz de Similitud];
     Aplicacion_Kmeans2 --> Calculo_Metricas2[Cálculo de Métricas y Evaluación del Modelo];
     Calculo_Metricas2 --> Interpretacion2[Interpretación de Resultados];
