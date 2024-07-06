@@ -24,26 +24,26 @@ En un deep ESN, cada capa tiene su propio conjunto de neuronas y conexiones recu
 
 ### Capa de Entrada
 
-La primera capa de un deep ESN recibe la entrada original \( \mathbf{u}(t) \). La entrada se transforma a través de la capa de entrada con pesos \( \mathbf{W}_{in} \):
+La primera capa de un deep ESN recibe la entrada original $ \mathbf{u}(t) $. La entrada se transforma a través de la capa de entrada con pesos $\mathbf{W}_{in} $:
 
-\[ \mathbf{x}^{(1)}(t) = \tanh(\mathbf{W}_{in} \mathbf{u}(t) + \mathbf{W}^{(1)} \mathbf{x}^{(1)}(t-1)) \]
+$$ \mathbf{x}^{(1)}(t) = \tanh(\mathbf{W}_{in} \mathbf{u}(t) + \mathbf{W}^{(1)} \mathbf{x}^{(1)}(t-1)) $$
 
 ### Capas Internas
 
-Para cada capa \( l \) en un deep ESN, donde \( l = 2, \ldots, L \) y \( L \) es el número total de capas, la dinámica de cada capa interna se define como:
+Para cada capa $l $ en un deep ESN, donde $ l = 2, \ldots, L $ y $ L$ es el número total de capas, la dinámica de cada capa interna se define como:
 
-\[ \mathbf{x}^{(l)}(t) = \tanh(\mathbf{W}^{(l)} \mathbf{x}^{(l)}(t-1) + \mathbf{W}_{fb}^{(l)} \mathbf{x}^{(l-1)}(t)) \]
+$$ \mathbf{x}^{(l)}(t) = \tanh(\mathbf{W}^{(l)} \mathbf{x}^{(l)}(t-1) + \mathbf{W}_{fb}^{(l)} \mathbf{x}^{(l-1)}(t)) $$
 
-- \( \mathbf{W}^{(l)} \) son los pesos recurrentes dentro de la capa \( l \).
-- \( \mathbf{W}_{fb}^{(l)} \) son los pesos de retroalimentación desde la capa \( l-1 \) a la capa \( l \).
+- $ \mathbf{W}^{(l)} $ son los pesos recurrentes dentro de la capa $ l $.
+- $\mathbf{W}_{fb}^{(l)} $ son los pesos de retroalimentación desde la capa $ l-1 $a la capa $ l $.
 
 ### Capa de Readout
 
 Después de procesar las capas internas, la salida final se obtiene mediante una capa de readout que combina los estados de todas las capas internas:
 
-\[ \mathbf{y}(t) = \mathbf{W}_{out} \begin{bmatrix} \mathbf{x}^{(1)}(t) \\ \mathbf{x}^{(2)}(t) \\ \vdots \\ \mathbf{x}^{(L)}(t) \end{bmatrix} \]
+$$\mathbf{y}(t) = \mathbf{W}_{out} \begin{bmatrix} \mathbf{x}^{(1)}(t) \\ \mathbf{x}^{(2)}(t) \\ \vdots \\ \mathbf{x}^{(L)}(t) \end{bmatrix} $$
 
-- \( \mathbf{W}_{out} \) son los pesos de la capa de readout, que se entrenan para mapear los estados de las capas internas a la salida deseada.
+- $ \mathbf{W}_{out} $ son los pesos de la capa de readout, que se entrenan para mapear los estados de las capas internas a la salida deseada.
 
 ## Consideraciones Deep ESN
 
