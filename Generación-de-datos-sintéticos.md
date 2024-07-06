@@ -65,7 +65,7 @@ Por ello, aunque los modelos de deep learning como TimeGAN y cosci.GAN son herra
 
 Aunque estos métodos basados en deep learning han mostrado resultados prometedores, su implementación y entrenamiento pueden ser computacionalmente intensivos y requieren grandes volúmenes de datos para lograr un rendimiento óptimo. Además, la interpretación de los modelos generados y la garantía de su realismo sigue siendo un desafío.
 
-### Justificación del Proceso Utilizado Frente al Uso de TimeGAN o cosci.GAN
+### Proceso Estocástico Vs TimeGAN o cosci.GAN
 
 Aunque los métodos de deep learning como TimeGAN y cosci.GAN tienen el potencial de generar señales EEG multivariantes realistas, hemos optado por un modelo generativo estocástico por varias razones:
 
