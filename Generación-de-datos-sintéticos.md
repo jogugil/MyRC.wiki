@@ -21,7 +21,7 @@ El proceso de generación de datos sintéticos de EEG que se ha utilizado (funci
 
 5. **Ruido Gaussiano**: Finalmente, se añade ruido gaussiano a las señales para imitar las condiciones de grabación reales, donde siempre existe una cierta cantidad de ruido de fondo.
 
-### Justificación del Proceso
+### Justificación del Proceso [Volver al Inicio](#Generación-datos-sintéticos-EEG)
 
 La elección de este proceso de generación de datos se basa en varios aspectos críticos:
 
@@ -33,7 +33,7 @@ La elección de este proceso de generación de datos se basa en varios aspectos 
 
 *Este modelo generativo estocástico ofrece una manera robusta de simular señales EEG realistas, proporcionando una base sólida para llevar a cabo experimentos controlados y análisis detallados de las diferencias entre poblaciones de jóvenes adultos y mayores.*
 
-### Utilización de Deep Learning para la Generación de Señales EEG
+### Utilización de Deep Learning para la Generación de Señales EEG [Volver al Inicio](#Generación-datos-sintéticos-EEG)
 
 La generación de señales EEG multivariantes a través de técnicas de deep learning ha ganado atención en los últimos años debido a su capacidad para modelar la complejidad y la estructura temporal de las señales. Modelos como TimeGAN y cosci-GAN son ejemplos prominentes en este campo.
 
@@ -49,7 +49,7 @@ La generación de señales EEG multivariantes a través de técnicas de deep lea
 
 Aunque estos métodos basados en deep learning han mostrado resultados prometedores, su implementación y entrenamiento pueden ser computacionalmente intensivos y requieren grandes volúmenes de datos para lograr un rendimiento óptimo. Además, la interpretación de los modelos generados y la garantía de su realismo sigue siendo un desafío.
 
-### Justificación del Proceso Utilizado Frente al Uso de TimeGAN o cosci.GAN
+### Justificación del Proceso Utilizado Frente al Uso de TimeGAN o cosci.GAN [Volver al Inicio](#Generación-datos-sintéticos-EEG)
 
 Aunque los métodos de deep learning como TimeGAN y cosci.GAN tienen el potencial de generar señales EEG multivariantes realistas, hemos optado por un modelo generativo estocástico por varias razones:
 
