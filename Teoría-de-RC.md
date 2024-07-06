@@ -1,6 +1,8 @@
 #  Arquitectura del RC
 
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/d9630b14-0aa8-4726-932e-9732f91881ec)
+<p align="center">
+  <img src="https://github.com/jogugil/MyRC/assets/15160072/d9630b14-0aa8-4726-932e-9732f91881ec" alt="imagen">
+</p>
 
 ## Capa de Entrada
 
