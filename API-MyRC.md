@@ -43,16 +43,16 @@ La clase `MyRC` gestiona la lógica general del RC utilizando la capa interna de
 
 La configuración del framework es altamente personalizable, permitiendo ajustar diversos parámetros que afectan el comportamiento y el rendimiento del modelo. A continuación se detallan las opciones de configuración y su funcionalidad, divididas en bloques distintivos.
 
-### Parámetros de Configuración del Reservorio
+### Parámetros de Configuración del Reservorio [Volver al Inicio](#párrafo-introductorio)
 
-#### 0. Entrada de Datos y Capa de Entrada del RC: ESN
+#### 0. Entrada de Datos y Capa de Entrada del RC: ESN 
 
 - **`use_input_layer`**: `True` si se desea una capa de entrada tipo torch o simplemente una capa lineal.
 - **`input_size`**: Tamaño del vector de entrada de datos al RC, debe coincidir con el número de canales o variables de la serie temporal.
 - **`use_input_bias`**: `True` si se desea bias en la combinación lineal de la capa de entrada.
 - **`input_scaling`**: Escalado de los datos de entrada.
 
-#### 1. Hiperparámetros Relacionados con la Capa Interna del RC (ESN)
+#### 1. Hiperparámetros Relacionados con la Capa Interna del RC (ESN) [Volver al Inicio](#párrafo-introductorio)
 
 - **`n_internal_units`**: Número de neuronas de la capa interna del ESN.
 - **`bidir`**: `True` si se desea procesar los vectores de forma bidireccional (izquierda a derecha y derecha a izquierda).
@@ -62,7 +62,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
   - **`init_std`**: Desviación estándar para la inicialización truncada normal.
   - **`init_mean`**: Media para la inicialización truncada normal.
 
-#### 2. Estado Interno de las Neuronas Internas del ESN
+#### 2. Estado Interno de las Neuronas Internas del ESN [Volver al Inicio](#párrafo-introductorio)
 
 - **`spectral_radius`**: Mayor valor propio del reservorio, afecta la estabilidad y capacidad de memoria del reservorio.
 - **`leak`**: Cantidad de fuga en la actualización del estado del reservorio.
@@ -70,7 +70,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 - **`connectivity`**: Porcentaje de conexiones no nulas en el reservorio.
 - **`noise_level`**: Nivel de ruido en la actualización del estado del reservorio.
 
-#### 3. Plasticidad Intrínseca o Sináptica en la Capa Interna del RC
+#### 3. Plasticidad Intrínseca o Sináptica en la Capa Interna del RC [Volver al Inicio](#párrafo-introductorio)
 
 - **`plasticity_synaptic`**: Tipo de plasticidad sináptica (`'hebb'`, `'oja'`, `'covariance'`, `'bcm'`).
   - **`theta_m`**: Parámetro de la plasticidad sináptica.
@@ -81,7 +81,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 
 ### Parámetros de Configuración del RC
 
-#### 4. Funcionalidad General del RC
+#### 4. Funcionalidad General del RC [Volver al Inicio](#párrafo-introductorio)
 
 - **`n_drop`**: Número de estados transitorios a eliminar (`None` o un valor entero).
 - **`washout`**: Método de eliminación de transitorios (`'init'` para eliminar los iniciales, `'rand'` para eliminar de forma aleatoria).
@@ -91,7 +91,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 - **`dimred_method`**: Método de reducción de dimensionalidad (`None`, `'pca'`, `'tenpca'`).
 - **`n_dim`**: Dimensiones resultantes después de la reducción de dimensionalidad.
 
-#### 5. Lectura y Clasificación de Resultados del RC
+#### 5. Lectura y Clasificación de Resultados del RC [Volver al Inicio](#párrafo-introductorio)
 
 - **`readout_type`**: Tipo de lectura para la clasificación (`None`, `'lin'`, `'mlp'`, `'svm'`).
   - Si `readout_type` es `'svm'`:
@@ -111,7 +111,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 
 - **`device`**: Dispositivo de computación (`'cpu'` por ahora, con planes futuros para incluir GPU).
 
-### Ejemplo de Configuración Completa
+### Ejemplo de Configuración Completa [Volver al Inicio](#párrafo-introductorio)
 
 ```python
 config = {
