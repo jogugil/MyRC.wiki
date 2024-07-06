@@ -1,4 +1,4 @@
-## API y Módulos para MyRC
+# API y Módulos para MyRC
  
 En nuestro framework para trabajar con el módulo de Reservoir Computing (RC) usando Echo State Networks (ESN), hemos dividido la funcionalidad en dos clases principales: `MyESN` y `MyRC`. La clase `MyESN` implementa la capa interna del RC, manejando las dinámicas del reservorio y actualizando sus estados basados en las entradas y el estado anterior. Por otro lado, la clase `MyRC` se encarga de la lógica general del RC, gestionando el flujo de datos, aplicando configuraciones específicas y entrenando el modelo para diversas tareas.
 
@@ -43,7 +43,7 @@ La clase `MyRC` gestiona la lógica general del RC utilizando la capa interna de
 
 La configuración del framework es altamente personalizable, permitiendo ajustar diversos parámetros que afectan el comportamiento y el rendimiento del modelo. A continuación se detallan las opciones de configuración y su funcionalidad, divididas en bloques distintivos.
 
-### Parámetros de Configuración del Reservorio [Volver al Inicio](##API-y-Módulos-para-MyRC)
+### Parámetros de Configuración del Reservorio [Volver al Inicio](#API-y-Módulos-para-MyRC)
 
 #### 0. Entrada de Datos y Capa de Entrada del RC: ESN 
 
@@ -52,7 +52,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 - **`use_input_bias`**: `True` si se desea bias en la combinación lineal de la capa de entrada.
 - **`input_scaling`**: Escalado de los datos de entrada.
 
-#### 1. Hiperparámetros Relacionados con la Capa Interna del RC (ESN) [Volver al Inicio](##API-y-Módulos-para-MyRC)
+#### 1. Hiperparámetros Relacionados con la Capa Interna del RC (ESN) [Volver al Inicio](#API-y-Módulos-para-MyRC)
 
 - **`n_internal_units`**: Número de neuronas de la capa interna del ESN.
 - **`bidir`**: `True` si se desea procesar los vectores de forma bidireccional (izquierda a derecha y derecha a izquierda).
@@ -70,7 +70,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 - **`connectivity`**: Porcentaje de conexiones no nulas en el reservorio.
 - **`noise_level`**: Nivel de ruido en la actualización del estado del reservorio.
 
-#### 3. Plasticidad Intrínseca o Sináptica en la Capa Interna del RC [Volver al Inicio](##API-y-Módulos-para-MyRC)
+#### 3. Plasticidad Intrínseca o Sináptica en la Capa Interna del RC [Volver al Inicio](#API-y-Módulos-para-MyRC)
 
 - **`plasticity_synaptic`**: Tipo de plasticidad sináptica (`'hebb'`, `'oja'`, `'covariance'`, `'bcm'`).
   - **`theta_m`**: Parámetro de la plasticidad sináptica.
@@ -81,7 +81,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 
 ### Parámetros de Configuración del RC
 
-#### 4. Funcionalidad General del RC [Volver al Inicio](##API-y-Módulos-para-MyRC)
+#### 4. Funcionalidad General del RC [Volver al Inicio](#API-y-Módulos-para-MyRC)
 
 - **`n_drop`**: Número de estados transitorios a eliminar (`None` o un valor entero).
 - **`washout`**: Método de eliminación de transitorios (`'init'` para eliminar los iniciales, `'rand'` para eliminar de forma aleatoria).
@@ -91,7 +91,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 - **`dimred_method`**: Método de reducción de dimensionalidad (`None`, `'pca'`, `'tenpca'`).
 - **`n_dim`**: Dimensiones resultantes después de la reducción de dimensionalidad.
 
-#### 5. Lectura y Clasificación de Resultados del RC [Volver al Inicio](##API-y-Módulos-para-MyRC)
+#### 5. Lectura y Clasificación de Resultados del RC [Volver al Inicio](#API-y-Módulos-para-MyRC)
 
 - **`readout_type`**: Tipo de lectura para la clasificación (`None`, `'lin'`, `'mlp'`, `'svm'`).
   - Si `readout_type` es `'svm'`:
@@ -111,7 +111,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 
 - **`device`**: Dispositivo de computación (`'cpu'` por ahora, con planes futuros para incluir GPU).
 
-### Ejemplo de Configuración Completa [Volver al Inicio](##API-y-Módulos-para-MyRC)
+### Ejemplo de Configuración Completa [Volver al Inicio](#API-y-Módulos-para-MyRC)
 
 ```python
 config = {
