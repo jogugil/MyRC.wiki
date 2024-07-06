@@ -1,9 +1,9 @@
 # MyRC And MyESN Project (Reservoir Computing ESN)
 
 Este proyecto implementa un modelo de Reservoir Computing Echo State Network (ESN) para su estudio e implementación. Se ha creado una API para evaluar el uso de este modelo en el procesamiento de señales temporales presentes en los canales de un EEG. El objetivo es la reconstrucción y predicción de señales, la obtención no supervisada de estados neuronales, y la clasificación de tipos de sujetos según los patrones de la dinámica temporal que conserva el estado final del RC para cada sujeto. En concreto, procesamos diferentes sujetos que se clasifican en jóvenes adultos y mayores.
-
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/26da01fe-6d7f-4ac5-a498-d1ca99be794e)
-
+<p align="center">
+  <img src="https://github.com/jogugil/MyRC/assets/15160072/26da01fe-6d7f-4ac5-a498-d1ca99be794e" alt="imagen">
+</p>
 El Reservoir Computing (RC) es una técnica avanzada para el análisis de señales EEG que puede identificar patrones dinámicos directamente de las series temporales en bruto, sin necesidad de extracción previa de características. A diferencia de las redes recurrentes tradicionales, el RC puede distinguir entre jóvenes adultos y adultos mayores y clasificar sus EEG según su grupo. Combinando su capacidad de análisis y predicción de patrones con la información de las señales EEG, se espera identificar diferencias significativas en la actividad cerebral entre estos dos grupos en reposo. Evaluar estas capacidades permitirá determinar la eficacia del RC en discernir y clasificar diferencias cerebrales relacionadas con la edad, profundizando en la relación entre actividad cerebral y envejecimiento.
 
 El RC utiliza redes neuronales recurrentes con una arquitectura única que incluye una capa de reservorio de neuronas recurrentes con conexiones aleatorias y una capa de salida entrenable. Esta configuración permite al reservorio capturar y procesar información de manera eficiente, siendo especialmente útil para aplicaciones con datos altamente dinámicos y no lineales, como el procesamiento de señales neuronales. Para lograr sus objetivos, se emplearán tanto enfoques no supervisados como supervisados y técnicas de imagen, como las gráficas de recurrencia, para identificar los patrones dinámicos procesados por el RC.
