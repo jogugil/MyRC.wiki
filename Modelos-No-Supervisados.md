@@ -91,9 +91,9 @@ graph TD
    A[Recolección de Señales EEG] --> B[Preprocesamiento]
     B --> C[Reservoir Computing]
     C --> D1[Obtención de Estados Neuronales]
-    D1 --> E1[Modelo No supervisado (Clusterización con K-means) usando Estados Neuronales]
+    D1 --> E1[Modelo No supervisado ,Clusterización con K-means, usando Estados Neuronales]
     C --> D2[Cálculo de Distancia Coseno]
-    D2 --> E2[Modelo No supervisado (Clusterización con K-means) usando Matriz de Similitud]
+    D2 --> E2[Modelo No supervisado ,Clusterización con K-means, usando Matriz de Similitud]
     E1 --> F[Interpretación de Resultados]
     E2 --> F
 ```
