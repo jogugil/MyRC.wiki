@@ -96,7 +96,7 @@ graph TD
     D2 --> E2[Clusterización con K-means usando Matriz de Similitud]
     E1 --> F[Interpretación de Resultados]
     E2 --> F
-
+```
 #### Opción 1: Utilizar MyRC directamente para clustering
 
 En esta opción, utilizaremos MyRC para realizar el clustering directamente sobre los datos de entrada. Para ello, ajustaremos MyRC y luego aplicaremos métodos de clustering sobre los estados internos obtenidos.
@@ -155,15 +155,58 @@ model_clus.plot_spectral_graph()
 # Normalización de los datos de entrada
 X_normalized = standardize_eeg_signals_opt(X)
 
+
 # Instanciar y ajustar el modelo MyRC
 my_rc_clus = MyRC(model_clus, config_clus)
 result_rc = my_rc_clus.fit(X_normalized)
 
+# Obtener los resultados deseados
+rc_state   = result_rc [0]  # Estados internos del modelo
+input_repr = result_rc [2]  # Representación del estado interno segun la opción escogida en mts_rep y reducida si se usa tensorpca
+
+mts_state   = rc_state.reshape(rc_state.shape[0], -1)  #  Pasmoa al formato adecuado
+mts_inter   = input_repr
+mts_hilbert = enviroment_hilbert (mts_state)
+
 # Obtener los estados internos y aplicar clustering (ejemplo con K-means)
-rc_state = result_rc[0]  # Estados internos del modelo
+# Pdemos aplicar k.means a diferentes aspectos : 
+# mts_state: estudiamos los patrones internos de la dinamica temporal de la activacion asociadas a las neuronas iternas
+# mts_inter: idem pero mediante la representación de estos estados internos por ridge, media de transitorios, último transitorio
+# mts_hilbert: optenemos la envolvente de actividad de las neuronas
+
+# Ademñs, en vez de trabajar con los estados internos o la dinamica temporal podríamos obtener la similitud entre sujetos
+# y trabajar con dicha similitud. En este caso trabajaríamos sosbre la similitud entre estados neuronasles de lso sujetos
+similarity_matrix_state = cosine_similarity (mts_state)
+np.fill_diagonal(similarity_matrix, 0)
+
+similarity_matrix_inter = cosine_similarity (mts_inter)
+np.fill_diagonal(similarity_matrix, 0)
+
+similarity_matrix_hilbert = cosine_similarity (mts_hilbert)
+np.fill_diagonal(similarity_matrix, 0)
+
+# Puedes seleccionar una via de estudio: 
+#   Estados internos: mts_state, mts_inter o mts_hilbert
+#   Similitud: similarity_matrix_state, similarity_matrix_inter, similarity_matrix_hilbert
+
+# Por ejemplo, escogemos estados internos: mts_state
+ 
 from sklearn.cluster import KMeans
-kmeans = KMeans(n_clusters=5, random_state=0)
-clusters = kmeans.fit_predict(rc_state)
+kmeans   = KMeans(n_clusters=5, random_state=0)
+kmeans.fit_trasnform(mts_state)
+clusters = kmeans.labesl_
 
 # Resultados de clustering
 print(clusters)
+labels_pred = clusters
+accuracy_value = accuracy_score (labels, labels_pred)
+precision = precision_score (labels, labels_pred, average = 'weighted')
+recall    = recall_score (labels, labels_pred, average = 'weighted')
+f1        = f1_score (labels, labels_pred, average = 'weighted')
+
+cm = confusion_matrix (labels, labels_pred)
+
+# Puedes evaluar e interprestar ls resultados obtenidos.
+
+
+```
