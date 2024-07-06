@@ -8,6 +8,10 @@ El principio clave detrás de los ESN es el "echo state property", que asegura q
 
 Los modelos profundos de Reservoir Computing (deep RC) extienden el concepto básico de los ESN agregando múltiples capas de reservorios. Cada capa procesa las salidas de la capa anterior, permitiendo la extracción de características más abstractas y complejas a través de la red. Esta estructura jerárquica mejora la capacidad del modelo para capturar patrones temporales y no lineales en los datos.
 
+<p align="center">
+  <img src="https://github.com/jogugil/MyRC/assets/15160072/ba457b14-1ed1-4ddf-b2b3-4b8df825851c" alt="imagen 1">
+</p>
+
 En un deep ESN, cada capa tiene su propio conjunto de neuronas y conexiones recurrentes. Las salidas de cada capa se utilizan como entradas para la siguiente, creando una cascada de procesamiento de señales. Esta arquitectura permite que cada capa del reservorio capture diferentes aspectos de la dinámica temporal, lo que resulta en una representación más rica y compleja de los datos de entrada.
 
 ## Ecuaciones de las Capas Internas
