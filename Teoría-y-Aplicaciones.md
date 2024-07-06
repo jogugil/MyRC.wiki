@@ -43,7 +43,7 @@ Después de procesar las capas internas, la salida final se obtiene mediante una
 
 $$\mathbf{y}(t) = \mathbf{W}_{out} \begin{bmatrix} \mathbf{x}^{(1)}(t) \\ \mathbf{x}^{(2)}(t) \\ \vdots \\ \mathbf{x}^{(L)}(t) \end{bmatrix} $$
 
-- $ \mathbf{W}_{out} $ son los pesos de la capa de readout, que se entrenan para mapear los estados de las capas internas a la salida deseada.
+- $\mathbf{W}_{out}$ son los pesos de la capa de readout, que se entrenan para mapear los estados de las capas internas a la salida deseada.
 
 ## Consideraciones Deep ESN
 
