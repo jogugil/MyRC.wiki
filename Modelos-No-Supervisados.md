@@ -90,7 +90,7 @@ Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de
 graph TD
     A[Recolección de Señales EEG] --> B[Preprocesamiento];
     B --> C[Reservoir Computing];
-    C --> D[Estados_Neuronales];
+    C --> D[Estados Neuronales];
     D --> Tratamiento_EstadosE1[Tratamiento de Estados Neuronales];
     Tratamiento_EstadosE1 --> Aplicacion_No_SupervisadoF1[Aplicación modelo No Supervisado (K-means) en Estados Neuronales];
     Aplicacion_No_SupervisadoF1 --> Calculo_MetricasG1[Cálculo de Métricas y Evaluación del Modelo];
