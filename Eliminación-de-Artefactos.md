@@ -2,7 +2,9 @@
 
 Los artefactos en las señales EEG, como los movimientos oculares y la actividad muscular, deben ser identificados y eliminados. Para esto, se puede utilizar la librería MNE-Python, que proporciona herramientas avanzadas para la detección y eliminación de artefactos mediante técnicas como el Análisis de Componentes Independientes (ICA).
 
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/715a2b6b-d36f-4021-b083-5def6ae65973)
+<p align="center">
+  <img src="https://github.com/jogugil/MyRC/assets/15160072/715a2b6b-d36f-4021-b083-5def6ae65973" alt="imagen">
+</p>
 
 ##### Descripción General
 
@@ -24,9 +26,14 @@ La función `remove_ica_components_artifact` se utiliza para eliminar componente
 
 6. **Excluir Componentes ICA  mediante histograma**
    - Identificar componentes  ICA excluyendo los componentes cuya densidad del histograma de amplitudes no se aproxima a una normal. Se ha estudiado que este tipo de señales mantiene una distribución normal. Los componentes que no mantienen esta distribución son aquellas que aportan artefactos con picos de señal con amplitudes extradamente elevados.
-     ![image](https://github.com/jogugil/MyRC/assets/15160072/41126ac3-db67-402b-8ff4-97a340745e92)
 
-![image](https://github.com/jogugil/MyRC/assets/15160072/d0a9fce4-eb93-463f-b9e1-ee9534341c55)
+<p align="center">
+  <img src="https://github.com/jogugil/MyRC/assets/15160072/41126ac3-db67-402b-8ff4-97a340745e92" alt="imagen">
+</p>
+
+<p align="center">
+  <img src="https://github.com/jogugil/MyRC/assets/15160072/d0a9fce4-eb93-463f-b9e1-ee9534341c55" alt="imagen">
+</p>
 
 7. **Actualizar Datos Filtrados y con limpieza de artefactos**
 
