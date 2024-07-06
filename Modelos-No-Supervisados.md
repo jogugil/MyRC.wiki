@@ -88,19 +88,14 @@ Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de
 
 ```mermaid
 graph TD
-    A[Recolección de Señales EEG] --> B[Preprocesamiento];
-    B --> C[Reservoir Computing];
-    C --> D[Estados Neuronales];
-    D --> Tratamiento_EstadosE1[Tratamiento de Estados Neuronales];
-    D --> Calculo_DistanciaE2[Calculo de Distancia y Matriz de Similitud];
-    Tratamiento_EstadosE1 --> Aplicacion_No_SupervisadoF1[Aplicación modelo No Supervisado (K-means) en Estados Neuronales];
-    Calculo_DistanciaE2 --> Aplicacion_No_SupervisadoF2[Aplicación modelo No Supervisado (K-means) en Matriz de Similitud];
-    Aplicacion_No_SupervisadoF1 --> Calculo_MetricasG1[Cálculo de Métricas y Evaluación del Modelo];
-    Aplicacion_No_SupervisadoF2 --> Calculo_MetricasG2[Cálculo de Métricas y Evaluación del Modelo];
-    Calculo_MetricasG1 --> InterpretacionH1[Interpretación de Resultados];
-    Calculo_MetricasG2 --> InterpretacionH2[Interpretación de Resultados];
-    InterpretacionH1 --> FinalI1[Final];
-    InterpretacionH2 --> FinalI2[Final];
+    A[Recolección de Señales EEG] --> B[Preprocesamiento]
+    B --> C[Reservoir Computing]
+    C --> D1[Obtención de Estados Neuronales (mts_state, mts_inter, mts_hilbert)]
+    D1 --> E1[Clusterización con K-means usando Estados Neuronales]
+    C --> D2[Cálculo de Distancia Coseno]
+    D2 --> E2[Clusterización con K-means usando Matriz de Similitud]
+    E1 --> F[Interpretación de Resultados]
+    E2 --> F
 ```
 #### Opción 1: Utilizar MyRC directamente para clustering
 
