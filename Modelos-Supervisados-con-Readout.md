@@ -12,7 +12,7 @@ graph TD
     D --> E[mts_state, mts_inter, mts_hilbert]
     E --> F1[Tratamiento Estados Neuronales]
     F1 --> G[Selección de Readout ,svm, ovr, mlp, lin,];
-    D --> H[Aplicación modelo supervisado];
+    G --> H[Aplicación modelo supervisado];
     H --> I[Métricas de Resultados];
     I --> J[Evaluación de Resultados];
     J --> K[Final];
