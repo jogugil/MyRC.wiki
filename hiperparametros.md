@@ -132,7 +132,9 @@ Al comprender y ajustar estos hiperparámetros, se puede optimizar el rendimient
       }
  
 ## Valores de los Parámetros de Configuración [Volver al Inicio](#Hiperparámetros)
-  
+
+  Algunos valoes de los parametros mñas importantes son:
+
   ### 1. `seed`
   - **Descripción**: Semilla para la inicialización de números aleatorios.
   - **Posibles Valores**: Entero (e.g., `1`, `42`).
@@ -140,7 +142,7 @@ Al comprender y ajustar estos hiperparámetros, se puede optimizar el rendimient
   
   ### 2. `init_type`
   - **Descripción**: Tipo de inicialización de los pesos.
-  - **Posibles Valores**: `'orthogonal'`, `'uniform'`, `'normal'`.
+  - **Posibles Valores**:  `'rand'`,`'orthogonal'`, `'binorm'`, `'truc-norm'`.
   - **Comentario**: Diferentes métodos de inicialización pueden afectar la convergencia del modelo.
   
   ### 3. `init_std`
