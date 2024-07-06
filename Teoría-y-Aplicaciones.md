@@ -16,6 +16,12 @@ En un deep ESN, cada capa tiene su propio conjunto de neuronas y conexiones recu
 
 ## Ecuaciones de las Capas Internas
 
+
+<p align="center">
+  <img src="https://github.com/jogugil/MyRC/assets/15160072/84ff6c2c-0926-4d35-a774-da1ecf57ecc3" alt="imagen 2">
+</p>
+
+
 ### Capa de Entrada
 
 La primera capa de un deep ESN recibe la entrada original \( \mathbf{u}(t) \). La entrada se transforma a través de la capa de entrada con pesos \( \mathbf{W}_{in} \):
@@ -39,7 +45,7 @@ Después de procesar las capas internas, la salida final se obtiene mediante una
 
 - \( \mathbf{W}_{out} \) son los pesos de la capa de readout, que se entrenan para mapear los estados de las capas internas a la salida deseada.
 
-## Deep ESN
+## Consideraciones Deep ESN
 
 Implementar deep ESN implica varias consideraciones computacionales y de diseño. Una de las principales ventajas es la modularidad del sistema, donde cada capa de reservorio puede ser diseñada y ajustada independientemente. Además, la estructura de deep ESN facilita la paralelización y la implementación en hardware especializado, como FPGAs o GPUs, mejorando la eficiencia y velocidad del modelo.
 
