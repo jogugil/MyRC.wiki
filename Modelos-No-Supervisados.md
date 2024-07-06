@@ -90,7 +90,7 @@ Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de
 graph TD
     A[Recolección de Señales EEG] --> B[Preprocesamiento]
     B --> C[Reservoir Computing]
-    C --> D1[Obtención de Estados Neuronales]
+    C --> D1[Obtención de Estados Neuronales (mts_state, mts_inter, mts_hilbert)]
     D1 --> E1[Clusterización con K-means usando Estados Neuronales]
     C --> D2[Cálculo de Distancia Coseno]
     D2 --> E2[Clusterización con K-means usando Matriz de Similitud]
