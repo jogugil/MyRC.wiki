@@ -1,0 +1,145 @@
+ ## Entrenamiento y Evaluación de Modelos Supervisados con Readout en MyRC
+
+Para utilizar MyRC con modelos supervisados y diferentes tipos de readouts como SVM, MLP, y regresión lineal (ridge), se sigue un proceso estándar de entrenamiento y evaluación.
+
+### Entrenamiento con Fit
+
+Primero, se entrena el modelo MyRC utilizando el método `fit`, pasando los datos de entrenamiento (`X_train` y `y_train`):
+
+```python
+# Configuración y ajuste inicial de MyESN y MyRC
+model_clus = MyESN(config_clus)
+model_clus.plot_spectral_graph()
+X_normalized_train = standardize_eeg_signals_opt(X_train)
+
+# Instanciar y ajustar el modelo MyRC
+my_rc = MyRC(model_clus, config_clus)
+my_rc.fit(X_normalized_train, y_train)
+```
+
+#### Evaluación con Fit Evaluate
+
+Después de entrenar el modelo, se utiliza el método fit_evaluate para evaluar el rendimiento del modelo en datos de prueba (X_test y y_test):
+
+```python
+X_normalized_test = standardize_eeg_signals_opt(X_test)
+accuracy = my_rc.fit_evaluate(X_normalized_test, y_test)
+print(f'Accuracy on test set: {accuracy}')
+```
+## Modelos ML Utilizados
+
+En el API de MyRC, se pueden utilizar diferentes readouts para la clasificación supervisada, cada uno con sus parámetros de configuración específicos:
+
+- **Regresión Ridge (`readout_type='lin'`)**:
+  - `w_ridge`: Regularización de la regresión de ridge.
+
+- **SVM (`readout_type='svm'`)**:
+  - `svm_kernel`: Tipo de kernel SVM ('linear', 'rbf').
+  - `svm_gamma`: Ancho del kernel RBF.
+  - `svm_C`: Regularización para el hiperplano SVM.
+
+- **MLP (`readout_type='mlp'`)**:
+  - `num_epochs`: Número de épocas para entrenar el MLP.
+  - `mlp_layout`: Neuronas en cada capa del MLP.
+  - `mlp_batch_size`: Tamaño del batch para el entrenamiento del MLP.
+  - `mlp_learning_rate`: Tasa de aprendizaje del MLP.
+  - `mlp_learning_rate_type`: Tipo de tasa de aprendizaje ('constant', 'adaptive').
+
+Estos readouts permiten adaptar MyRC para tareas de clasificación supervisada, ajustando los parámetros según las necesidades específicas del problema.
+
+## Ejemplo de Uso de MyRC con Readout SVM
+
+```python
+# Configuración del modelo MyESN y MyRC con readout SVM
+config_clas = {
+    'seed': 1,
+    'init_type': 'orthogonal',
+    'init_std': 0.01,
+    'init_mean': 0,
+    'input_size': 10,
+    'input_scaling': 0.1,
+    'n_drop': None,
+    'washout': 'init',
+    'use_input_bias': True,
+    'use_input_layer': True,
+    'bidir': True,
+    'dimred_method': 'tenpca',
+    'n_dim': 50,
+    'mts_rep': 'reservoir',
+    'w_ridge_embedding': 1.0,
+    'readout_type': 'svm',
+    'threshold': 0.5,
+    'svm_kernel': 'linear',
+    'svm_gamma': 0.005,
+    'svm_C': 5.0,
+    'w_ridge': 5.0,
+    'num_epochs': 2000,
+    'mlp_layout': (100, 100),
+    'mlp_batch_size': 32,
+    'mlp_learning_rate': 0.01,
+    'mlp_learning_rate_type': 'constant',
+    'w_l2': 0.001,
+    'n_internal_units': 480,
+    'spectral_radius': 0.59,
+    'leak': 0.4,
+    'nonlinearity': 'relu',
+    'connectivity': 0.6,
+    'noise_level': 0.1,
+    'circle': False,
+    'plasticity_synaptic': None,
+    'theta_m': 0.01,
+    'plasticity_intrinsic': None,
+    'learning_rate': 0.9,
+    'new_activation_function': 'tanh',
+    'excitability_factor': 0.01,
+    'device': 'cpu'
+}
+
+# Instanciar un objeto MyESN y trazar el gráfico espectral
+model_esn_clas = MyESN(config_clas)
+model_esn_clas.plot_spectral_graph()
+
+# Instanciar un objeto MyRC con el modelo MyESN configurado
+my_rc = MyRC(model_esn_clas, config_clas)
+
+# Entrenar el modelo MyRC con datos de entrenamiento
+result_rc = my_rc.fit(X_train, y_train)
+rc_state, rc_dim_states, input_repr, output_redout_layer = result_rc
+print(f'output_redout_layer: {rc_state.shape}')
+
+# Evaluar el modelo utilizando datos de prueba
+report = my_rc.fit_evaluate(X_test, y_test)
+print('* report:')
+print(report)
+print('************** FIN CLASIFICACION  ************************************')
+
+# Resultados de la clasificación
+print('Y los resultados de la clasificación:')
+print(f'Accuracy: {report["accuracy"]}')
+print(f'Precision: {report["precision"]}')
+print(f'Recall: {report["recall"]}')
+print(f'F1 Score: {report["f1-score"]}')
+print(f'ROC AUC Score: {report["roc-auc-score"]}')
+print('Classification Report:')
+print(report["classification_report"])
+
+```
+Los resultados se muestran en este formato:
+| Metric            | Value |
+|-------------------|-------|
+| Accuracy          | 1.0   |
+| Precision         | 1.0   |
+| Recall            | 1.0   |
+| F1 Score          | 1.0   |
+| ROC AUC Score     | 1.0   |
+
+### Classification Report
+
+|              | precision | recall | f1-score | support |
+|--------------|-----------|--------|----------|---------|
+|       0      |    1.00   |  1.00  |   1.00   |    5    |
+|       1      |    1.00   |  1.00  |   1.00   |    3    |
+|   micro avg   |    1.00   |  1.00  |   1.00   |    8    |
+|   macro avg   |    1.00   |  1.00  |   1.00   |    8    |
+| weighted avg |    1.00   |  1.00  |   1.00   |    8    |
+| samples avg  |    1.00   |  1.00  |   1.00   |    8    |
