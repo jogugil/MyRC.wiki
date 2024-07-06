@@ -143,7 +143,7 @@ print('Classification Report:')
 print(report["classification_report"])
 
 ```
-#### Interpretación de resultados: [Volver al Inicio](#párrafo-introductorio)
+#### Interpretación de resultados: [Volver al Inicio](#Modelos-Supervisados-con-Readout-en-MyRC)
 Los resultados se muestran en este formato:
 
 | Metric            | Value |
@@ -165,7 +165,7 @@ Los resultados se muestran en este formato:
 | weighted avg |    1.00   |  1.00  |   1.00   |    8    |
 | samples avg  |    1.00   |  1.00  |   1.00   |    8    |
 
-## Nota sobre Opciones y Líneas de Investigación [Volver al Inicio](#Modelos-Supervisado-con-Readout-en-MyRC)
+## Nota sobre Opciones y Líneas de Investigación [Volver al Inicio](#Modelos-Supervisados-con-Readout-en-MyRC)
 
 Al igual que en el caso de los modelos no supervisados, en el contexto supervisado de MyRC también existen diversas opciones y líneas de investigación dependiendo de los datos con los que se trabaje:
 
