@@ -18,7 +18,7 @@ donde:
 - \( u(t) \) es el vector de entrada en el tiempo \( t \).
 - \( b_{in} \) es el vector de sesgo de la capa de entrada.
 
-## Reservorio
+## Reservorio [Volver al Inicio](#Arquitectura-del-RC)
 
 Esta capa está formada por un conjunto de neuronas recurrentes interconectadas con conexiones aleatorias. El reservorio actúa como una memoria dinámica que captura la información temporal de las entradas.
 
@@ -36,7 +36,7 @@ donde:
 
 Las conexiones recurrentes permiten que el reservorio mantenga una memoria a corto plazo de las entradas pasadas, lo cual es crucial para capturar la dinámica temporal de las señales EEG. Las conexiones de retroalimentación en esta capa permiten que las salidas anteriores del modelo se retroalimenten como entradas adicionales al reservorio, mejorando la modelización de la dinámica temporal.
 
-## Funciones de Activación
+## Funciones de Activación [Volver al Inicio](#Arquitectura-del-RC)
 
 En Reservoir Computing, la elección de la función de activación en la capa de reservorio juega un papel crucial en el rendimiento y la capacidad de generalización del modelo. Aquí se analizan las características específicas de las funciones de activación tanh y ReLU en el contexto de Reservoir Computing:
 
@@ -64,7 +64,7 @@ En Reservoir Computing, la elección de la función de activación en la capa de
 
 La elección entre tanh y ReLU en Reservoir Computing depende del contexto específico del problema, la naturaleza de los datos y las características del reservorio. Es crucial realizar experimentos y ajustar los parámetros del modelo para optimizar el rendimiento en la tarea deseada.
 
-## Capa de Salida (Readout)
+## Capa de Salida (Readout) [Volver al Inicio](#Arquitectura-del-RC)
 
 La capa de salida está formada por neuronas entrenables que reciben la información del reservorio y generan las predicciones o clasificaciones finales.
 
