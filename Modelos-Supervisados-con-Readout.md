@@ -18,10 +18,7 @@ graph TD
     J --> K[Final];
     E --> F2[Cálculo de Distancia Coseno];
     F2 --> G;
-    G --> H;
-    H2 --> I;
-    I --> J[Evaluación de Resultados];
-    J --> K[Final];
+     
 ```
 
 ### Entrenamiento con Fit [Volver al Inicio](#párrafo-introductorio)
