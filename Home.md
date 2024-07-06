@@ -44,7 +44,7 @@
    - [Resultados con Datos Sintéticos](Resultados-con-Datos-Sintéticos)
    - [Resultados con Datos Reales](Resultados-con-Datos-Reales)
 
-9. [Implementación de DeepRC](Implementación-de-DeepRC)
+9. [Implementación de DeepRC]
    - [Teoría y Aplicaciones](Teoría-y-Aplicaciones)
    - [Ejemplos Prácticos](Ejemplos-Prácticos)
 
