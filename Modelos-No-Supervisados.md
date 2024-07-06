@@ -90,13 +90,18 @@ Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de
 graph TD
     A[Recolección de Señales EEG] --> B[Preprocesamiento];
     B --> C[Reservoir Computing];
-    C --> Estados_Neuronales((mts_state, mts_inter, mts_hilbert));
-    Estados_Neuronales --> D2[Cálculo de Distancia Coseno];
-    C --> D2;
-    D2 --> E2[Clusterización con K-means usando Matriz de Similitud];
-    Estados_Neuronales --> E1[Clusterización con K-means usando Estados Neuronales];
-    E1 --> F[Interpretación de Resultados];
-    D2 --> F;
+    B --> Estados_Neuronales((mts_state, mts_inter, mts_hilbert));
+    C --> Tratamiento_Estados[Tratamiento de Estados Neuronales];
+    Tratamiento_Estados --> Aplicacion_Kmeans[Aplicación de K-means en Estados Neuronales];
+    Aplicacion_Kmeans --> Calculo_Metricas1[Cálculo de Métricas y Evaluación del Modelo];
+    Calculo_Metricas1 --> Interpretacion1[Interpretación de Resultados];
+    Interpretacion1 --> Final1[Final];
+
+    C --> Calculo_Distancia[Calculo de Distancia y Matriz de Similitud];
+    Calculo_Distancia --> Aplicacion_Kmeans2[Aplicación de K-means en Matriz de Similitud];
+    Aplicacion_Kmeans2 --> Calculo_Metricas2[Cálculo de Métricas y Evaluación del Modelo];
+    Calculo_Metricas2 --> Interpretacion2[Interpretación de Resultados];
+    Interpretacion2 --> Final2[Final];
 
 ```
 #### Opción 1: Utilizar MyRC directamente para clustering
