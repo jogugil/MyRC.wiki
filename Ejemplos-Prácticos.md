@@ -1,6 +1,11 @@
 # Implementación y Uso DeepMyRC
 
-En el módulo *myrc.py* se implementa la clase *MyDeepRC* basada en las dos clases implementads en el mismo módulo {*MyESN*,*MyRC*}. Por tanto, al igual que la clase *MyRC* se configura mediante el diccionario *config*, la clase DeepMyRC tambien se configurará con un mismo diccionario añadiendo tantos componentes de joperparñametros como capas internas ESN se deseen tener. 
+En el archivo `myrc.py`, se encuentra la implementación de la clase `MyDeepRC`, la cual expande las funcionalidades de las clases `MyESN` y `MyRC` también presentes en dicho módulo. Similar a cómo la clase `MyRC` se configura mediante un diccionario `config`, la clase `MyDeepRC` se configura de manera similar utilizando el mismo diccionario. Sin embargo, en este caso, se pueden añadir componentes adicionales de hiperparámetros para cada capa interna de ESN que se desee incorporar.
+
+`MyDeepRC` permite la configuración flexible de múltiples capas de reservorios Echo State Network (ESN) dentro de un único modelo. Cada capa interna puede ajustarse individualmente mediante parámetros específicos en el diccionario `config`, lo que facilita la adaptación del modelo a diferentes configuraciones experimentales y requisitos específicos de aplicación.
+
+Esta estructura modular no solo amplía la capacidad del modelo para capturar relaciones temporales complejas en los datos, sino que también proporciona una plataforma escalable para investigaciones y aplicaciones que requieren análisis profundo de señales temporales mediante Reservoir Computing. La capacidad de configurar cada capa interna de ESN de manera independiente permite explorar diversas arquitecturas de modelos para optimizar el rendimiento en tareas específicas, garantizando así una flexibilidad y adaptabilidad significativas en el proceso de desarrollo y experimentación.
+
 
 
 Un ejemplo de uso e implementación de la clase DeepRC se muestra a continuación:
