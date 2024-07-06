@@ -27,7 +27,7 @@
 
 5. [Reservoir Computing (RC)](Reservoir-Computing)
    - [Teoría de RC](Teoría-de-RC)
-   - [Implementación de RC](Implementación-de-RC)
+   - [Hiperparámetros del RC-ESN](hiperparametros)
 
 6. API y Módulos
      - [Clases y Funciones MyRC](API-MyRC)
