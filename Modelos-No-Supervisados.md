@@ -89,10 +89,10 @@ Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de
 ```mermaid
 graph TD
    A[Recolección de Señales EEG] --> B[Preprocesamiento]
-    B --> C[Reservoir Computing]
+    B --> C[Config - Reservoir Computing]
     C --> D[Obtención de Estados Neuronales]
     D --> E[mts_state, mts_inter, mts_hilbert]
-    E --> F1[Obtención de Estados Neuronales]
+    E --> F1[Tratamiento Estados Neuronales]
     F1 --> G1[Modelo No supervisado ,Clustering con K-means neuronal]
     E --> F2[Cálculo de Distancia Coseno]
     F2 --> G2[Modelo No supervisado ,Clustering con K-means de Similitud]
