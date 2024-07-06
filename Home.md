@@ -23,6 +23,8 @@
    - [Extracción de Características](Extracción-de-Características)
    - [Módulos y funciones implementadas](Modulos-eeg-implementadas)
 
+4. [Generación Datos Sintéticos EEG](Generación-de-datos-sintéticos)
+
 5. [Reservoir Computing (RC)](Reservoir-Computing)
    - [Teoría de RC](Teoría-de-RC)
    - [Implementación de RC](Implementación-de-RC)
@@ -32,6 +34,7 @@
      - [Clases y Funciones preprocesado señales EEG](API-EEG)
      - [Clases y Funciones extacción características señales EEG](extracción-EEG)
      - [Clases y Funciones auxiliares](funciones-auxiliares)
+
 7. [Uso del API MyRC](Uso-del-API-MyRC)
    - [Modelos de recosntrucción y predicción de señales EEG](Recosntrucción-y-predicción-de-eeg)
    - [Modelos No Supervisados](Modelos-No-Supervisados)
