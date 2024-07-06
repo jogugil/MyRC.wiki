@@ -41,3 +41,121 @@ La clase `MyRC` gestiona la lógica general del RC utilizando la capa interna de
   - `evaluate`: Método para evaluar el rendimiento del modelo en los datos de prueba, calculando métricas como la precisión y la puntuación F1.
 
 
+## Opciones de Configuración y Funcionalidad
+
+La configuración del framework es altamente personalizable, permitiendo ajustar diversos parámetros que afectan el comportamiento y el rendimiento del modelo. A continuación se detallan las opciones de configuración y su funcionalidad, divididas en bloques distintivos.
+
+### Parámetros de Configuración del Reservorio
+
+#### 0. Entrada de Datos y Capa de Entrada del RC: ESN
+
+- **`use_input_layer`**: `True` si se desea una capa de entrada tipo torch o simplemente una capa lineal.
+- **`input_size`**: Tamaño del vector de entrada de datos al RC, debe coincidir con el número de canales o variables de la serie temporal.
+- **`use_input_bias`**: `True` si se desea bias en la combinación lineal de la capa de entrada.
+- **`input_scaling`**: Escalado de los datos de entrada.
+
+#### 1. Hiperparámetros Relacionados con la Capa Interna del RC (ESN)
+
+- **`n_internal_units`**: Número de neuronas de la capa interna del ESN.
+- **`bidir`**: `True` si se desea procesar los vectores de forma bidireccional (izquierda a derecha y derecha a izquierda).
+- **`circle`**: `True` si las neuronas internas tienen una arquitectura circular de las interconexiones.
+- **Inicialización de Pesos**:
+  - **`init_type`**: Tipo de inicialización (`'trunc_normal'`, `'rand'`, `'orthogonal'`, `'binorm'`).
+  - **`init_std`**: Desviación estándar para la inicialización truncada normal.
+  - **`init_mean`**: Media para la inicialización truncada normal.
+
+#### 2. Estado Interno de las Neuronas Internas del ESN
+
+- **`spectral_radius`**: Mayor valor propio del reservorio, afecta la estabilidad y capacidad de memoria del reservorio.
+- **`leak`**: Cantidad de fuga en la actualización del estado del reservorio.
+- **`nonlinearity`**: Tipo de función de activación (`'tanh'`, `'relu'`).
+- **`connectivity`**: Porcentaje de conexiones no nulas en el reservorio.
+- **`noise_level`**: Nivel de ruido en la actualización del estado del reservorio.
+
+#### 3. Plasticidad Intrínseca o Sináptica en la Capa Interna del RC
+
+- **`plasticity_synaptic`**: Tipo de plasticidad sináptica (`'hebb'`, `'oja'`, `'covariance'`, `'bcm'`).
+  - **`theta_m`**: Parámetro de la plasticidad sináptica.
+  - **`learning_rate`**: Tasa de aprendizaje para la plasticidad sináptica.
+- **`plasticity_intrinsic`**: Tipo de plasticidad intrínseca (`'excitability'`, `'activation_function'`).
+  - **`new_activation_function`**: Nueva función de activación.
+  - **`excitability_factor`**: Factor de excitabilidad.
+
+### Parámetros de Configuración del RC
+
+#### 4. Funcionalidad General del RC
+
+- **`n_drop`**: Número de estados transitorios a eliminar (`None` o un valor entero).
+- **`washout`**: Método de eliminación de transitorios (`'init'` para eliminar los iniciales, `'rand'` para eliminar de forma aleatoria).
+- **`mts_rep`**: Representación interna de los estados del ESN (`'reservoir'`, `'output'`, `'last'`, `'mean'`, `'id'`, `'state'`).
+  - Si `mts_rep` es `'output'`, `'reservoir'`, `'last'`, `'mean'`, `'id'`, o `'state'`, se procesará la representación de los estados del ESN de manera diferente.
+- **`w_ridge_embedding`**: Coeficiente de ridge para la representación `reservoir` o `output`.
+- **`dimred_method`**: Método de reducción de dimensionalidad (`None`, `'pca'`, `'tenpca'`).
+- **`n_dim`**: Dimensiones resultantes después de la reducción de dimensionalidad.
+
+#### 5. Lectura y Clasificación de Resultados del RC
+
+- **`readout_type`**: Tipo de lectura para la clasificación (`None`, `'lin'`, `'mlp'`, `'svm'`).
+  - Si `readout_type` es `'svm'`:
+    - **`svm_kernel`**: Tipo de kernel SVM (`'linear'`, `'rbf'`).
+    - **`svm_gamma`**: Ancho del kernel RBF.
+    - **`svm_C`**: Regularización para el hiperplano SVM.
+  - Si `readout_type` es `'lin'`:
+    - **`w_ridge`**: Regularización de la regresión de ridge.
+  - Si `readout_type` es `'mlp'`:
+    - **`num_epochs`**: Número de épocas para entrenar el MLP.
+    - **`mlp_layout`**: Neuronas en cada capa del MLP.
+    - **`mlp_batch_size`**: Tamaño del batch para el entrenamiento del MLP.
+    - **`mlp_learning_rate`**: Tasa de aprendizaje del MLP.
+    - **`mlp_learning_rate_type`**: Tipo de tasa de aprendizaje (`'constant'`, `'adaptive'`).
+
+- **`threshold`**: Umbral para transformar las probabilidades de salida en clases.
+
+- **`device`**: Dispositivo de computación (`'cpu'` por ahora, con planes futuros para incluir GPU).
+
+### Ejemplo de Configuración Completa
+
+```python
+config = {
+    'seed': 0,
+    'init_type': 'trunc_normal',
+    'init_std': 0.012494058057292,
+    'init_mean': 0,
+    'input_size': num_input,
+    'n_internal_units': num_input*10,
+    'spectral_radius': 0.9768062091353779,
+    'leak': 0.40015445670967714,
+    'input_scaling': 0.10,
+    'nonlinearity': 'tanh',
+    'connectivity': 0.4987369354144345,
+    'noise_level': 0.4168006437937484,
+    'n_drop': None,
+    'washout': 'init',
+    'w_ridge_embedding': 13.914659707761514,
+    'mts_rep': 'output',
+    'bidir': True,
+    'circle': False,
+    'dimred_method': None,
+    'n_dim': 10,
+    'use_input_bias': True,
+    'use_input_layer': True,
+    'readout_type': None,
+    'threshold': 0.3,
+    'svm_kernel': 'linear',
+    'svm_gamma': 0.005,
+    'svm_C': 5.0,
+    'w_ridge': 5.0,
+    'w_l2': 0.01,
+    'num_epochs': 2000,
+    'mlp_layout': (10, 10),
+    'mlp_batch_size': 32,
+    'mlp_learning_rate': 0.01,
+    'mlp_learning_rate_type': 'constant',
+    'plasticity_synaptic': None,  # 'hebb', 'oja', 'covariance', 'bcm'
+    'theta_m': 0.01,
+    'learning_rate': 0.1,
+    'plasticity_intrinsic': None,  # 'excitability', 'activation_function'
+    'new_activation_function': 'tanh',
+    'excitability_factor': 0.01,
+    'device': 'cpu'
+}
