@@ -1,6 +1,5 @@
 Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritmos de aprendizaje automático para identificar patrones y agrupar sujetos en función de sus similitudes neuronales.
 
-
 ### 1. Recolección de Señales EEG
 - Tenemos señales EEG de 47 sujetos, en concreto 23 sujetos jóvenes y 24 sujetos mayores. Estas señales reflejan la actividad eléctrica del cerebro y son utilizadas para estudiar su funcionamiento.
 
@@ -8,9 +7,9 @@ Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritm
 
 - Realizamos un preprocesado previo de las señales, filtrando la señal y eliminando artefactos con el método ICA (Este último método se aplica de forma opcional y se testean los resultados sin eliminación de artefactos y eliminando artefactos).
 
-- Posteriormente, se utiliza el modelo de Reservoir Computing, que es una técnica de aprendizaje automático para procesar las señales EEG. Esta técnica es particularmente buena para manejar datos secuenciales y temporales, como las señales EEG.
+- Posteriormente, utilizamos el modelo de Reservoir Computing, que es una técnica de aprendizaje automático para procesar las señales EEG. Esta técnica es particularmente buena para manejar datos secuenciales y temporales, como las señales EEG.
 
-- Al procesar las señales EEG con Reservoir Computing, se obtienen estados neuronales. Estos estados son representaciones de la dinámica de las señales EEG en un espacio de características de alta dimensión.
+- Al procesar las señales EEG con Reservoir Computing, obtenemos estados neuronales. Estos estados son representaciones de la dinámica de las señales EEG en un espacio de características de alta dimensión.
 
 ### 3. Cálculo de la Distancia Coseno
 
@@ -18,7 +17,7 @@ Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritm
 
 - Calculamos la distancia coseno entre los estados neuronales de los diferentes sujetos. La distancia coseno mide la similitud entre dos vectores en un espacio de alta dimensión. En este caso, permite cuantificar cuán similares son los estados neuronales entre los diferentes sujetos.
 
-- Al hacer esto, se obtiene una matriz de similitud, donde cada elemento de la matriz representa la similitud entre dos sujetos.
+- Al hacer esto, obtenemos una matriz de similitud, donde cada elemento de la matriz representa la similitud entre dos sujetos.
 
 ### 4. Clusterización con K-means
 
@@ -32,29 +31,29 @@ Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritm
 
 - La matriz de similitud calculada permite identificar qué sujetos tienen patrones de actividad cerebral similares. Esta información es útil para entender cómo diferentes individuos pueden tener respuestas neuronales parecidas bajo ciertas condiciones experimentales o estímulos.
 
-### Agrupamientos de Sujetos                                                                       [Volver al Inicio](#párrafo-introductorio)
+### Agrupamientos de Sujetos [Volver al Inicio](#párrafo-introductorio)
 
-- Al aplicar K-means a la matriz de similitud, se identifican subgrupos de sujetos con patrones de actividad cerebral similares. Esto puede ayudar a descubrir diferentes subtipos de respuestas neuronales en la población estudiada.
+- Al aplicar K-means a la matriz de similitud, identificamos subgrupos de sujetos con patrones de actividad cerebral similares. Esto puede ayudar a descubrir diferentes subtipos de respuestas neuronales en la población estudiada.
 
-- Por ejemplo, podrías encontrar que ciertos grupos de sujetos tienen respuestas neuronales parecidas durante una tarea cognitiva específica, lo que podría indicar que estos sujetos comparten ciertas características neurofisiológicas o comportamentales.
+- Por ejemplo, podríamos encontrar que ciertos grupos de sujetos tienen respuestas neuronales parecidas durante una tarea cognitiva específica, lo que podría indicar que estos sujetos comparten ciertas características neurofisiológicas o comportamentales.
 
 ## Opciones y Razones [Volver al Inicio](#párrafo-introductorio)
 
 ### Usar Otros Métodos de Similaridad 
 
-- Podrías considerar el uso de otras métricas de similitud, como la distancia Euclidiana o la correlación de Pearson, dependiendo de qué aspecto de la similitud neuronal sea más relevante para tu estudio. Hemos comprobado que la distancia coseno es la que mejores resultados nos aporta para la resolución del problema.
+- Podríamos considerar el uso de otras métricas de similitud, como la distancia Euclidiana o la correlación de Pearson, dependiendo de qué aspecto de la similitud neuronal sea más relevante para nuestro estudio. Hemos comprobado que la distancia coseno es la que mejores resultados nos aporta para la resolución del problema.
 
 - La distancia coseno es adecuada para medir la orientación entre vectores, pero otras métricas podrían captar diferentes aspectos de la similitud.
 
 ### Probar Diferentes Algoritmos de Clustering
 
-- Además de K-means, podrías usar otros algoritmos de clustering como DBSCAN o el clustering jerárquico, que pueden capturar diferentes estructuras en los datos y podrían ser más adecuados dependiendo de la naturaleza de tus datos.
+- Además de K-means, podríamos usar otros algoritmos de clustering como DBSCAN o el clustering jerárquico, que pueden capturar diferentes estructuras en los datos y podrían ser más adecuados dependiendo de la naturaleza de nuestros datos.
 
 - K-means asume que los clusters son esféricos y de tamaño similar, lo cual puede no ser cierto para datos neurocientíficos complejos.
 
-Notar que se han probado otros métodos como el clustering jerárquico, obteniendo peores resultados debido a la rigidez del método, y DBSCAN, que es muy sensible a sus hiperparámetros, lo que complica aún más la resolución de agrupamiento de los sujetos por métodos no supervisados. Además de K-means, hemos probado mixturas gaussianas obteniendo las métricas asociadas y comparables con K-means, que se muestran en los resultados.
+Notar que hemos probado otros métodos como el clustering jerárquico, obteniendo peores resultados debido a la rigidez del método, y DBSCAN, que es muy sensible a sus hiperparámetros, lo que complica aún más la resolución de agrupamiento de los sujetos por métodos no supervisados. Además de K-means, hemos probado mixturas gaussianas obteniendo las métricas asociadas y comparables con K-means, que se muestran en los resultados.
 
-También se han desarrollado otras funciones auxiliares con modelos de manifold como ISomap, LLE o UMAP. Además, hemos creado también una representación visual con t-SNE. Los resultados obtenidos en todos los casos son muy similares a los obtenidos con K-means, por ello mostramos K-means, dejando las funciones auxiliares desarrolladas en las librerías Python implementadas por si alguien desea utilizar dichos métodos.
+También hemos desarrollado otras funciones auxiliares con modelos de manifold como ISomap, LLE o UMAP. Además, hemos creado también una representación visual con t-SNE. Los resultados obtenidos en todos los casos son muy similares a los obtenidos con K-means, por ello mostramos K-means, dejando las funciones auxiliares desarrolladas en las librerías Python implementadas por si alguien desea utilizar dichos métodos.
 
 ### Usar Estados Neuronales de Reservoir Computing en vez de Matriz de Similitud
 
@@ -70,20 +69,20 @@ Agrupamientos de Sujetos: Los clusters ahora no solo agrupan sujetos basados en 
 
 #### Para implementar esta opción alternativa, adaptaríamos el flujo de trabajo de la siguiente manera:
 
- - Obtención de Estados Neuronales: Utilizar Reservoir Computing para generar estados neuronales a partir de las señales EEG de cada sujeto.
+- *Obtención de Estados Neuronales:* Utilizar Reservoir Computing para generar estados neuronales a partir de las señales EEG de cada sujeto.
 
- - Clusterización con K-means: Aplicar K-means directamente a los estados neuronales obtenidos para agrupar a los sujetos en clusters basados en la similitud de sus perfiles neuronales internos.
+- *Clusterización con K-means:* Aplicar K-means directamente a los estados neuronales obtenidos para agrupar a los sujetos en clusters basados en la similitud de sus perfiles neuronales internos.
 
- - Evaluación: Evaluar los clusters obtenidos utilizando métricas de validación interna como el índice de silueta para asegurar la robustez y coherencia de los grupos identificados.
+- *Evaluación:* Evaluar los clusters obtenidos utilizando métricas de validación interna como el índice de silueta para asegurar la robustez y coherencia de los grupos identificados.
 
 Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de las similitudes neuronales entre sujetos, sino que también podría proporcionar insights más profundos sobre las variaciones neurofisiológicas dentro de la población estudiada.
 
-
 ### Validación de Clusters [Volver al Inicio](#párrafo-introductorio)
 
-- Es importante validar los clusters obtenidos. Podrías usar métodos de validación interna como el índice de silueta o métodos de validación externa si tienes información adicional sobre los sujetos que podría correlacionarse con los clusters encontrados.
+- Es importante validar los clusters obtenidos. Podríamos usar métodos de validación interna como el índice de silueta o métodos de validación externa si tenemos información adicional sobre los sujetos que podría correlacionarse con los clusters encontrados.
 
-- Validar los clusters te ayudará a asegurarte de que los grupos identificados son robustos y significativos.
+- Validar los clusters nos ayudará a asegurarnos de que los grupos identificados son robustos y significativos.
+
 
 ## Diagrama de Procesos No Supervisado [Volver al Inicio](#párrafo-introductorio)
 
@@ -97,3 +96,74 @@ graph TD
     D2 --> E2[Clusterización con K-means usando Matriz de Similitud]
     E1 --> F[Interpretación de Resultados]
     E2 --> F
+
+#### Opción 1: Utilizar MyRC directamente para clustering
+
+En esta opción, utilizaremos MyRC para realizar el clustering directamente sobre los datos de entrada. Para ello, ajustaremos MyRC y luego aplicaremos métodos de clustering sobre los estados internos obtenidos.
+
+A continuación se presenta un ejemplo de cómo utilizar MyRC para clustering en Python:
+
+```python
+num_input = X.shapoe [2] # número de canales o variables
+config_clus = {
+        'seed':0,
+        'init_type':'trunc_normal',
+        'init_std': 0.012494058057292,
+        'init_mean':0,
+        'input_size': num_input,
+        'n_internal_units': num_input*10,
+        'spectral_radius': 0.9768062091353779,
+        'leak': 0.40015445670967714,
+        'input_scaling': 0.10,
+        'nonlinearity': 'tanh',
+        'connectivity': 0.4987369354144345,
+        'noise_level': 0.4168006437937484,
+        'n_drop': None,
+        'washout':'init',
+        'w_ridge_embedding':13.914659707761514,
+        'mts_rep': 'output',
+        'bidir': True,
+        'circle': False,
+        'dimred_method': None,
+        'n_dim': 10,
+        'use_input_bias':True,
+        'use_input_layer': True,
+        'readout_type': None,
+        'threshold':0.3,
+        'svm_kernel': 'linear',
+        'svm_gamma': 0.005,
+        'svm_C': 5.0,
+        'w_ridge': 5.0,
+        'w_l2': 0.01,
+        'num_epochs': 2000,
+        'mlp_layout': (10, 10),
+        'mlp_batch_size': 32,
+        'mlp_learning_rate': 0.01,
+        'mlp_learning_rate_type': 'constant',
+        'plasticity_synaptic':None, # 'hebb'.'oja', 'covariance','bcm'
+        'theta_m':0.01,
+        'learning_rate':0.1,
+        'plasticity_intrinsic':None, # 'excitability', 'activation_function'
+        'new_activation_function':'tanh',
+        'excitability_factor':0.01,
+        'device': 'cpu'
+    }
+# Configuración y ajuste de MyESN para obtener estados internos
+model_clus = MyESN(config_clus)
+model_clus.plot_spectral_graph()
+
+# Normalización de los datos de entrada
+X_normalized = standardize_eeg_signals_opt(X)
+
+# Instanciar y ajustar el modelo MyRC
+my_rc_clus = MyRC(model_clus, config_clus)
+result_rc = my_rc_clus.fit(X_normalized)
+
+# Obtener los estados internos y aplicar clustering (ejemplo con K-means)
+rc_state = result_rc[0]  # Estados internos del modelo
+from sklearn.cluster import KMeans
+kmeans = KMeans(n_clusters=5, random_state=0)
+clusters = kmeans.fit_predict(rc_state)
+
+# Resultados de clustering
+print(clusters)
