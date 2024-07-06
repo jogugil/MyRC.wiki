@@ -26,7 +26,8 @@
 5. [Reservoir Computing (RC)](Reservoir-Computing)
    - [Teoría de RC](Teoría-de-RC)
    - [Implementación de RC](Implementación-de-RC)
-6. [API y Módulos] 
+
+6. API y Módulos
      - [Clases y Funciones MyRC](API-MyRC)
      - [Clases y Funciones preprocesado señales EEG](API-EEG)
      - [Clases y Funciones extacción características señales EEG](extracción-EEG)
