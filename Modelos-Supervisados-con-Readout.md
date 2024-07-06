@@ -2,7 +2,28 @@
 
 Para utilizar MyRC con modelos supervisados y diferentes tipos de readouts como SVM, MLP, y regresión lineal (ridge), se sigue un proceso estándar de entrenamiento y evaluación.
 
-### Entrenamiento con Fit
+## Diagrama de Procesos Supervisado 
+
+```mermaid
+graph TD
+    A[Recolección de Señales EEG] --> B[Preprocesamiento];
+    B --> C[Configuración - Reservoir Computing];
+    C --> D[Obtención de Estados Neuronales];
+    D --> E[Estados Neuronales (mts_state, mts_inter, mts_hilbert)];
+    E --> F1[Tratamiento Estados Neuronales];
+    F1 --> G1[Selección de Readout (svm, ovr, mlp, lin)];
+    G1 --> H1[Aplicación modelo supervisado];
+    H1 --> I[Interpretación de Resultados];
+
+    E --> F2[Cálculo de Distancia Coseno];
+    F2 --> G2[Selección de Readout (svm, ovr, mlp, lin)];
+    G2 --> H2[Aplicación modelo supervisado];
+    H2 --> I;
+
+    I --> J[Final];
+```
+
+### Entrenamiento con Fit [Volver al Inicio](#párrafo-introductorio)
 
 Primero, se entrena el modelo MyRC utilizando el método `fit`, pasando los datos de entrenamiento (`X_train` y `y_train`):
 
@@ -17,7 +38,7 @@ my_rc = MyRC(model_clus, config_clus)
 my_rc.fit(X_normalized_train, y_train)
 ```
 
-#### Evaluación con Fit Evaluate
+#### Evaluación con Fit Evaluate [Volver al Inicio](#párrafo-introductorio)
 
 Después de entrenar el modelo, se utiliza el método fit_evaluate para evaluar el rendimiento del modelo en datos de prueba (X_test y y_test):
 
@@ -26,7 +47,7 @@ X_normalized_test = standardize_eeg_signals_opt(X_test)
 accuracy = my_rc.fit_evaluate(X_normalized_test, y_test)
 print(f'Accuracy on test set: {accuracy}')
 ```
-## Modelos ML Utilizados
+## Modelos ML Utilizados [Volver al Inicio](#párrafo-introductorio)
 
 En el API de MyRC, se pueden utilizar diferentes readouts para la clasificación supervisada, cada uno con sus parámetros de configuración específicos:
 
@@ -47,7 +68,7 @@ En el API de MyRC, se pueden utilizar diferentes readouts para la clasificación
 
 Estos readouts permiten adaptar MyRC para tareas de clasificación supervisada, ajustando los parámetros según las necesidades específicas del problema.
 
-## Ejemplo de Uso de MyRC con Readout SVM
+## Ejemplo de Uso de MyRC con Readout SVM [Volver al Inicio](#párrafo-introductorio)
 
 ```python
 # Configuración del modelo MyESN y MyRC con readout SVM
@@ -124,7 +145,9 @@ print('Classification Report:')
 print(report["classification_report"])
 
 ```
+#### Interpretación de resultados: [Volver al Inicio](#párrafo-introductorio)
 Los resultados se muestran en este formato:
+
 | Metric            | Value |
 |-------------------|-------|
 | Accuracy          | 1.0   |
