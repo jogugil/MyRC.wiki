@@ -25,7 +25,7 @@
 5. [Reservoir Computing (RC)](Reservoir-Computing)
    - [Teoría de RC](Teoría-de-RC)
    - [Implementación de RC](Implementación-de-RC)
-   - [Explicación del API y Módulos](Explicación-del-API-y-Módulos)
+   - [API y Módulos](API-y-Módulos)
      - [Clases y Funciones Auxiliares](Clases-y-Funciones-Auxiliares)
 
 6. [Scripts y Herramientas](Scripts-y-Herramientas)
