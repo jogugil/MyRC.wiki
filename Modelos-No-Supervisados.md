@@ -92,16 +92,16 @@ graph TD
     B --> C[Reservoir Computing];
     C --> D[Estados_Neuronales((mts_state, mts_inter, mts_hilbert))];
     D --> Tratamiento_EstadosE1[Tratamiento de Estados Neuronales];
-    E1 --> Aplicacion_No_SupervisadoF1[Aplicación módelo No Supervisado (K-means) en Estados Neuronales];
-    F --> Calculo_MetricasG[Cálculo de Métricas y Evaluación del Modelo];
-    G --> InterpretacionH[Interpretación de Resultados];
-    H --> FinalI[Final];
+    Tratamiento_EstadosE1 --> Aplicacion_No_SupervisadoF1[Aplicación modelo No Supervisado (K-means) en Estados Neuronales];
+    Aplicacion_No_SupervisadoF1 --> Calculo_MetricasG1[Cálculo de Métricas y Evaluación del Modelo];
+    Calculo_MetricasG1 --> InterpretacionH1[Interpretación de Resultados];
+    InterpretacionH1 --> FinalI1[Final];
 
     D --> Calculo_DistanciaE2[Calculo de Distancia y Matriz de Similitud];
-    E2 --> Aplicacion_No_SupervisadoF2[Aplicación módelo No Supervisado (K-means) en Matriz de Similitud];
-    F2 --> Calculo_MetricasG[Cálculo de Métricas y Evaluación del Modelo];
-    G --> IInterpretacionH[Interpretación de Resultados];
-    H --> FinalI[Final];
+    Calculo_DistanciaE2 --> Aplicacion_No_SupervisadoF2[Aplicación modelo No Supervisado (K-means) en Matriz de Similitud];
+    Aplicacion_No_SupervisadoF2 --> Calculo_MetricasG2[Cálculo de Métricas y Evaluación del Modelo];
+    Calculo_MetricasG2 --> InterpretacionH2[Interpretación de Resultados];
+    InterpretacionH2 --> FinalI2[Final];
 ```
 #### Opción 1: Utilizar MyRC directamente para clustering
 
