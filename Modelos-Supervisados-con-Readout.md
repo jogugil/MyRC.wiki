@@ -143,3 +143,36 @@ Los resultados se muestran en este formato:
 |   macro avg   |    1.00   |  1.00  |   1.00   |    8    |
 | weighted avg |    1.00   |  1.00  |   1.00   |    8    |
 | samples avg  |    1.00   |  1.00  |   1.00   |    8    |
+
+## Nota sobre Opciones y Líneas de Investigación
+
+Al igual que en el caso de los modelos no supervisados, en el contexto supervisado de MyRC también existen diversas opciones y líneas de investigación dependiendo de los datos con los que se trabaje:
+
+```python
+# Preparación de los datos para análisis y clustering
+mts_state = rc_state.reshape(rc_state.shape[0], -1)  # Ajuste al formato adecuado
+mts_inter = input_repr
+mts_hilbert = environment_hilbert(mts_state)
+
+# Aplicación de clustering (ejemplo con K-means)
+# Podemos aplicar K-means a diferentes aspectos:
+# - mts_state: estudiamos los patrones internos de la dinámica temporal de la activación asociadas a las neuronas internas.
+# - mts_inter: similar a mts_state pero utilizando la representación de estos estados internos.
+# - mts_hilbert: obtenemos la envolvente de actividad de las neuronas.
+
+# Además, en lugar de trabajar con los estados internos o la dinámica temporal, podríamos obtener la similitud entre sujetos
+# y trabajar con dicha similitud. En este caso, trabajaríamos sobre la similitud entre estados neuronales de los sujetos.
+similarity_matrix_state = cosine_similarity(mts_state)
+np.fill_diagonal(similarity_matrix_state, 0)
+
+similarity_matrix_inter = cosine_similarity(mts_inter)
+np.fill_diagonal(similarity_matrix_inter, 0)
+
+similarity_matrix_hilbert = cosine_similarity(mts_hilbert)
+np.fill_diagonal(similarity_matrix_hilbert, 0)
+
+# Puedes seleccionar una vía de estudio:
+# - Estados internos: mts_state, mts_inter o mts_hilbert
+# - Similitud: similarity_matrix_state, similarity_matrix_inter, similarity_matrix_hilbert
+```
+En este caso, ***al igual que en el enfoque no supervisado, es crucial considerar cuidadosamente qué tipo de datos se utilizan para poder evaluar correctamente los resultados y derivar conclusiones significativas y pertinentes para la discusión. Es importante seleccionar la metodología más adecuada según el tipo de análisis y los objetivos específicos del estudio.***
