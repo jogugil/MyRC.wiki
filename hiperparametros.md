@@ -64,7 +64,7 @@ Donde \(\sigma\) representa el parámetro de ruido y \(\xi(t)\) es una variable 
 
 Los parámetros de fuga y el parámetro de ruido son importantes para ajustar la dinámica del reservorio y la capacidad del modelo para manejar la incertidumbre en los datos de entrada. Su inclusión en las ecuaciones diferenciales del Reservoir Computing amplía la capacidad del modelo para capturar la complejidad de los datos y mejorar el rendimiento general del sistema.
 
-### Consideraciones Adicionales
+### Consideraciones Adicionales [Volver al Inicio](#Hiperparámetros)
 
 #### Escalado de Entradas
 
