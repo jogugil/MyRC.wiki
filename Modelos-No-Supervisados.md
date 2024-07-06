@@ -97,7 +97,7 @@ graph TD
     Calculo_Metricas1 --> Interpretacion1[Interpretación de Resultados];
     Interpretacion1 --> Final1[Final];
 
-    C --> Calculo_Distancia[Calculo de Distancia y Matriz de Similitud];
+    B --> Calculo_Distancia[Calculo de Distancia y Matriz de Similitud];
     Calculo_Distancia --> Aplicacion_Kmeans2[Aplicación de K-means en Matriz de Similitud];
     Aplicacion_Kmeans2 --> Calculo_Metricas2[Cálculo de Métricas y Evaluación del Modelo];
     Calculo_Metricas2 --> Interpretacion2[Interpretación de Resultados];
