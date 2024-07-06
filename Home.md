@@ -26,15 +26,11 @@
 5. [Reservoir Computing (RC)](Reservoir-Computing)
    - [Teoría de RC](Teoría-de-RC)
    - [Implementación de RC](Implementación-de-RC)
-   - [API y Módulos](API-y-Módulos)
-     - [Clases y Funciones Auxiliares](Clases-y-Funciones-Auxiliares)
-
-6. [Scripts y Herramientas](Scripts-y-Herramientas)
-   - [Creación de Datasets](Creación-de-Datasets)
-     - [Selección de Canales](Selección-de-Canales)
-   - [Datos Sintéticos](Datos-Sintéticos)
-     - [Metodologías Aplicadas](Metodologías-Aplicadas)
-
+6. [API y Módulos] 
+     - [Clases y Funciones MyRC](API-MyRC)
+     - [Clases y Funciones preprocesado señales EEG](API-EEG)
+     - [Clases y Funciones extacción características señales EEG](extracción-EEG)
+     - [Clases y Funciones auxiliares](funciones-auxiliares)
 7. [Uso del API MyRC](Uso-del-API-MyRC)
    - [Modelos No Supervisados](Modelos-No-Supervisados)
    - [Modelos Supervisados con Readout](Modelos-Supervisados-con-Readout)
