@@ -1,4 +1,4 @@
- ## Entrenamiento y Evaluación de Modelos Supervisados con Readout en MyRC
+ # Modelos Supervisados con Readout en MyRC
 
 Para utilizar MyRC con modelos supervisados y diferentes tipos de readouts como SVM, MLP, y regresión lineal (ridge), se sigue un proceso estándar de entrenamiento y evaluación.
 
@@ -21,7 +21,7 @@ graph TD
      
 ```
 
-### Entrenamiento con Fit [Volver al Inicio](#párrafo-introductorio)
+### Entrenamiento con Fit [Volver al Inicio](#Modelos-Supervisado-con-Readout-en-MyRC)
 
 Primero, se entrena el modelo MyRC utilizando el método `fit`, pasando los datos de entrenamiento (`X_train` y `y_train`):
 
@@ -36,7 +36,7 @@ my_rc = MyRC(model_clus, config_clus)
 my_rc.fit(X_normalized_train, y_train)
 ```
 
-#### Evaluación con Fit Evaluate [Volver al Inicio](#párrafo-introductorio)
+#### Evaluación con Fit Evaluate [Volver al Inicio](#Modelos-Supervisado-con-Readout-en-MyRC)
 
 Después de entrenar el modelo, se utiliza el método fit_evaluate para evaluar el rendimiento del modelo en datos de prueba (X_test y y_test):
 
@@ -45,7 +45,7 @@ X_normalized_test = standardize_eeg_signals_opt(X_test)
 accuracy = my_rc.fit_evaluate(X_normalized_test, y_test)
 print(f'Accuracy on test set: {accuracy}')
 ```
-## Modelos ML Utilizados [Volver al Inicio](#párrafo-introductorio)
+## Modelos ML Utilizados [Volver al Inicio](#Modelos-Supervisado-con-Readout-en-MyRC)
 
 En el API de MyRC, se pueden utilizar diferentes readouts para la clasificación supervisada, cada uno con sus parámetros de configuración específicos:
 
@@ -66,10 +66,10 @@ En el API de MyRC, se pueden utilizar diferentes readouts para la clasificación
 
 Estos readouts permiten adaptar MyRC para tareas de clasificación supervisada, ajustando los parámetros según las necesidades específicas del problema.
 
-## Ejemplo de Uso de MyRC con Readout SVM [Volver al Inicio](#párrafo-introductorio)
+## Ejemplo de Uso de MyRC con Readout SVM [Volver al Inicio](#Modelos-Supervisado-con-Readout-en-MyRC)
 
 ```python
-# Configuración del modelo MyESN y MyRC con readout SVM
+# Configuración del modelo MyESN y MyRC con readout SVM 
 config_clas = {
     'seed': 1,
     'init_type': 'orthogonal',
@@ -165,7 +165,7 @@ Los resultados se muestran en este formato:
 | weighted avg |    1.00   |  1.00  |   1.00   |    8    |
 | samples avg  |    1.00   |  1.00  |   1.00   |    8    |
 
-## Nota sobre Opciones y Líneas de Investigación
+## Nota sobre Opciones y Líneas de Investigación [Volver al Inicio](#Modelos-Supervisado-con-Readout-en-MyRC)
 
 Al igual que en el caso de los modelos no supervisados, en el contexto supervisado de MyRC también existen diversas opciones y líneas de investigación dependiendo de los datos con los que se trabaje:
 
