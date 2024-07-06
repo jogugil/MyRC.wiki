@@ -1,8 +1,5 @@
-## Párrafo Introductorio
+Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritmos de aprendizaje automático para identificar patrones y agrupar sujetos en función de sus similitudes neuronales.
 
-El proceso desarrollado para el uso de Reservoir Computing (RC) sobre los datos de jóvenes, adultos y mayores en un método no supervisado se detalla a continuación. Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritmos de aprendizaje automático para identificar patrones y agrupar sujetos en función de sus similitudes neuronales.
-
-## Sección Completa Corregida
 
 ### 1. Recolección de Señales EEG
 - Tenemos señales EEG de 47 sujetos, en concreto 23 sujetos jóvenes y 24 sujetos mayores. Estas señales reflejan la actividad eléctrica del cerebro y son utilizadas para estudiar su funcionamiento.
