@@ -1,5 +1,5 @@
 ## API y Módulos para MyRC
-## Párrafo Introductorio
+ 
 En nuestro framework para trabajar con el módulo de Reservoir Computing (RC) usando Echo State Networks (ESN), hemos dividido la funcionalidad en dos clases principales: `MyESN` y `MyRC`. La clase `MyESN` implementa la capa interna del RC, manejando las dinámicas del reservorio y actualizando sus estados basados en las entradas y el estado anterior. Por otro lado, la clase `MyRC` se encarga de la lógica general del RC, gestionando el flujo de datos, aplicando configuraciones específicas y entrenando el modelo para diversas tareas.
 
 Dividir el framework en dos clases proporciona varias ventajas. Primero, permite una modularidad que facilita la construcción de arquitecturas RC profundas (deep RC) utilizando múltiples capas de ESN. Segundo, esta separación ofrece la flexibilidad para cambiar la lógica interna de la capa interna, permitiendo implementar otros tipos de reservorios en lugar de ESN, como Liquid State Machines o Random Projection Reservoirs. Esta estructura modular hace que el framework sea extensible y adaptable a diferentes tipos de aplicaciones y necesidades de investigación.
@@ -52,7 +52,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 - **`use_input_bias`**: `True` si se desea bias en la combinación lineal de la capa de entrada.
 - **`input_scaling`**: Escalado de los datos de entrada.
 
-#### 1. Hiperparámetros Relacionados con la Capa Interna del RC (ESN) [Volver al Inicio](#párrafo-introductorio)
+#### 1. Hiperparámetros Relacionados con la Capa Interna del RC (ESN) [Volver al Inicio](## API y Módulos para MyRC)
 
 - **`n_internal_units`**: Número de neuronas de la capa interna del ESN.
 - **`bidir`**: `True` si se desea procesar los vectores de forma bidireccional (izquierda a derecha y derecha a izquierda).
@@ -62,7 +62,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
   - **`init_std`**: Desviación estándar para la inicialización truncada normal.
   - **`init_mean`**: Media para la inicialización truncada normal.
 
-#### 2. Estado Interno de las Neuronas Internas del ESN [Volver al Inicio](#párrafo-introductorio)
+#### 2. Estado Interno de las Neuronas Internas del ESN [Volver al Inicio](## API y Módulos para MyRC)
 
 - **`spectral_radius`**: Mayor valor propio del reservorio, afecta la estabilidad y capacidad de memoria del reservorio.
 - **`leak`**: Cantidad de fuga en la actualización del estado del reservorio.
@@ -81,7 +81,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 
 ### Parámetros de Configuración del RC
 
-#### 4. Funcionalidad General del RC [Volver al Inicio](#párrafo-introductorio)
+#### 4. Funcionalidad General del RC [Volver al Inicio](### API y Módulos para MyRC)
 
 - **`n_drop`**: Número de estados transitorios a eliminar (`None` o un valor entero).
 - **`washout`**: Método de eliminación de transitorios (`'init'` para eliminar los iniciales, `'rand'` para eliminar de forma aleatoria).
@@ -111,7 +111,7 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
 
 - **`device`**: Dispositivo de computación (`'cpu'` por ahora, con planes futuros para incluir GPU).
 
-### Ejemplo de Configuración Completa [Volver al Inicio](#párrafo-introductorio)
+### Ejemplo de Configuración Completa [Volver al Inicio](## API y Módulos para MyRC)
 
 ```python
 config = {
