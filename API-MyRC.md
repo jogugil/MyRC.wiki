@@ -1,5 +1,5 @@
 ## API y Módulos para MyRC
-
+## Párrafo Introductorio
 En nuestro framework para trabajar con el módulo de Reservoir Computing (RC) usando Echo State Networks (ESN), hemos dividido la funcionalidad en dos clases principales: `MyESN` y `MyRC`. La clase `MyESN` implementa la capa interna del RC, manejando las dinámicas del reservorio y actualizando sus estados basados en las entradas y el estado anterior. Por otro lado, la clase `MyRC` se encarga de la lógica general del RC, gestionando el flujo de datos, aplicando configuraciones específicas y entrenando el modelo para diversas tareas.
 
 Dividir el framework en dos clases proporciona varias ventajas. Primero, permite una modularidad que facilita la construcción de arquitecturas RC profundas (deep RC) utilizando múltiples capas de ESN. Segundo, esta separación ofrece la flexibilidad para cambiar la lógica interna de la capa interna, permitiendo implementar otros tipos de reservorios en lugar de ESN, como Liquid State Machines o Random Projection Reservoirs. Esta estructura modular hace que el framework sea extensible y adaptable a diferentes tipos de aplicaciones y necesidades de investigación.
