@@ -81,3 +81,125 @@ La selección óptima de hiperparámetros requiere una validación cuidadosa y p
 ---
 
 Al comprender y ajustar estos hiperparámetros, se puede optimizar el rendimiento del Reservoir Computing en diversas aplicaciones, como el análisis de señales EEG, mejorando tanto la precisión como la eficiencia del modelo.
+
+
+## Ejemplo de Diccionario de Configuración para los hiperparámetros: [Volver al Inicio](#Hiperparámetros)
+
+      config = {
+            'seed': 0,
+            'init_type':'orthogonal',
+            'init_std':0.06,
+            'init_mean':0,
+            'input_size': num_input,
+            'n_internal_units': num_input*10,
+            'spectral_radius': 0.98,
+            'leak': 0.43,
+            'input_scaling': 0.1,
+            'nonlinearity':'tanh', # 'relu','tanh'
+            'connectivity': 0.48,
+            'noise_level': 0.13,
+            'n_drop': None,
+            'washout':'init',
+            'w_ridge_embedding':12.8,
+            'mts_rep':'reservoir',
+            'bidir': True,
+            'circle': False,
+            'dimred_method': 'tenpca',
+            'n_dim': 32,
+            'use_input_bias':True,
+            'use_input_layer':True,
+            'use_output_bias':True,
+            'use_bias':True,
+            'readout_type': None,
+            'threshold':0.3,
+            'svm_kernel': 'linear',
+            'svm_gamma': 0.005,
+            'svm_C': 5.0,
+            'w_ridge': 5.0,
+            'w_l2': 0.001,
+            'num_epochs': 2000,
+            'mlp_layout': (10, 10),
+            'mlp_batch_size': 32,
+            'mlp_learning_rate': 0.01,
+            'mlp_learning_rate_type': 'constant',
+            'plasticity_synaptic': None,              # 'hebb'.'oja', 'covariance', 'bcm'
+            'theta_m':0.01,                           # para: 'covariance' 
+            'learning_rate':0.1,                      # para: 'hebb'.'oja',   'bcm'
+            'plasticity_intrinsic':None,              # 'excitability', 'activation_function'
+            'new_activation_function':'tanh',         # para: 'activation_function'
+            'excitability_factor':0.01,               # para: 'excitability'
+            'device': 'cpu'
+      }
+ 
+## Valores de los Parámetros de Configuración [Volver al Inicio](#Hiperparámetros)
+  
+  ### 1. `seed`
+  - **Descripción**: Semilla para la inicialización de números aleatorios.
+  - **Posibles Valores**: Entero (e.g., `1`, `42`).
+  - **Comentario**: Útil para asegurar la reproducibilidad de los experimentos.
+  
+  ### 2. `init_type`
+  - **Descripción**: Tipo de inicialización de los pesos.
+  - **Posibles Valores**: `'orthogonal'`, `'uniform'`, `'normal'`.
+  - **Comentario**: Diferentes métodos de inicialización pueden afectar la convergencia del modelo.
+  
+  ### 3. `init_std`
+  - **Descripción**: Desviación estándar para la inicialización normal de los pesos.
+  - **Posibles Valores**: Flotante (e.g., `0.01`).
+  - **Comentario**: Controla la magnitud inicial de los pesos cuando se utiliza inicialización normal.
+  
+  ### 4. `init_mean`
+  - **Descripción**: Media para la inicialización normal de los pesos.
+  - **Posibles Valores**: Flotante (e.g., `0`).
+  - **Comentario**: Establece la media de los pesos iniciales en una distribución normal.
+  
+  ### 5. `input_size`
+  - **Descripción**: Tamaño de la entrada.
+  - **Posibles Valores**: Entero (e.g., `10`).
+  - **Comentario**: Define la dimensionalidad de los datos de entrada.
+  
+  ### 6. `n_internal_units`
+  - **Descripción**: Tamaño del reservorio, indicando el número de unidades internas o nodos en el reservorio.
+  - **Posibles Valores**: Entero (e.g., `480`).
+  - **Comentario**: Un número mayor de unidades internas puede aumentar la capacidad del modelo para capturar dinámicas complejas, pero también incrementa el costo computacional.
+  
+  ### 7. `spectral_radius`
+  - **Descripción**: El mayor valor propio del reservorio.
+  - **Posibles Valores**: Flotante (e.g., `0.59`).
+  - **Comentario**: Es una medida de la dispersión de las activaciones en el reservorio y puede afectar las propiedades dinámicas del reservorio.
+  
+  ### 8. `leak`
+  - **Descripción**: Cantidad de fuga en la actualización del estado del reservorio.
+  - **Posibles Valores**: Flotante entre `0` y `1` (e.g., `0.4`).
+  - **Comentario**: Controla cuánta información del estado anterior del reservorio se mantiene en cada iteración. Un valor menor que 1 introduce un decaimiento en el estado del reservorio, afectando la dinámica y la capacidad de memoria del reservorio.
+  
+  ### 9. `connectivity`
+  - **Descripción**: Porcentaje de conexiones no nulas en el reservorio.
+  - **Posibles Valores**: Flotante entre `0` y `1` (e.g., `0.6`).
+  - **Comentario**: Controla la dispersión del reservorio.
+  
+  ### 10. `input_scaling`
+  - **Descripción**: Escala de los pesos de entrada.
+  - **Posibles Valores**: Flotante (e.g., `0.1`).
+  - **Comentario**: Controla la fuerza de la señal de entrada.
+  
+  ### 11. `noise_level`
+  - **Descripción**: Nivel de ruido en la actualización del estado del reservorio.
+  - **Posibles Valores**: Flotante (e.g., `0.1`).
+  - **Comentario**: Introduce perturbaciones aleatorias en la dinámica del reservorio.
+  
+  ### 12. `n_drop`
+  - **Descripción**: Estados transitorios a eliminar.
+  - **Posibles Valores**: Entero (e.g., `100`).
+  - **Comentario**: Los estados iniciales del reservorio a menudo están afectados por las condiciones iniciales y pueden no ser representativos de la verdadera dinámica del reservorio.
+  
+  ### 13. `washout`
+  - **Descripción**: Método de lavado del reservorio.
+  - **Posibles Valores**: `'init'`, `'rand'`.
+  - **Comentario**: Controla cómo se maneja el estado inicial del reservorio.
+  
+  ### 14. `use_input_bias`
+  - **Descripción**: Si se usa sesgo en la capa de entrada.
+  - **Posibles Valores**: `True`, `False`.
+  - **Comentario**
+
