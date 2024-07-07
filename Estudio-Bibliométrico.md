@@ -20,6 +20,11 @@ Para llevar a cabo este estudio, utilizaremos las siguientes bases de datos:
 
 Además, utilizaremos términos de búsqueda relevantes que abarquen nuestras áreas de interés clínico y tecnológico. Por ejemplo, incluiremos términos como "EEG", "EEG processing", "EEG cognitive neuroscience", "EEG neural network","EEG deep learning", "cognitive EEG", "cortical EEG" para el aspecto clínico.
 
+
+Una vez obtenidos los resultados de la búsqueda, analizaremos los resultados para identificar tendencias temporales y patrones en la investigación, utilizando herramientas de análisis bibliométrico que aportan cada una de las bases de datos mencionadas para visualizar los datos de manera efectiva y obtener información significativa.
+
+Finalmente, compararemos los resultados obtenidos de las diferentes bases de datos para identificar posibles discrepancias o áreas de solapamiento, lo que nos permitirá tener una visión más completa del panorama de investigación en nuestro campo de interés.
+
 - **Web Of Science (Clarivate)**
   
   Con los términos de búsqueda {EEG process y EEG cognitive neuroscience} **obtenemos 65,206 resultados desde 2000 hasta 2024.** (búsqueda: 6/mayo/2024)
@@ -89,6 +94,3 @@ Además, utilizaremos términos de búsqueda relevantes que abarquen nuestras á
   Si nos centramos en los últimos 3 años {2022, 2023 y 2024} tenemos 11,215 resultados. Si nos centramos sólo en estos años nos revela;
   Durante los últimos años, principalmente por numeros resultados.que  registr significativo increase have research area even though [… offered th we much. realized
 
-Una vez obtenidos los resultados de la búsqueda, analizaremos los resultados para identificar tendencias temporales y patrones en la investigación, utilizando herramientas de análisis bibliométrico que aportan cada una de las bases de datos mencionadas para visualizar los datos de manera efectiva y obtener información significativa.
-
-Finalmente, compararemos los resultados obtenidos de las diferentes bases de datos para identificar posibles discrepancias o áreas de solapamiento, lo que nos permitirá tener una visión más completa del panorama de investigación en nuestro campo de interés.
