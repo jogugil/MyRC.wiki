@@ -1,6 +1,6 @@
 ## Bibliografía
 
-[1] Andrew P Wickens. *A history of the brain: From stone age surgery to modern neuroscience*. Psychology Press, 2014. [[#ref1]]
+[1] Andrew P Wickens. *A history of the brain: From stone age surgery to modern neuroscience*. Psychology Press, 2014.  <!-- [[#ref1]] -->
 
 [2] Jia Jie Chai, Colm O’Sullivan, Aoife A Gowen, Brian Rooney, and Jun Xu. *Augmented/mixed reality technologies for food: A review*. Trends in Food Science & Technology, 124:182–194, 2022. [[#ref2]]
 
