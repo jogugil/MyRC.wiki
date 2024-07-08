@@ -136,14 +136,16 @@ Sin embargo, las RNN tradicionales sufren de problemas de entrenamiento, como el
 
    La ecuación de actualización de una Echo State Network (ESN) se define como:
 
-   $$ h_t = f(W_{in} \cdot x_t + W_{res} \cdot h_{t-1}) $$
+$$
+h_t = f(W_{in} \cdot x_t + W_{res} \cdot h_{t-1})
+$$
 
    Donde:
-   -  $ h_t$ es el estado oculto en el tiempo $ t$
-   - $ x_t $es el vector de entrada en el tiempo $ t $.
-   - $ W_{in} $  es la matriz de pesos que conecta la entrada con el estado oculto.
-   - $W_{res} $ es la matriz de pesos que representa las conexiones recurrentes en el reservorio.
-   - $f $ es una función de activación no lineal aplicada elemento por elemento.
+   - $h_t$ es el estado oculto en el tiempo $t$
+   - $x_t $es el vector de entrada en el tiempo $t$.
+   - $W_{in}$  es la matriz de pesos que conecta la entrada con el estado oculto.
+   - $W_{res}$ es la matriz de pesos que representa las conexiones recurrentes en el reservorio.
+   - $f$ es una función de activación no lineal aplicada elemento por elemento.
 
    **Características**:
    - Reservorio de neuronas con conexiones aleatorias.
