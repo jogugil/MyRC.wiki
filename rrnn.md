@@ -113,14 +113,11 @@ Las GRU son otra variante de las RNNs, simplificadas respecto a las LSTM pero co
 
 $$
 z_{t} = \sigma(W_{xz} x_{t} + W_{hz} h_{t-1} + b_{z})
-$$
-$$
+
 r_{t} = \sigma(W_{xr} x_{t} + W_{hr} h_{t-1} + b_{r})
-$$
-$$
+
 \tilde{h}_{t} = \tanh(W_{xh} x_{t} + r_{t} \odot (W_{hh} h_{t-1} + b_{h}))
-$$
-$$
+
 h_{t} = (1 - z_{t}) \odot h_{t-1} + z_{t} \odot \tilde{h}_{t}
 $$
 
@@ -169,7 +166,7 @@ $$
 
    **Ecuación de actualización**:
    
-   $$ h_t = f(W_{in} \cdot x_t + W_{res} \cdot h_{t-1}) $$
+   $$h_t = f(W_{in} \cdot x_t + W_{res} \cdot h_{t-1})$$
 
    Donde $ h_t $ es el estado del reservorio en el tiempo $ t $, $x_t $es la entrada en el tiempo $t$, $ W_{in}$ y $W_{res} $ son matrices de pesos, y $f $ es una función de activación.
 
