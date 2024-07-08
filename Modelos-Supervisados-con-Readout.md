@@ -26,11 +26,13 @@ graph TD
 Primero, se entrena el modelo MyRC utilizando el método `fit`, pasando los datos de entrenamiento (`X_train` y `y_train`):
 
 ```python
+X_normalized  = standardize_eeg_signals_opt(X_train)
+X_normalized_train, y_train, X_normalized_test, = split_data (X_normalized)
+
 # Configuración y ajuste inicial de MyESN y MyRC
 model_clus = MyESN(config_clus)
 model_clus.plot_spectral_graph()
-X_normalized_train = standardize_eeg_signals_opt(X_train)
-
+ 
 # Instanciar y ajustar el modelo MyRC
 my_rc = MyRC(model_clus, config_clus)
 my_rc.fit(X_normalized_train, y_train)
@@ -41,7 +43,7 @@ my_rc.fit(X_normalized_train, y_train)
 Después de entrenar el modelo, se utiliza el método fit_evaluate para evaluar el rendimiento del modelo en datos de prueba (X_test y y_test):
 
 ```python
-X_normalized_test = standardize_eeg_signals_opt(X_test)
+
 accuracy = my_rc.fit_evaluate(X_normalized_test, y_test)
 print(f'Accuracy on test set: {accuracy}')
 ```
