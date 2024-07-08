@@ -27,7 +27,7 @@ Primero, se entrena el modelo MyRC utilizando el método `fit`, pasando los dato
 
 ```python
 X_normalized  = standardize_eeg_signals_opt(X_train)
-X_normalized_train, y_train, X_normalized_test, = split_data (X_normalized)
+X_normalized_train, y_train, X_normalized_test, y_test = split_data (X_normalized)
 
 # Configuración y ajuste inicial de MyESN y MyRC
 model_clus = MyESN(config_clus)
