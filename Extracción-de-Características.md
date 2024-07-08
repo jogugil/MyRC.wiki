@@ -5,7 +5,7 @@ En este proyecto se busca demostrar la robustez que posee el modelo de RC para l
 
 | Característica                    | Propósito                                                                                 | Función                                                                                                                         | Capítulo/Página        |
 |-----------------------------------|-------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|------------------------|
-| Transformada Wavelet (MODWT)      | Realiza una transformada wavelet de la señal EEG utilizando la biblioteca PyWavelets.     | Calcula la energía, el porcentaje de energía, la media y la desviación estándar de los coeficientes de escala y detalle en cada nivel de descomposición. Devuelve un DataFrame con las características extraídas de la transformada wavelet. | Capítulo 4 Página 80   |
+| Transformada Wavelet (MODWT)      | Realiza una transformada wavelet de la señal EEG utilizando la biblioteca PyWavelets.     | Calcula la energía, el porcentaje de energía, la media y la desviación estándar de los coeficientes de escala y detalle en cada nivel de descomposición. Devuelve un DataFrame con las características extraídas de la transformada wavelet. 
 
 # Características Temporales y de Frecuencia
 
