@@ -112,13 +112,21 @@ Donde $i_{t}$ es la puerta de entrada, $f_{t} $la puerta de olvido, $ o_{t}$la p
 Las GRU son otra variante de las RNNs, simplificadas respecto a las LSTM pero con un rendimiento similar. Su ecuación de actualización combina las puertas de olvido e entrada:
 
 $$
-z_{t} &= \sigma(W_{xz}x_{t} + W_{hz}h_{t-1} + b_{z}) \\
-r_{t} &= \sigma(W_{xr}x_{t} + W_{hr}h_{t-1} + b_{r}) \\
-\tilde{h}_{t} &= \tanh(W_{xh}x_{t} + r_{t} \odot (W_{hh}h_{t-1} + b_{h})) \\
-h_{t} &= (1 - z_{t}) \odot h_{t-1} + z_{t} \odot \tilde{h}_{t}
+z_{t} = \sigma(W_{xz} x_{t} + W_{hz} h_{t-1} + b_{z})
+$$
+$$
+r_{t} = \sigma(W_{xr} x_{t} + W_{hr} h_{t-1} + b_{r})
+$$
+$$
+\tilde{h}_{t} = \tanh(W_{xh} x_{t} + r_{t} \odot (W_{hh} h_{t-1} + b_{h}))
+$$
+$$
+h_{t} = (1 - z_{t}) \odot h_{t-1} + z_{t} \odot \tilde{h}_{t}
 $$
 
-Donde $z_{t}$ es la puerta de actualización, $r_{t} $ la puerta de reinicio y $\tilde{h}_{t}$es el estado candidato en el tiempo $ t$
+
+
+Donde $z_{t}$ es la puerta de actualización, $r_{t}$ la puerta de reinicio y $\tilde{h}_{t}$es el estado candidato en el tiempo $t$
 
 #### Reservoir Computing (RC)
 
