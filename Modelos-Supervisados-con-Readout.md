@@ -60,7 +60,9 @@ En el API de MyRC, se pueden utilizar diferentes readouts para la clasificación
   - `svm_C`: Regularización para el hiperplano SVM.
 
 - **MLP (`readout_type='mlp'`)**:
-  - `num_epochs`: Número de épocas para entrenar el MLP.
+  - `mlp_num_epochs`: Número de épocas para entrenar el MLP.
+  - `mlp_w_l2:  parámetro para controlar la norma L2 para evitar sobreajuste.
+  - `mlp_layout`: Neuronas en cada capa del MLP.
   - `mlp_layout`: Neuronas en cada capa del MLP.
   - `mlp_batch_size`: Tamaño del batch para el entrenamiento del MLP.
   - `mlp_learning_rate`: Tasa de aprendizaje del MLP.
