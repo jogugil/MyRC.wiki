@@ -9,7 +9,7 @@ Primero, dividimos los datos en conjuntos de entrenamiento y prueba. En este cas
     <p><strong>Figura 1:</strong> Matriz de confusión para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN.</p>
 </div>
 
- 
+<center> 
 | Clase                   | Precisión | Recall | F1-score | Soporte |
 |-------------------------|-----------|--------|----------|---------|
 | 0                       | 0.67      | 0.86   | 0.75     | 7       |
@@ -17,8 +17,8 @@ Primero, dividimos los datos en conjuntos de entrenamiento y prueba. En este cas
 | **Exactitud**           |           |        | 0.79     |         |
 | **Promedio macro**      | 0.78      | 0.80   | 0.78     | 19      |
 | **Promedio ponderado**  | 0.81      | 0.79   | 0.79     | 19      |
-    <p><strong>Tabla 1:</strong>Informe de evaluación del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
- 
+<p><strong>Tabla 1:</strong>Informe de evaluación del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
+</center>  
 
 \begin{figure}[H]
     \centering
