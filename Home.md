@@ -41,14 +41,14 @@
    - [Modelos supervisados con readout](Modelos-Supervisados-con-Readout)
 
 8. Resultados
-   - Resultados con datos Sintéticos 
-     - [Reconstrución y prediucción de señales EEG] (Sinteticos-Reconstruir-y-predecir-EEG)
-     - [Clasificación mediante métodos no supervisados] (Sinteticos-No-supervisado)
-     - [Clasificación mediante métodos supervisados] (Sinteticos-Supervisado)
-   - Resultados con datos reales
-     - [Reconstrución y prediucción de señales EEG] (Sinteticos-Reconstruir-y-predecir-EEG)
-     - [Clasificación mediante métodos no supervisados] (Sinteticos-No-supervisado)
-     - [Clasificación mediante métodos supervisados] (Sinteticos-Supervisado)
+   - [Resultados con datos Sintéticos](datos-sinteticos)
+     - [Reconstrución y prediucción de señales EEG](Sinteticos-Reconstruir-y-predecir-EEG)
+     - [Clasificación mediante métodos no supervisados](Sinteticos-No-supervisado)
+     - [Clasificación mediante métodos supervisados](Sinteticos-Supervisado)
+   - [Resultados con datos reales](datos-reales)
+     - [Reconstrución y prediucción de señales EEG](Sinteticos-Reconstruir-y-predecir-EEG)
+     - [Clasificación mediante métodos no supervisados](Sinteticos-No-supervisado)
+     - [Clasificación mediante métodos supervisados](Sinteticos-Supervisado)
 9. Implementación de deepRC
    - [Teoría y Aplicaciones](Teoría-y-Aplicaciones)
    - [Ejemplos Prácticos](Ejemplos-Prácticos)
