@@ -10,11 +10,16 @@ La matriz de similitud obtenida a partir de la salida del modelo RC-ESN se prese
 
 La agrupación obtenida con Kmeans utilizando la salida del RC-ESN para estos datos reales se muestra en la figura 2, con un valor de precisión (accuracy) de 0.72 como se indica en la figura 3.
 
-![Matriz confusión datos reales con eliminación artefactos]((https://github.com/user-attachments/assets/8f8e535f-b0f4-43f8-bf2c-711862c0c2b4)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/8f8e535f-b0f4-43f8-bf2c-711862c0c2b4" width="65%">
+</div>
 **Figura 2:** Matriz de confusión de datos reales con eliminación de artefactos.
 
-![Métricas agrupación datos reales con eliminación artefactos mediante Kmeans](https://github.com/user-attachments/assets/af9b879c-c054-43cd-9ecc-8ddcce8d92a2)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/af9b879c-c054-43cd-9ecc-8ddcce8d92a2" width="75%">
+</div>
 **Figura 3:** Métricas de agrupación de datos reales con eliminación de artefactos mediante Kmeans.
+
 
 El valor de 0.72 para la precisión (accuracy) en la agrupación de jóvenes y mayores utilizando la salida del modelo RC-ESN sugiere que este modelo es capaz de capturar patrones distintivos en la dinámica temporal de las series de EEG procesadas. Esta precisión indica que, en general, el modelo puede distinguir con una precisión razonable entre los patrones neuronales asociados con los grupos de jóvenes y mayores.
 
@@ -22,26 +27,41 @@ Esta capacidad es fundamental en aplicaciones de análisis de EEG, donde la iden
 
 Como mencionamos anteriormente, podemos trabajar con la representación interna obtenida mediante una regresión ridge para evaluar la importancia de los estados. En este caso, agrupamos a los sujetos según su actividad neuronal común. Observamos que, para los valores de los parámetros de configuración utilizados, el análisis mediante la representación interna no arrojó resultados tan favorables en el caso no supervisado, como se evidencia en la matriz de confusión (figura 4) y las métricas obtenidas, donde el máximo accuracy alcanzado fue de 0.60 (figura 5). Esto subraya la alta sensibilidad del modelo RC-ESN a los hiperparámetros, los cuales deben ajustarse adecuadamente para cada línea de investigación.
 
-![Matriz Confusión agrupamiento por Kmeans de la representación interna de los estados del RC-ESN por ridge](https://github.com/user-attachments/assets/7e859e27-3e11-495b-a0fe-5f39deb077ae)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/7e859e27-3e11-495b-a0fe-5f39deb077ae" width="75%">
+</div>
 **Figura 4:** Matriz de confusión de agrupamiento por Kmeans de la representación interna de los estados del RC-ESN por ridge.
 
-![Métricas del agrupamiento por Kmeans para la representación interna de los estados del RC-ESN mediante ridge](https://github.com/user-attachments/assets/7771ab74-760d-4601-a13e-2a46370f2840)
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/7771ab74-760d-4601-a13e-2a46370f2840" width="75%">
+</div>
 **Figura 5:** Métricas del agrupamiento por Kmeans para la representación interna de los estados del RC-ESN mediante ridge.
+
 
 Enfoquémonos ahora en los canales del hemisferio izquierdo del cerebro. Este enfoque es crucial debido a que en esta región se encuentran funciones cognitivas críticas que tienden a deteriorarse con el envejecimiento, como el lenguaje, la memoria verbal y habilidades numéricas. Estos aspectos son fundamentales para comprender el impacto del proceso de envejecimiento en la dinámica cerebral. A continuación, exploraremos los resultados obtenidos al analizar específicamente estos canales, buscando entender cómo la dinámica temporal de las series de EEG refleja cambios en estas capacidades cognitivas críticas.
 
 En la matriz de similitud (figura 6) observamos una tendencia similar a la mencionada anteriormente. Se forman dos agrupamientos distintos en la diagonal: uno para los adultos jóvenes y otro para los adultos mayores. Sin embargo, la similitud entre los sujetos mayores es más homogénea que entre los sujetos jóvenes. Es importante destacar que en este caso la similitud es menor en comparación con la obtenida al considerar todos los canales de EEG. Esto puede explicarse ya que la dinámica temporal de la actividad cerebral es altamente compleja y puede involucrar interacciones complejas y no lineales entre diferentes regiones cerebrales. Al considerar todos los canales, se capturan estas interacciones de manera más completa, lo que podría resultar en una similitud más alta entre los sujetos.
 
-![Matriz similitud canales hemisferio izquierdo](https://github.com/user-attachments/assets/8271d87b-0471-4eb3-9f36-bc44441b9480)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/8271d87b-0471-4eb3-9f36-bc44441b9480" width="50%">
+</div>
 **Figura 6:** Matriz de similitud de los canales del hemisferio izquierdo.
 
-![Matriz confusión agrupamiento mediante Kmeans para los estados internos de los canales del hemisferio izquierdo](https://github.com/user-attachments/assets/54b6abae-cf5b-41ae-a8dc-cd093626d571)
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/54b6abae-cf5b-41ae-a8dc-cd093626d571" width="65%">
+</div>
 **Figura 7:** Matriz de confusión de agrupamiento mediante Kmeans para los estados internos de los canales del hemisferio izquierdo.
+
 
 Vemos también una alta precisión (figura 7) en la agrupación de este caso, lo cual era esperable dado que ya obteníamos una precisión aceptable con todos los canales. En la matriz de confusión (figura 8), observamos que en este caso la agrupación de los adultos jóvenes es mejor que la de los mayores. Esto podría explicarse por las diferencias en el proceso de envejecimiento entre los sujetos, que afectan la capacidad de generar patrones distintivos relacionados con la edad.
 
-![Métricas del agrupamiento de los estados RC-ESN de los canales del hemisferio izquierdo con Kmeans](https://github.com/user-attachments/assets/47e14ef9-40e5-4f6f-be74-4e300c26aa9e)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/47e14ef9-40e5-4f6f-be74-4e300c26aa9e" width="70%">
+</div>
 **Figura 8:** Métricas del agrupamiento de los estados RC-ESN de los canales del hemisferio izquierdo con Kmeans.
+
 
 Es importante mencionar que se han llevado a cabo muchas más pruebas de las que se muestran en esta memoria, las cuales pueden reproducirse utilizando los notebooks y scripts disponibles en el repositorio del proyecto en GitHub. Sin embargo, por motivos de simplicidad y claridad, hemos optado por presentar solo algunos ejemplos representativos. No obstante, es fundamental destacar que el verdadero objetivo del proyecto es la construcción del framework que facilita su utilización y la exploración de diversas líneas de investigación en el futuro, con sus respectivas opciones de configuración.
 
@@ -53,12 +73,18 @@ Estas diferencias pueden estar relacionadas con la complejidad y conectividad en
 
 Estos hallazgos subrayan la importancia de considerar la edad como un factor crucial en la comprensión de cómo evolucionan y organizan los procesos cognitivos a lo largo de la vida. Esto puede traducirse en una mayor eficiencia para procesar información de manera rápida y precisa en los adultos jóvenes, así como en un mejor control motor para movimientos coordinados y precisos. Además, la estabilidad en los patrones de actividad cerebral puede influir en la estabilidad emocional y en la capacidad para regular las respuestas emocionales y comportamentales ante situaciones cambiantes. Asimismo, la regularidad en la actividad neuronal puede facilitar la comprensión y la adaptación a nuevos contextos y desafíos, contribuyendo a mantener una respuesta adaptativa y flexible.
 
-![Gráficas recurrencia entre jóvenes vs mayores](https://github.com/user-attachments/assets/3f1e6f8a-43af-4029-8f3c-c43f67e249c9)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/3f1e6f8a-43af-4029-8f3c-c43f67e249c9" width="50%">
+</div>
 **Figura 9:** Gráficas de recurrencia entre jóvenes y mayores.
+
 
 ### Potencial de memoria
 
 El resultado del potencial de memoria de los datos reales de jóvenes adultos y mayores se muestra en la figura 10. Se observa una variabilidad significativa en el potencial de memoria entre los grupos de jóvenes y mayores. Esta variabilidad se manifiesta en una mayor dispersión de los valores del potencial de memoria para los mayores, lo que sugiere una menor capacidad para retener y utilizar la información a lo largo del tiempo en comparación con los jóvenes.
 
-![Potencial de memoria entre jóvenes vs mayores](https://github.com/user-attachments/assets/54437116-af99-4415-894d-693cde703c62)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/54437116-af99-4415-894d-693cde703c62" width="75%">
+</div>
 **Figura 10:** Potencial de memoria entre jóvenes y mayores.
+
