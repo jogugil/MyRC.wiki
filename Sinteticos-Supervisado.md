@@ -57,7 +57,7 @@ Primero, dividimos los datos en conjuntos de entrenamiento y prueba. En este cas
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/aec290e5-5a09-4ef0-97cb-18f53e0ef37f" alt="Curva ROC para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN" style="width: 75%;" />
-    <p><strong>Figura 1:</strong> Curva ROC para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN.</p>
+    <p><strong>Figura 2:</strong> Curva ROC para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN.</p>
 </div>
 
 
@@ -67,12 +67,12 @@ Basándonos en los resultados obtenidos al emplear la capa de readout con el mod
 
 En este caso, configuramos el parámetro `readout_type` como `'mlp'`, lo que implica el uso de los siguientes parámetros asociados a esta capa de readout: `'mlp_num_epochs', 'mlp_batch_size', 'mlp_learning_rate', 'mlp_learning_rate_type', 'mlp_layout', 'mlp_w_l2'`.
 
-Al igual que con el modelo de regresión ridge, logramos una clasificación efectiva con alta precisión (0.78%), incluso sin optimizar exhaustivamente los parámetros mencionados. Las Figuras \ref{fig:cm-real-mlp} y \ref{fig:roc-real-mlp} muestran la matriz de confusión y la curva ROC respectivamente, evidenciando métricas elevadas que indican la eficacia del modelo RC-ESN junto con MLP para discernir entre sujetos jóvenes adultos y mayores basándose en la dinámica temporal de las señales EEG.
+Al igual que con el modelo de regresión ridge, logramos una clasificación efectiva con alta precisión (0.78%), incluso sin optimizar exhaustivamente los parámetros mencionados. Las Figuras 3 y 4  muestran la matriz de confusión y la curva ROC respectivamente, evidenciando métricas elevadas que indican la eficacia del modelo RC-ESN junto con MLP para discernir entre sujetos jóvenes adultos y mayores basándose en la dinámica temporal de las señales EEG.
 
  
 <div align="center">
     <img src="https://github.com/user-attachments/assets/7d265317-5760-4de8-859a-77a8be5e0310" alt="Matriz de confusión para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores" style="width: 75%;" />
-    <p><strong>Figura 1:</strong> Matriz de confusión para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores.</p>
+    <p><strong>Figura 3:</strong> Matriz de confusión para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores.</p>
 </div>
 <table align="center" style="width:75%">
   <tr>
@@ -115,14 +115,14 @@ Al igual que con el modelo de regresión ridge, logramos una clasificación efec
     <td>19</td>
   </tr>
 </table>
-<p align="center"><strong>Tabla 1:</strong> Informe de resultados del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
+<p align="center"><strong>Tabla 2:</strong> Informe de resultados del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
 
  
 <div style="text-align:center;">
   <img src="https://github.com/user-attachments/assets/ce4518c0-4a37-4394-a5ba-27d3b0359372" alt="Curva ROC para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores" style="width:75%;">
-  <p><strong>Figura 1:</strong> Curva ROC para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores.</p>
+  <p><strong>Figura 4:</strong> Curva ROC para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores.</p>
 </div>
 
 Es fundamental destacar que la configuración de los parámetros de la capa de readout MLP desempeña un papel crucial en la mejora del rendimiento del modelo. Parámetros como `mlp_num_epochs` determinan la cantidad de épocas de entrenamiento, influenciando la capacidad de generalización del modelo. `mlp_batch_size` afecta la eficiencia del entrenamiento y la estabilidad de la convergencia, mientras que `mlp_learning_rate` y `mlp_learning_rate_type` son esenciales para ajustar el modelo a los datos. La arquitectura de la red (`mlp_layout`) y la regularización L2 (`mlp_w_l2`) también son decisivas para la captura de patrones complejos y la prevención del sobreajuste.
 
-Estos resultados (Tabla \ref{tab:classification_report}) subrayan la eficacia del modelo RC-ESN con readout MLP para la clasificación de señales EEG de sujetos de diferentes grupos de edad. La precisión alcanzada y las métricas derivadas de la matriz de confusión (Figura \ref{fig:cm-real-mlp}) y la curva ROC (Figura \ref{fig:roc-real-mlp}) validan la robustez del enfoque propuesto, destacando su potencial en aplicaciones de neurociencia y medicina para diagnóstico y seguimiento de condiciones neurológicas.
+Estos resultados (Tabla 2) subrayan la eficacia del modelo RC-ESN con readout MLP para la clasificación de señales EEG de sujetos de diferentes grupos de edad. La precisión alcanzada y las métricas derivadas de la matriz de confusión (Figura 3 ) y la curva ROC (Figura 4) validan la robustez del enfoque propuesto, destacando su potencial en aplicaciones de neurociencia y medicina para diagnóstico y seguimiento de condiciones neurológicas.
