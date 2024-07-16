@@ -42,7 +42,7 @@
 
 8. Resultados
    - [Resultados con datos Sintéticos](Datos-sintéticos)
-     - [Reconstrución y prediucción de señales EEG](Reconstrucción-y-predicción-de-señales-EEG)
+     - [Reconstrución y predicción de señales EEG](Reconstrucción-y-predicción-de-señales-EEG)
      - [Clasificación mediante métodos no supervisados](Métodos-no-supervisados-con-datos-sintéticos)
      - [Clasificación mediante métodos supervisados](Métodos-supervisados-con-datos-sintéticos)
    - [Resultados con datos reales](Datos-reales)
