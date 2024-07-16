@@ -38,28 +38,28 @@
 7. [Uso del API MyRC](Uso-del-API-MyRC)
    - [Modelos de recosntrucción y predicción de señales EEG](Recosntrucción-y-predicción-de-eeg)
    - [Modelos No Supervisados](Modelos-No-Supervisados)
-   - [Modelos Supervisados con Readout](Modelos-Supervisados-con-Readout)
+   - [Modelos supervisados con readout](Modelos-Supervisados-con-Readout)
 
-8. [Resultados]Resultados
-   - [Resultados con Datos Sintéticos] Resultados con Datos Sintéticos
+8. Resultados
+   - Resultados con datos Sintéticos 
         - [Reconstrución y prediucción de señales EEG] (Sinteticos-Reconstruir-y-predecir-EEG)
         - [Clasificación mediante métodos no supervisados] (Sinteticos-No-supervisado)
         - [Clasificación mediante métodos supervisados] (Sinteticos-Supervisado)
-   - [Resultados con Datos Reales] Resultados con Datos Reales
+   - Resultados con datos reales
         - [Reconstrución y prediucción de señales EEG] (Sinteticos-Reconstruir-y-predecir-EEG)
         - [Clasificación mediante métodos no supervisados] (Sinteticos-No-supervisado)
         - [Clasificación mediante métodos supervisados] (Sinteticos-Supervisado)
-9. Implementación de DeepRC
+9. Implementación de deepRC
    - [Teoría y Aplicaciones](Teoría-y-Aplicaciones)
    - [Ejemplos Prácticos](Ejemplos-Prácticos)
 
-10. [Optimización de Hiperparámetros](Optimización-de-Hiperparámetros)
-    - [Algoritmo Genético](Algoritmo-Genético)
-    - [Probabilidades Bayesianas](Probabilidades-Bayesianas)
+10. [Optimización de hiperparámetros](Optimización-de-Hiperparámetros)
+    - [Algoritmo genético](Algoritmo-Genético)
+    - [Probabilidades bayesianas](Probabilidades-bayesianas)
 
 11. [Listados](Listado-de-Tablas-e-Imágenes)
-    - [Listado de Tablas](Listado-de-Tablas)
-    - [Lsitado de Imágenes](Listado-de-Imagenes)
+    - [Listado de tablas](Listado-de-tablas)
+    - [Lsitado de imágenes](Listado-de-imagenes)
 
 12. [Bibliografía](Bibliografía)
 
