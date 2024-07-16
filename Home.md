@@ -56,10 +56,6 @@
     - [Algoritmo genético](Algoritmo-Genético)
     - [Probabilidades bayesianas](Probabilidades-bayesianas)
 
-11. [Listados](Listado-de-Tablas-e-Imágenes)
-    - [Listado de tablas](Listado-de-tablas)
-    - [Lsitado de imágenes](Listado-de-imagenes)
-
 12. [Bibliografía](Bibliografía)
 
 
