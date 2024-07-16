@@ -26,7 +26,7 @@ La función `remove_ica_components_artifact` se utiliza para eliminar componente
    - Identificar componentes  ICA excluyendo los componentes cuya densidad del histograma de amplitudes no se aproxima a una normal. Se ha estudiado que este tipo de señales mantiene una distribución normal. Los componentes que no mantienen esta distribución son aquellas que aportan artefactos con picos de señal con amplitudes extradamente elevados.
 
 <p align="center">
-  <img src="https://github.com/jogugil/MyRC/assets/15160072/41126ac3-db67-402b-8ff4-97a340745e92" alt="imagen">
+  <img src="https://github.com/user-attachments/assets/15f1e08a-6efa-4b49-8c6e-94ec7241f8e7" alt="imagen">
 </p>
 
 <p align="center">
