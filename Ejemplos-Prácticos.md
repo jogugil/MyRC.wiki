@@ -99,11 +99,11 @@ deep_esn_config = {
     'svm_kernel': 'linear',
     'svm_gamma': 0.005,
     'mlp_layout': (100, 100),
-    'num_epochs': 2000,
+    'mlp_num_epochs': 2000,
     'mlp_batch_size':32,
     'mlp_learning_rate':0.01,
     'mlp_learning_rate_type':'constant', # 'constant' or 'adaptive'
-    'w_l2': 0.001,
+    'mlp_w_l2': 0.001,
     'max_depth':12,
     'n_estimators':100,
     'w_ridge_embedding':10.0,
