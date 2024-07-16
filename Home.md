@@ -46,8 +46,8 @@
      - [Clasificación mediante métodos no supervisados](Sinteticos-No-supervisado)
      - [Clasificación mediante métodos supervisados](Sinteticos-Supervisado)
    - [Resultados con datos reales](Datos-reales)
-     - [Clasificación mediante métodos no supervisados](Sinteticos-No-supervisado)
-     - [Clasificación mediante métodos supervisados](Sinteticos-Supervisado)
+     - [Clasificación mediante métodos no supervisados](reales-No-supervisado)
+     - [Clasificación mediante métodos supervisados](reales-Supervisado)
 9. Implementación de deepRC
    - [Teoría y Aplicaciones](Teoría-y-Aplicaciones)
    - [Ejemplos Prácticos](Ejemplos-Prácticos)
