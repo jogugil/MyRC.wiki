@@ -2,7 +2,7 @@
 
 <p>Primero, calculamos la distancia coseno y representamos la matriz de similitud de la representación interna del RC para cada sujeto, como se muestra en la Figura <strong>Matriz Similitud representación interna del RC-ESN</strong>:</p>
 
-<div style="center">
+<div align="center">
     <img src="https://github.com/user-attachments/assets/d035889e-83ee-4570-a892-572cbd4d12fb" alt="Matriz Similitud representación interna del RC-ESN" style="width: 50%;"/>
 </div>
 
@@ -10,7 +10,7 @@
 
 <p>Además de la visualización de la matriz de similitud, empleamos técnicas de clustering jerárquico y k-means para evaluar la capacidad del modelo de separar estos grupos, como se muestra en las Figuras <strong>Denograma del Clúster jerárquico</strong> y <strong>Matriz Confusión Resultados de clúster jerárquico sobre datos sintéticos</strong>:</p>
 
-<div style="center">
+<div align="center">
     <img src="https://github.com/user-attachments/assets/8865e369-9d2e-4401-88bc-3864114a7eac" alt="Denograma del Clúster jerárquico para los datos EEG sintéticos" style="width: 50%;"/>
     <img src="https://github.com/user-attachments/assets/cc4be406-580c-40a1-a9d6-8920a897f234" alt="Matriz Confusión Resultados de clúster jerárquico sobre datos sintéticos" style="width: 50%;"/>
 </div>
@@ -19,7 +19,7 @@
 
 <p>Además, utilizamos t-SNE para representar las dos componentes principales de los datos sintéticos y evaluamos la varianza explicada por estas componentes, como se muestra en la Figura <strong>Resultado T-SNE de datos sintéticos para las dos componentes</strong>:</p>
 
-<div style="center">
+<div align="center">
     <img src="https://github.com/user-attachments/assets/ed178aff-0be6-4b20-8bb3-c467b089ea37" alt="Resultado T-SNE de datos sintéticos para las dos componentes" style="width: 50%;"/>
 </div>
 
@@ -28,7 +28,7 @@
 
 <p>Para visualizar patrones distintivos entre jóvenes adultos y mayores capturados por la representación interna del modelo RC-ESN, utilizamos gráficos de recurrencia como se muestra en la Figura <strong>Gráficos de recurrencia para los datos sintéticos</strong>:</p>
 
-<div style="center">
+<div align="center">
     <img src="https://github.com/user-attachments/assets/e963c518-fe43-4b67-a7da-ba51b5c41118" alt="Gráficos de recurrencia para los datos sintéticos" style="width: 80%;"/>
 </div>
 
@@ -36,7 +36,7 @@
 
 <p>Finalmente, calculamos el potencial de memoria de las representaciones de series temporales multivariadas para evaluar la capacidad de las representaciones para retener patrones a lo largo del tiempo, como se muestra en la Figura <strong>Potencial de memoria jóvenes vs mayores</strong>:</p>
 
-<div style="center">
+<div align="center">
     <img src="https://github.com/user-attachments/assets/1e4bc138-3314-490d-91ef-05e2934c0eca" alt="Potencial de memoria jóvenes vs mayores" style="width: 85%;"/>
 </div>
 
