@@ -118,7 +118,7 @@ Al igual que con el modelo de regresión ridge, logramos una clasificación efec
 <p align="center"><strong>Tabla 2:</strong> Informe de resultados del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
 
  
-<div style="text-align:center;">
+<div align="center">
   <img src="https://github.com/user-attachments/assets/ce4518c0-4a37-4394-a5ba-27d3b0359372" alt="Curva ROC para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores" style="width:75%;">
   <p><strong>Figura 4:</strong> Curva ROC para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores.</p>
 </div>
