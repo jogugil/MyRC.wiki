@@ -1,6 +1,6 @@
 <p>Como mencionamos anteriormente, vamos a reconstruir las señales EEG de cada sujeto utilizando los estados internos obtenidos al final del procesamiento del RC. El objetivo es demostrar que el RC es capaz de capturar la dinámica temporal de las series procesadas, incluso frente al ruido añadido en los datos sintéticos.</p>
 
-<p>Para reconstruir el EEG de cada sujeto, empleamos una regresión Ridge. Posteriormente, evaluamos la calidad de la reconstrucción visualmente y con métricas como el RMSE y la coherencia. La Figura <strong>Reconstrucción señales del EEG del sujeto 0</strong> muestra un ejemplo visual de la reconstrucción.</p>
+<p>Para reconstruir el EEG de cada sujeto, empleamos una regresión Ridge. Posteriormente, evaluamos la calidad de la reconstrucción visualmente y con métricas como el RMSE y la coherencia. La Figura 1 muestra un ejemplo visual de la reconstrucción.</p>
 
 <div style="text-align: center;">
     <img src="https://github.com/user-attachments/assets/f83e7694-7703-4cfc-979d-ba3d8812dc14"  style="width: 50%;"/>
