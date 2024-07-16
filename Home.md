@@ -37,17 +37,17 @@
 
 7. [Uso del API MyRC](Uso-del-API-MyRC)
    - [Modelos de recosntrucción y predicción de señales EEG](Recosntrucción-y-predicción-de-eeg)
-   - [Modelos No Supervisados](Modelos-No-Supervisados)
+   - [Modelos No Supervisados](Modelos-no-Supervisados)
    - [Modelos supervisados con readout](Modelos-Supervisados-con-Readout)
 
 8. Resultados
    - [Resultados con datos Sintéticos](Datos-sintéticos)
      - [Reconstrución y prediucción de señales EEG](Sinteticos-Reconstruir-y-predecir-EEG)
-     - [Clasificación mediante métodos no supervisados](Sinteticos-No-supervisado)
-     - [Clasificación mediante métodos supervisados](Sinteticos-Supervisado)
+     - [Clasificación mediante métodos no supervisados](Sintéticos-no-supervisado)
+     - [Clasificación mediante métodos supervisados](Sintéticos-supervisado)
    - [Resultados con datos reales](Datos-reales)
-     - [Clasificación mediante métodos no supervisados](reales-No-supervisado)
-     - [Clasificación mediante métodos supervisados](reales-Supervisado)
+     - [Clasificación mediante métodos no supervisados](Métodos-no-supervisados)
+     - [Clasificación mediante métodos supervisados](Métodos-supervisados)
 9. Implementación de deepRC
    - [Teoría y Aplicaciones](Teoría-y-Aplicaciones)
    - [Ejemplos Prácticos](Ejemplos-Prácticos)
