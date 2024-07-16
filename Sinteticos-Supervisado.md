@@ -9,23 +9,57 @@ Primero, dividimos los datos en conjuntos de entrenamiento y prueba. En este cas
     <p><strong>Figura 1:</strong> Matriz de confusión para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN.</p>
 </div>
 
-<center> 
-| Clase                   | Precisión | Recall | F1-score | Soporte |
-|-------------------------|-----------|--------|----------|---------|
-| 0                       | 0.67      | 0.86   | 0.75     | 7       |
-| 1                       | 0.90      | 0.75   | 0.82     | 12      |
-| **Exactitud**           |           |        | 0.79     |         |
-| **Promedio macro**      | 0.78      | 0.80   | 0.78     | 19      |
-| **Promedio ponderado**  | 0.81      | 0.79   | 0.79     | 19      |
-<p><strong>Tabla 1:</strong>Informe de evaluación del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
-</center>  
+<div align="center">
+    <table>
+        <tr>
+            <th>Clase</th>
+            <th>Precisión</th>
+            <th>Recall</th>
+            <th>F1-score</th>
+            <th>Soporte</th>
+        </tr>
+        <tr>
+            <td>0</td>
+            <td>0.67</td>
+            <td>0.86</td>
+            <td>0.75</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>0.90</td>
+            <td>0.75</td>
+            <td>0.82</td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <td><strong>Exactitud</strong></td>
+            <td colspan="4" align="center">0.79</td>
+        </tr>
+        <tr>
+            <td><strong>Promedio macro</strong></td>
+            <td>0.78</td>
+            <td>0.80</td>
+            <td>0.78</td>
+            <td>19</td>
+        </tr>
+        <tr>
+            <td><strong>Promedio ponderado</strong></td>
+            <td>0.81</td>
+            <td>0.79</td>
+            <td>0.79</td>
+            <td>19</td>
+        </tr>
+    </table>
+    <p><strong>Tabla 1:</strong> Informe de evaluación del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
+</div>
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{roc_reales_ridge_imagen.png}
-    \caption{Curva ROC para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN}
-    \label{fig:roc-ridge}
-\end{figure}
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/aec290e5-5a09-4ef0-97cb-18f53e0ef37f" alt="Curva ROC para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN" style="width: 75%;" />
+    <p><strong>Figura 1:</strong> Curva ROC para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN.</p>
+</div>
+
 
 Basándonos en los resultados obtenidos al emplear la capa de readout con el modelo Ridge en el RC-ESN para la clasificación de sujetos jóvenes adultos y mayores a partir de señales EEG, podemos concluir que el modelo es capaz de distinguir eficazmente entre estas categorías basado en las características extraídas de las señales cerebrales. Este enfoque combina la capacidad de representación del RC-ESN con la eficacia de la clasificación del modelo Ridge, mostrando promesas significativas para aplicaciones en neurociencia cognitiva y clínica.
 
@@ -35,34 +69,59 @@ En este caso, configuramos el parámetro `readout_type` como `'mlp'`, lo que imp
 
 Al igual que con el modelo de regresión ridge, logramos una clasificación efectiva con alta precisión (0.78%), incluso sin optimizar exhaustivamente los parámetros mencionados. Las Figuras \ref{fig:cm-real-mlp} y \ref{fig:roc-real-mlp} muestran la matriz de confusión y la curva ROC respectivamente, evidenciando métricas elevadas que indican la eficacia del modelo RC-ESN junto con MLP para discernir entre sujetos jóvenes adultos y mayores basándose en la dinámica temporal de las señales EEG.
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{cm_real_mlp_image.png}
-    \caption{Matriz de confusión para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores}
-    \label{fig:cm-real-mlp}
-\end{figure}
+ 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/7d265317-5760-4de8-859a-77a8be5e0310" alt="Matriz de confusión para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores" style="width: 75%;" />
+    <p><strong>Figura 1:</strong> Matriz de confusión para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores.</p>
+</div>
+<table align="center" style="width:75%">
+  <tr>
+    <th>Clase</th>
+    <th>Precisión</th>
+    <th>Recall</th>
+    <th>F1-score</th>
+    <th>Soporte</th>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>0.80</td>
+    <td>0.57</td>
+    <td>0.67</td>
+    <td>7</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>0.79</td>
+    <td>0.92</td>
+    <td>0.85</td>
+    <td>12</td>
+  </tr>
+  <tr>
+    <td><strong>Exactitud</strong></td>
+    <td colspan="4" align="center">0.79</td>
+  </tr>
+  <tr>
+    <td><strong>Promedio macro</strong></td>
+    <td>0.79</td>
+    <td>0.74</td>
+    <td>0.76</td>
+    <td>19</td>
+  </tr>
+  <tr>
+    <td><strong>Promedio ponderado</strong></td>
+    <td>0.79</td>
+    <td>0.79</td>
+    <td>0.78</td>
+    <td>19</td>
+  </tr>
+</table>
+<p align="center"><strong>Tabla 1:</strong> Informe de resultados del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
 
-\begin{table}[H]
-\centering
-\begin{tabular}{|l|c|c|c|c|}
-\hline
-\textbf{Clase} & \textbf{Precisión} & \textbf{Recall} & \textbf{F1-score} & \textbf{Soporte} \\ \hline
-0              & 0.80               & 0.57            & 0.67              & 7                \\ \hline
-1              & 0.79               & 0.92            & 0.85              & 12               \\ \hline
-\textbf{Exactitud}   & \multicolumn{4}{c|}{0.79}                                \\ \hline
-\textbf{Promedio macro} & 0.79               & 0.74            & 0.76              & 19               \\ \hline
-\textbf{Promedio ponderado} & 0.79               & 0.79            & 0.78              & 19               \\ \hline
-\end{tabular}
-\caption{Informe de resultados del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores}
-\label{tab:classification_report}
-\end{table}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{roc_real_mlp_image.png}
-    \caption{Curva ROC para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores}
-    \label{fig:roc-real-mlp}
-\end{figure}
+ 
+<div style="text-align:center;">
+  <img src="https://github.com/user-attachments/assets/ce4518c0-4a37-4394-a5ba-27d3b0359372" alt="Curva ROC para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores" style="width:75%;">
+  <p><strong>Figura 1:</strong> Curva ROC para la clasificación mediante MLP en el RC-ESN de sujetos jóvenes adultos vs. mayores.</p>
+</div>
 
 Es fundamental destacar que la configuración de los parámetros de la capa de readout MLP desempeña un papel crucial en la mejora del rendimiento del modelo. Parámetros como `mlp_num_epochs` determinan la cantidad de épocas de entrenamiento, influenciando la capacidad de generalización del modelo. `mlp_batch_size` afecta la eficiencia del entrenamiento y la estabilidad de la convergencia, mientras que `mlp_learning_rate` y `mlp_learning_rate_type` son esenciales para ajustar el modelo a los datos. La arquitectura de la red (`mlp_layout`) y la regularización L2 (`mlp_w_l2`) también son decisivas para la captura de patrones complejos y la prevención del sobreajuste.
 
