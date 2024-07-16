@@ -4,7 +4,7 @@
 
 <div style="text-align: center;">
     <img src="https://github.com/user-attachments/assets/f83e7694-7703-4cfc-979d-ba3d8812dc14"  style="width: 50%;"/>
-<p><strong>Figura 1</strong>Reconstrucción señales del EEG del sujeto 0</p>
+<p><strong>Figura 1:</strong>Reconstrucción señales del EEG del sujeto 0</p>
 </div>
 
 <p>Visualmente observamos un solapamiento casi perfecto entre la señal original y la reconstruida. Esto es un buen indicio de que el RC ha capturado adecuadamente los patrones dinámicos de las señales EEG.</p>
@@ -15,7 +15,7 @@
 
 <div style="text-align: center;">
     <img src="https://github.com/user-attachments/assets/237e0f0c-055f-41ca-965e-48cc98ba9819"  style="width: 50%;"/>
-<p><strong>Figura 2</strong>Matriz Coherencia para la reconstrucción de los datos sintéticos</p>
+<p><strong>Figura 2:</strong>Matriz Coherencia para la reconstrucción de los datos sintéticos</p>
 </div>
 
 <p>Observamos que la coherencia no es perfecta, lo cual es esperable debido al ruido y las interacciones entre canales. Esta métrica nos permite cuantificar la bondad del modelo RC-ESN en la captura de patrones que facilitan una reconstrucción precisa y una predicción efectiva de las señales EEG.</p>
