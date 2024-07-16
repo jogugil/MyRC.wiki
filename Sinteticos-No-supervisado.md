@@ -2,8 +2,11 @@ Para este apartado, primero trabajaremos con todos los canales del EEG de cada s
 
 La matriz de similitud obtenida a partir de la salida del modelo RC-ESN se presenta en la figura 1. Observamos que se cumple una de las hipótesis iniciales, donde se distinguen dos agrupaciones claras en la diagonal correspondientes a jóvenes adultos y mayores. Además, se aprecia una mayor homogeneidad entre los mayores y una variabilidad más amplia en la actividad entre los jóvenes. Este hallazgo cuestiona la idea de la mayor plasticidad neuronal en los jóvenes, que genera diferencias en la actividad neuronal dentro de este grupo según sus actividades diarias y experiencias. Las posibles diferencias entre los mayores deberían atribuirse a los procesos de envejecimiento, aunque aún así muestran una mayor homogeneidad en comparación.
 
-![Matriz de similitud de datos reales preprocesados y con eliminación de artefactos]https://github.com/user-attachments/assets/f94217d3-99ae-403b-bb52-30e098c6aea3)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/f94217d3-99ae-403b-bb52-30e098c6aea3" width="65%">
+</div>
 **Figura 1:** Matriz de similitud de datos reales preprocesados y con eliminación de artefactos.
+
 
 La agrupación obtenida con Kmeans utilizando la salida del RC-ESN para estos datos reales se muestra en la figura 2, con un valor de precisión (accuracy) de 0.72 como se indica en la figura 3.
 
