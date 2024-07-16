@@ -4,7 +4,7 @@ La matriz de similitud obtenida a partir de la salida del modelo RC-ESN se prese
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/f94217d3-99ae-403b-bb52-30e098c6aea3" width="65%">
-<strong>Figura 1:</strong> Matriz de similitud de datos reales preprocesados y con eliminación de artefactos.
+<p><strong>Figura 1:</strong> Matriz de similitud de datos reales preprocesados y con eliminación de artefactos.</p>
 </div>
  
 
@@ -13,13 +13,13 @@ La agrupación obtenida con Kmeans utilizando la salida del RC-ESN para estos da
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/8f8e535f-b0f4-43f8-bf2c-711862c0c2b4" width="65%">
-<strong>Figura 2:</strong> Matriz de confusión de datos reales con eliminación de artefactos.
+<p><strong>Figura 2:</strong> Matriz de confusión de datos reales con eliminación de artefactos.</p>
 </div>
  
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/af9b879c-c054-43cd-9ecc-8ddcce8d92a2" width="75%">
-<strong>Figura 3:</strong>  Métricas de agrupación de datos reales con eliminación de artefactos mediante Kmeans.
+<p><strong>Figura 3:</strong>  Métricas de agrupación de datos reales con eliminación de artefactos mediante Kmeans.</p>
 </div>
  
 
@@ -32,14 +32,14 @@ Como mencionamos anteriormente, podemos trabajar con la representación interna 
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/7e859e27-3e11-495b-a0fe-5f39deb077ae" width="75%">
-<strong>Figura 4:</strong>  Matriz de confusión de agrupamiento por Kmeans de la representación interna de los estados del RC-ESN por ridge.
+<p><strong>Figura 4:</strong>  Matriz de confusión de agrupamiento por Kmeans de la representación interna de los estados del RC-ESN por ridge.</p>
 </div>
  
 
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/7771ab74-760d-4601-a13e-2a46370f2840" width="75%">
-<strong>Figura 5:</strong>  Métricas del agrupamiento por Kmeans para la representación interna de los estados del RC-ESN mediante ridge.
+<p><strong>Figura 5:</strong>  Métricas del agrupamiento por Kmeans para la representación interna de los estados del RC-ESN mediante ridge.</p>
 </div>
  
 
@@ -50,13 +50,13 @@ En la matriz de similitud (figura 6) observamos una tendencia similar a la menci
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/8271d87b-0471-4eb3-9f36-bc44441b9480" width="50%">
-<strong>Figura 6:</strong> Matriz de similitud de los canales del hemisferio izquierdo.
+<p><strong>Figura 6:</strong> Matriz de similitud de los canales del hemisferio izquierdo.</p>
 </div>
  
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/54b6abae-cf5b-41ae-a8dc-cd093626d571" width="65%">
-<strong>Figura 7:</strong> Matriz de confusión de agrupamiento mediante Kmeans para los estados internos de los canales del hemisferio izquierdo.
+<p><strong>Figura 7:</strong> Matriz de confusión de agrupamiento mediante Kmeans para los estados internos de los canales del hemisferio izquierdo.</p>
 </div>
  
 
@@ -64,7 +64,7 @@ Vemos también una alta precisión (figura 7) en la agrupación de este caso, lo
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/47e14ef9-40e5-4f6f-be74-4e300c26aa9e" width="70%">
-<strong>Figura 8:</strong> Métricas del agrupamiento de los estados RC-ESN de los canales del hemisferio izquierdo con Kmeans.
+<p><strong>Figura 8:</strong> Métricas del agrupamiento de los estados RC-ESN de los canales del hemisferio izquierdo con Kmeans.</p>
 </div>
  
 
@@ -81,7 +81,7 @@ Estos hallazgos subrayan la importancia de considerar la edad como un factor cru
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/3f1e6f8a-43af-4029-8f3c-c43f67e249c9" width="50%">
-<strong>Figura 9:</strong> Gráficas de recurrencia entre jóvenes y mayores.
+<p><strong>Figura 9:</strong> Gráficas de recurrencia entre jóvenes y mayores.</p>
 </div>
  
 
@@ -92,6 +92,6 @@ El resultado del potencial de memoria de los datos reales de jóvenes adultos y 
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/54437116-af99-4415-894d-693cde703c62" width="75%">
-<strong>Figura 10:</strong> Potencial de memoria entre jóvenes y mayores.
+<p><strong>Figura 10:</strong> Potencial de memoria entre jóvenes y mayores.</p>
 </div> 
 
