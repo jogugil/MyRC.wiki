@@ -2,29 +2,23 @@ Como se discutió anteriormente, en el proceso de clasificación mediante modelo
 
 ### Readout: Regresión Ridge
 
-Primero, dividimos los datos en conjuntos de entrenamiento y prueba. En este caso, utilizamos 28 sujetos (jóvenes adultos y mayores) para el entrenamiento y 19 sujetos para la prueba, basados en sus señales EEG respectivas. La clasificación de estos 19 sujetos resultó en una matriz de confusión que muestra una precisión cercana al 80% (Figura \ref{fig:ridge-lin}) y métricas detalladas en la Tabla \ref{tab:resultados-metricas}, obtenidas sin una optimización exhaustiva de los hiperparámetros del RC-ESN ni de la capa de readout. La curva ROC correspondiente se presenta en la Figura \ref{fig:roc-ridge}.
+Primero, dividimos los datos en conjuntos de entrenamiento y prueba. En este caso, utilizamos 28 sujetos (jóvenes adultos y mayores) para el entrenamiento y 19 sujetos para la prueba, basados en sus señales EEG respectivas. La clasificación de estos 19 sujetos resultó en una matriz de confusión que muestra una precisión cercana al 80% (Figura 1) y métricas detalladas en la Tabla 1, obtenidas sin una optimización exhaustiva de los hiperparámetros del RC-ESN ni de la capa de readout. La curva ROC correspondiente se presenta en la Figura 2.
+ 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/278d3b2e-96cb-4cb2-8dad-272798252b79" width="75%">
+    <p><strong>Figura 1:</strong> Matriz de confusión para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN.</p>
+</div>
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{cm_reales_ica_ridge_imagen.png}
-    \caption{Matriz de confusión para la clasificación de sujetos jóvenes adultos vs. mayores mediante regresión ridge en el RC-ESN}
-    \label{fig:ridge-lin}
-\end{figure}
-
-\begin{table}[H]
-\centering
-\begin{tabular}{|l|c|c|c|c|}
-\hline
-\textbf{Clase} & \textbf{Precisión} & \textbf{Recall} & \textbf{F1-score} & \textbf{Soporte} \\ \hline
-0              & 0.67               & 0.86            & 0.75              & 7                \\ \hline
-1              & 0.90               & 0.75            & 0.82              & 12               \\ \hline
-\textbf{Exactitud}   & \multicolumn{4}{c|}{0.79}                                \\ \hline
-\textbf{Promedio macro} & 0.78               & 0.80            & 0.78              & 19               \\ \hline
-\textbf{Promedio ponderado} & 0.81               & 0.79            & 0.79              & 19               \\ \hline
-\end{tabular}
-\caption{Informe de evaluación del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores}
-\label{tab:resultados-metricas}
-\end{table}
+<div align="center">
+| Clase                   | Precisión | Recall | F1-score | Soporte |
+|-------------------------|-----------|--------|----------|---------|
+| 0                       | 0.67      | 0.86   | 0.75     | 7       |
+| 1                       | 0.90      | 0.75   | 0.82     | 12      |
+| **Exactitud**           |           |        | 0.79     |         |
+| **Promedio macro**      | 0.78      | 0.80   | 0.78     | 19      |
+| **Promedio ponderado**  | 0.81      | 0.79   | 0.79     | 19      |
+    <p><strong>Tabla 1:</strong>Informe de evaluación del modelo RC-ESN con readout MLP para la clasificación de sujetos entre jóvenes adultos y mayores.</p>
+ </div>
 
 \begin{figure}[H]
     \centering
