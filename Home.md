@@ -46,7 +46,6 @@
      - [Clasificación mediante métodos no supervisados](Sinteticos-No-supervisado)
      - [Clasificación mediante métodos supervisados](Sinteticos-Supervisado)
    - [Resultados con datos reales](datos-reales)
-     - [Reconstrución y prediucción de señales EEG](Sinteticos-Reconstruir-y-predecir-EEG)
      - [Clasificación mediante métodos no supervisados](Sinteticos-No-supervisado)
      - [Clasificación mediante métodos supervisados](Sinteticos-Supervisado)
 9. Implementación de deepRC
