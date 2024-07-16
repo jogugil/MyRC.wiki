@@ -2,7 +2,7 @@
 
 <p>Para reconstruir el EEG de cada sujeto, empleamos una regresión Ridge. Posteriormente, evaluamos la calidad de la reconstrucción visualmente y con métricas como el RMSE y la coherencia. La Figura 1 muestra un ejemplo visual de la reconstrucción.</p>
 
-<div style="text-align: center;">
+<div align="center">
     <img src="https://github.com/user-attachments/assets/f83e7694-7703-4cfc-979d-ba3d8812dc14"  style="width: 50%;"/>
 <p><strong>Figura 1:</strong>Reconstrucción señales del EEG del sujeto 0</p>
 </div>
@@ -13,7 +13,7 @@
 
 <p>Además de la evaluación visual, utilizaremos la coherencia como métrica para comparar la fidelidad de la reconstrucción. La coherencia evalúa la relación lineal y la sincronización temporal entre dos series temporales, lo cual es crucial para entender las interacciones entre diferentes regiones del cerebro.</p>
 
-<div style="text-align: center;">
+<div align="center">
     <img src="https://github.com/user-attachments/assets/237e0f0c-055f-41ca-965e-48cc98ba9819"  style="width: 50%;"/>
 <p><strong>Figura 2:</strong>Matriz Coherencia para la reconstrucción de los datos sintéticos</p>
 </div>
