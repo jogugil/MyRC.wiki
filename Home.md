@@ -5,7 +5,7 @@
    - [Objetivos del Proyecto](Objetivos-del-Proyecto)
    - [Estudio Bibliométrico](Estudio-Bibliométrico)
 
-2. [Teoría General](Teoría-General)
+2. Teoría General
    - [Neurociencia](Neurociencia)
    - [Señales EEG](Señales-EEG)
    - [Tipos de BCI](Tipos-de-BCI)
