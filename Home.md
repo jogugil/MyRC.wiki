@@ -18,8 +18,6 @@
      - [Filtro Notch](Filtro-Notch)
      - [Filtro Paso Banda](Filtro-Paso-Banda)
    - [Eliminación de Artefactos](Eliminación-de-Artefactos)
-     - [Tipos de Artefactos](Tipos-de-Artefactos)
-     - [Técnicas de Eliminación](Técnicas-de-Eliminación)
    - [Extracción de Características](Extracción-de-Características)
    - [Módulos y funciones implementadas](Modulos-eeg-implementadas)
 
