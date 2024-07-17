@@ -11,7 +11,7 @@
    - [Tipos de BCI](Tipos-de-BCI)
    - [Redes neuronales Recurrentes](rrnn)
 
-3. [Preprocesamiento de Señales EEG](Preprocesamiento-de-Señales-EEG)
+3. Preprocesamiento de Señales EEG
    - [Mecanismos de Filtrado](Mecanismos-de-Filtrado)
    - [Eliminación de Artefactos](Eliminación-de-Artefactos)
    - [Extracción de Características](Extracción-de-Características)
