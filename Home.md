@@ -13,13 +13,8 @@
 
 3. [Preprocesamiento de Señales EEG](Preprocesamiento-de-Señales-EEG)
    - [Mecanismos de Filtrado](Mecanismos-de-Filtrado)
-     - [Filtro Paso Alto](Filtro-Paso-Alto)
-     - [Filtro Paso Bajo](Filtro-Paso-Bajo)
-     - [Filtro Notch](Filtro-Notch)
-     - [Filtro Paso Banda](Filtro-Paso-Banda)
    - [Eliminación de Artefactos](Eliminación-de-Artefactos)
    - [Extracción de Características](Extracción-de-Características)
-   - [Módulos y funciones implementadas](Modulos-eeg-implementadas)
 
 4. [Generación Datos Sintéticos EEG](Generación-de-datos-sintéticos)
 
