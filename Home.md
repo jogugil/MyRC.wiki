@@ -51,4 +51,4 @@
 11. [Conclusión y Discusiòn](Conclusión-y-disusión)
 12. [Bibliografía](Bibliografía)
 
-A. [Preguntas y Consideraciones](Preguntas-y-consideraciones)
+A. [Estudio Correlación EEG vs Proceamiento EEG mediante RC-ESN](Correlación-vs-reservoir-computing)
