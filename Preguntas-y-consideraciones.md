@@ -1,4 +1,4 @@
-# Relación Funcional en Neurociencia y BCI
+# Relación Funcional
 
 Una relación funcional en el contexto de la neurociencia, y más específicamente en estudios con interfaces cerebro-computadora (BCI), se refiere a la manera en que diferentes regiones del cerebro interactúan y se coordinan para realizar funciones específicas. Estas relaciones funcionales se basan en la sincronización o el acoplamiento de la actividad neuronal entre diferentes áreas del cerebro, indicando que estas regiones están trabajando juntas para realizar una tarea o función determinada.
 
