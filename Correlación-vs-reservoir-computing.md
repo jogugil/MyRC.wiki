@@ -32,10 +32,8 @@ Entender las relaciones funcionales es crucial para varios campos:
 - **Neurociencia cognitiva**: Para comprender cómo diferentes partes del cerebro colaboran para realizar funciones complejas como la memoria, la percepción y la toma de decisiones.
 - **Medicina**: Para identificar disfunciones en la conectividad funcional en condiciones neurológicas y psiquiátricas, como la esquizofrenia, el Alzheimer y los trastornos del espectro autista.
 - **BCI**: Para mejorar el diseño de sistemas que interpretan señales cerebrales y permiten el control de dispositivos externos, facilitando la comunicación y el control para personas con discapacidades.
-# Estudio de correlación vs covarianza entre la actividad de los diferentes electrodos del BCI
-# Relación Funcional en Neurociencia y BCI
-
-# Correlación y Covarianza entre Electrodos en un BCI
+ 
+# ¿Estudio de la Correlación vs Covarianza entre Electrodos en un BCI?
 
 La correlación y la covarianza entre electrodos en un BCI (Brain-Computer Interface) son dos medidas estadísticas relacionadas pero distintas que pueden proporcionar información sobre la interconexión y la actividad entre regiones neuronales. Veamos cada una de ellas y qué tipo de información pueden ofrecer:
 
