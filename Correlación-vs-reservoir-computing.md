@@ -75,18 +75,20 @@ El estudio de correlación y relación funcional se centra en entender las conex
 
     <div class="container">
         <h2>Correlación de Electrodos/Canales - Sujeto Joven Adulto</h2>
-        <img src="https://github.com/user-attachments/assets/59e2db1f-a1e3-4040-b6bd-0e88c714c40c" alt="Correlación Electrodos Joven Adulto" class="image">
+        <img src="https://github.com/user-attachments/assets/59e2db1f-a1e3-4040-b6bd-0e88c714c40c" alt="Correlación Electrodos Joven Adulto" style="max-width:100%; height:auto;">
         
         <h2>Correlación de Electrodos/Canales - Sujeto Mayor</h2>
-        <img src="https://github.com/user-attachments/assets/b3902893-e283-441b-970a-faf0cd2fb04a" alt="Correlación Electrodos Sujeto Mayor" class="image">
+        <img src="https://github.com/user-attachments/assets/b3902893-e283-441b-970a-faf0cd2fb04a" alt="Correlación Electrodos Sujeto Mayor" style="max-width:100%; height:auto;">
     </div>
 Los análisis realizados muestran que se identifican más interacciones y relaciones entre electrodos/canales en sujetos jóvenes adultos que en sujetos mayores. Este hallazgo sugiere que la conectividad funcional en el cerebro, medida a través de las señales EEG, tiende a ser más robusta y compleja en individuos más jóvenes. En otras palabras, el cerebro de los jóvenes adultos parece mostrar una mayor cantidad de comunicación y coordinación entre diferentes regiones cerebrales en comparación con los adultos mayores. Esto puede reflejar una mayor plasticidad neuronal y una red de conectividad más activa en los jóvenes, lo cual es consistente con la literatura que indica que la conectividad cerebral puede disminuir con la edad. Estos resultados tienen implicaciones importantes para el diseño de interfaces cerebro-computadora (BCI) y otras tecnologías relacionadas, ya que pueden requerir ajustes para optimizar su funcionamiento en diferentes grupos etarios.
 
 -**estudio de actividad neuronal en reposo**: se analizan las señales EEG de un sujeto mientras está en un estado de reposo sin realizar ninguna tarea específica. Este análisis permite identificar patrones de conectividad y actividad cerebral subyacente que están presentes en ausencia de estímulos externos o tareas cognitivas. Utilizando técnicas como el **Reservoir Computing (RC)**, se pueden captar las dinámicas temporales y no lineales de la actividad neuronal en reposo, proporcionando una visión detallada de la organización funcional del cerebro en este estado basal. Se puede realizar unm estudio comparativo de diferentes sujetos mediate la matriz de similitud que nos proporciona los estados internos del RC-ESN.
+
     <div class="container">
         <h2>Estudio de la Actividad Neuronal en Reposo de los diferentes sujetos en estudio</h2>
         <img src="https://github.com/user-attachments/assets/a286ecda-6f01-46b9-af1d-eaaf4bdfd225" alt="Estudio de Actividad Neuronal en Reposo" class="image">
     </div>
+
 El análisis de la actividad neuronal en reposo, se observa que la gráfica de correlación identifica claramente dos grupos: jóvenes adultos y mayores, con los primeros mostrando una mayor sincronización neuronal, lo que indica una conectividad más dinámica y eficiente, mientras que los mayores exhiben una similitud más homogénea en sus patrones de conectividad, reflejando una menor variabilidad y posiblemente una reducción en la plasticidad cerebral. 
 En los jóvenes adultos, la conectividad neuronal es más heterogénea debido a que el cerebro está influenciado por una amplia gama de experiencias individuales y contextos diferentes. Esto lleva a una variabilidad en la eficiencia de las interacciones neuronales, ya que las conexiones entre regiones cerebrales pueden diferir considerablemente entre individuos debido a sus experiencias y contextos únicos.
 En contraste, los adultos mayores muestran una conectividad neuronal más homogénea, lo que refleja una eficiencia más uniforme en las interacciones neuronales. Esto puede ser resultado de una reducción general en la actividad funcional y la reorganización de las redes neuronales asociada con el envejecimiento, lo cual tiende a estabilizar los patrones de conectividad y reducir la variabilidad entre individuos.
