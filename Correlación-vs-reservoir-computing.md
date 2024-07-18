@@ -87,7 +87,7 @@ Los análisis realizados muestran que se identifican más interacciones y relaci
 -**estudio de actividad neuronal en reposo**: se analizan las señales EEG de un sujeto mientras está en un estado de reposo sin realizar ninguna tarea específica. Este análisis permite identificar patrones de conectividad y actividad cerebral subyacente que están presentes en ausencia de estímulos externos o tareas cognitivas. Utilizando técnicas como el **Reservoir Computing (RC)**, se pueden captar las dinámicas temporales y no lineales de la actividad neuronal en reposo, proporcionando una visión detallada de la organización funcional del cerebro en este estado basal. Se puede realizar unm estudio comparativo de diferentes sujetos mediate la matriz de similitud que nos proporciona los estados internos del RC-ESN.
 
 
-    <div class="container" alaing = "center">
+    <div style="text-align: center;">
         <h2>Estudio de la Actividad Neuronal en Reposo de los diferentes sujetos en estudio</h2>
         <img src="https://github.com/user-attachments/assets/a286ecda-6f01-46b9-af1d-eaaf4bdfd225" alt="Estudio de Actividad Neuronal en Reposo" class="image">
     </div>
