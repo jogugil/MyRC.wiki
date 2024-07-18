@@ -49,7 +49,6 @@
     - [Algoritmo genético](Algoritmo-Genético)
     - [Probabilidades bayesianas](Probabilidades-bayesianas)
 11. [Conclusión y Discusiòn](Conclusión-y-disusión)
-
 12. [Bibliografía](Bibliografía)
 
-
+A. [Preguntas y Consideraciones](Preguntas-y-consideraciones)
