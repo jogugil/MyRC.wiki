@@ -76,7 +76,7 @@ El estudio de correlación y relación funcional se centra en entender las conex
  
 <div align="center">
     <img src="https://github.com/user-attachments/assets/59e2db1f-a1e3-4040-b6bd-0e88c714c40c" alt="Correlación Electrodos Sujeto Mayor" width="65%">
-<p><strong>Figura 1:</strong>Correlación Electrodos Joven Adulto.</p>
+<p><strong>Figura 1:</strong>Correlación Electrodos jóven adulto.</p>
 </div>
 <div align="center">
     <img src="https://github.com/user-attachments/assets/b3902893-e283-441b-970a-faf0cd2fb04a" alt="Correlación Electrodos Sujeto Mayor" width="65%">
