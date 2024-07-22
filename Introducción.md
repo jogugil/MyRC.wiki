@@ -37,7 +37,7 @@ Además de los modelos básicos de RC, se han propuesto numerosas variantes y me
 Un aspecto significativo en la evolución de RC es su implementación física utilizando sistemas y dispositivos físicos alternativos a las RNN convencionales. Esta tendencia ha generado un notable aumento en la investigación sobre RC físico, con la propuesta de diversos tipos de reservorios físicos basados en una variedad de sistemas y dispositivos, desde fluidos hasta circuitos electrónicos y sistemas ópticos. Estos sistemas físicos presentan un potencial considerable para desarrollar hardware de aprendizaje automático energéticamente eficiente y explorar la computación natural basada en sustratos innovadores como los sistemas neuromórficos [[62](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref62)].
 
 A pesar de los avances significativos en el desarrollo y aplicación del Reservoir Computing, todavía existen necesidades abiertas y desafíos por abordar en su aplicación a la neurociencia. Estos incluyen la mejora de la interpretabilidad de los modelos RC, la adaptación a la naturaleza no estacionaria de las señales neuronales y la integración con otras técnicas de análisis de datos neuronales. El estudio del RC en el procesamiento de señales neuronales EEG representa una vía prometedora para abordar estas necesidades y abrir nuevas perspectivas para la comprensión del cerebro humano.
-<\br>
-
+ 
+---
 <!-- Enlace para volver a la página inicial-->
 [Volver al índice](https://github.com/jogugil/MyRC/wiki)
