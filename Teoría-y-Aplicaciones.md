@@ -1,3 +1,9 @@
+<p align="right">
+     <a href="https://github.com/jogugil/MyRC/wiki">
+       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
 ## Echo State Networks (ESN) y DeepESN
 
 Los Echo State Networks (ESN) son una clase de redes neuronales recurrentes que se utilizan en el campo de Reservoir Computing. La principal característica de los ESN es la distinción entre el reservorio y la salida leída. El reservorio consiste en una gran red de neuronas recurrentes con conexiones aleatorias y fijas, mientras que solo los pesos de salida son entrenables. Esta estructura permite que el reservorio proyecte las señales de entrada en un espacio de alta dimensión no lineal, capturando dinámicas temporales complejas.
