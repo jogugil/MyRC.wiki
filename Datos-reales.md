@@ -1,3 +1,10 @@
+<p align="right">
+     <a href="https://github.com/jogugil/MyRC/wiki">
+       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
+
 Los datos empleados en este estudio consisten en señales EEG (Electroencefalografía) temporales obtenidas de diferentes sujetos. Los sujetos se dividen en dos grupos principales: jóvenes adultos y adultos mayores (young/old). Las señales EEG fueron recopiladas utilizando sistemas de registro EEG estándar que incluyen múltiples canales para capturar la actividad eléctrica del cerebro en distintas regiones.
 
 En nuestro problema, disponemos de 47 archivos (23 archivos de sujetos Young y 24 de sujetos Old). Cada uno conteniendo datos EEG de un sujeto. Cada registro EEG consiste en 73 canales, con un mínimo de 164,352 muestras por canal. Cada archivo tiene un número específico de muestras, adquiridas a una frecuencia de 512 kHz. Durante el preprocesamiento de los datos, se reducirá la frecuencia de muestreo a un factor de 4 y se limitará la señal al tamaño mínimo de 39,680 muestras.
