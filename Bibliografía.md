@@ -6,6 +6,7 @@
 </p>
 
 <hr class="custom-hr">
+
 <!-- Enlace para volver a la introducción -->
 [Volver a la introducción](https://github.com/jogugil/MyRC/wiki/Introducción)
 
