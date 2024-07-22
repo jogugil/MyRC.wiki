@@ -20,7 +20,28 @@ $$
 
 Donde $\(W_{res}\)$ es la matriz de pesos que representa las conexiones entre las neuronas dentro del reservorio, y $\(W_{fb}\)$ es la matriz de pesos que representa las conexiones de retroalimentación. La densidad de estas conexiones puede afectar la capacidad del reservorio para almacenar y procesar información temporal.
 
-### 3. Función de Activación $(\(f(\cdot)\))$
+### 3. Radio Espectral $(\rho(W_{res})$
+
+El radio espectral es un hiperparámetro crucial en el Reservoir Computing (RC), ya que determina la estabilidad y dinámica del reservorio. El radio espectral se define como el valor absoluto del mayor autovalor de la matriz de pesos recurrentes $ W_{res} $. Matemáticamente, el radio espectral $\rho(W_{res})$ se expresa como:
+
+$$
+\rho(W_{res}) = \max |\lambda_i|
+$$
+
+donde $\lambda_i$ son los autovalores de la matriz $W_{res}$.
+
+El radio espectral influye directamente en la dinámica interna del reservorio. Si el radio espectral es menor que 1, las actividades de las neuronas tienden a decaer con el tiempo, lo que contribuye a la estabilidad del sistema. Si el radio espectral es mayor que 1, las actividades neuronales pueden crecer exponencialmente, llevando a inestabilidades y comportamientos caóticos. En el contexto del RC, un radio espectral adecuadamente ajustado permite que el reservorio retenga información temporal sin que las dinámicas se vuelvan inestables.
+
+Sabemos que la dinámica del estado del reservorio $x(t)$ se describe mediante la siguiente ecuación diferencial, que incorpora el término de la matriz de pesos recurrentes $W_{res}$:
+
+$$
+\frac{dx(t)}{dt} = -\alpha x(t) + W_{res} f(x(t)) + I(t)
+$$
+
+En esta ecuación, el radio espectral $\rho(W_{res})$ afecta el comportamiento de $W_{res} f(x(t))$, influyendo en cómo las neuronas del reservorio se activan y evolucionan temporalmente.
+
+
+### 4. Función de Activación $(\(f(\cdot)\))$
 
 La función de activación $\(f(\cdot)\)$ controla la no linealidad de las dinámicas del reservorio en las ecuaciones diferenciales del RC. Podemos relacionarlo como:
 
@@ -29,17 +50,7 @@ $$
 $$
 
 Funciones de activación comunes incluyen la tangente hiperbólica $(\(\tanh\))$ y la Unidad Lineal Rectificada $(ReLU)$. La elección de la función de activación puede influir significativamente en el comportamiento dinámico del reservorio.
-
-### 4. Parámetros de Regularización
-
-Los parámetros de regularización ayudan a controlar la complejidad del modelo y pueden influir en las matrices de peso del reservorio y de salida en las ecuaciones de entrenamiento del RC. Podemos expresarlo como:
-
-$$
-\text{Los parámetros de regularización influyen en } W_{res} \text{ y } W_{out}
-$$
-
-Donde $\(W_{out}\)$ es la matriz de pesos que transforma las actividades del reservorio en la salida del sistema. La regularización puede incluir términos como la norma $\(L2\)$ para prevenir el sobreajuste y mejorar la generalización del modelo.
-
+ 
 ### 5. Parámetro de Fuga $(\(\alpha\))$
 
 El parámetro de fuga controla la tasa a la que la actividad de las neuronas en el reservorio decae con el tiempo. Matemáticamente, este parámetro se incluye en las ecuaciones de estado de las neuronas recurrentes como un término de fuga. Se puede expresar como:
