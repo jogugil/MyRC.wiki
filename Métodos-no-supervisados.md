@@ -1,3 +1,10 @@
+<p align="right">
+     <a href="https://github.com/jogugil/MyRC/wiki">
+       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
+
 Para este apartado, primero trabajaremos con todos los canales del EEG de cada sujeto. Posteriormente, repetiremos el modelo no supervisado con un dataset de canales filtrados para ver si mejora la distinción entre jóvenes adultos y mayores. Al igual que con los datos sintéticos, cargamos los datos reales ya procesados y calculamos la matriz de similitud a partir de los estados de salida del RC. Con esta matriz, probamos los métodos de clustering y evaluamos los resultados.
 
 La matriz de similitud obtenida a partir de la salida del modelo RC-ESN se presenta en la figura 1. Observamos que se cumple una de las hipótesis iniciales, donde se distinguen dos agrupaciones claras en la diagonal correspondientes a jóvenes adultos y mayores. Además, se aprecia una mayor homogeneidad entre los mayores y una variabilidad más amplia en la actividad entre los jóvenes. Este hallazgo cuestiona la idea de la mayor plasticidad neuronal en los jóvenes, que genera diferencias en la actividad neuronal dentro de este grupo según sus actividades diarias y experiencias. Las posibles diferencias entre los mayores deberían atribuirse a los procesos de envejecimiento, aunque aún así muestran una mayor homogeneidad en comparación.
