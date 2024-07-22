@@ -1,11 +1,10 @@
 <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha -->
 <p align="right">
     <a href="https://github.com/jogugil/MyRC/wiki">
-        <img src="https://github.com/user-attachments/assets/a021b115-e40f-4521-a44d-fe6fe8477000" alt="Home" width="26" height="26">
+        <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
     </a>
 </p>
 <hr class="custom-hr">
-
 
 La neurociencia es una disciplina científica en constante evolución, se adentra en el estudio del sistema nervioso desde diversos niveles, abordando su estructura, funciones y desarrollo. Este campo interdisciplinario ha experimentado un extenso proceso evolutivo a lo largo de décadas de investigación, desde los primeros intentos de explorar la biología molecular y celular hasta la sofisticada comprensión de la psicología y la cognición [[1]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref1). La integración de múltiples disciplinas, como la biología, la psicología, la informática y la física, ha enriquecido su enfoque, permitiendo una comprensión más profunda del complejo funcionamiento del cerebro humano [[2]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref2), [[3]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref3).
 
