@@ -12,10 +12,10 @@ Utilizaremos un procedimiento similar para calcular las predicciones de una porc
 
 Para reconstruir el EEG de cada sujeto, hemos optado por realizar una simple regresión Ridge. Una vez entrenado, con os parámetros que devuelve la regresión podemos reconstruir las señales de cada canal y con la función predict predicaremos la porción de señal original que hemos cortado para dicho cometido. 
 
-Evaluaremos la calidad de la reconstrucción de manera visual, representando en una gráfica tanto la señal original como la señal reconstruida (Figura \ref{fig:recons-signal}). Posteriormente, utilizaremos el RMSE y la coherencia como métricas. Se espera un RMSE bajo y una alta coherencia en la reconstrucción, lo cual indicaría que el RC ha capturado correctamente los patrones dinámicos de las series temporales procesadas.
+Evaluaremos la calidad de la reconstrucción de manera visual, representando en una gráfica tanto la señal original como la señal reconstruida (siguiente figura). Posteriormente, utilizaremos el RMSE y la coherencia como métricas. Se espera un RMSE bajo y una alta coherencia en la reconstrucción, lo cual indicaría que el RC ha capturado correctamente los patrones dinámicos de las series temporales procesadas.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/7c78fae1-ed8b-48b7-a2c4-8129030e7ce6" alt="recoinstrucción canales Sujeto 0">
+<img src="https://github.com/user-attachments/assets/7c78fae1-ed8b-48b7-a2c4-8129030e7ce6" alt="reconstrucción canales Sujeto 0">
 </p>
 
 Visualmente vemos que la reconstrucción es casi perfecta, viendo como la señal reconstruida se solapa con la original. En teoría, cuando usemos datos reales, y debido a la gran cantidad de ruido presente en los datos EEG y las interacciones entre canales (electrodos) del BCI, las señales al reconstruirse no deben ser del todo perfectas. Aunque en los datos sintéticos hemos introducido ruido, y dos procesos que simulan la dinámica temporal y la interacción entre canales, se pueden encontrar de forma rápida los hiperparámetros óptimos para obtener una predicción casi perfecta. En los casos de datos reales veremos que esta situación es idílica y tenemos muchísimos dolores de cabeza, primero para encontrar los hiperparámetros adecuados y segundo par obtener unos resultados tan óptimos 
