@@ -5,3 +5,7 @@
 **Autor:** José Javier Gutiérrez Gil  
 **Email de contacto:** jougil@gmail.com, jogugil@alumni.uv.es  
 **Fecha de creación:** 02/06/2024
+
+---
+<!-- Enlace para volver a la página inicial-->
+[Volver al índice](https://github.com/jogugil/MyRC/wiki)
