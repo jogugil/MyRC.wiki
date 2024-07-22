@@ -7,12 +7,43 @@
 
 
 Con los estados internos obtenidos para cada sujeto al final del procesamiento del RC, reconstruiremos la señal resultante para cada canal del EEG de cada sujeto. Lo ideal es que las señales sean lo más parecidas posibles, demostrando que el RC es capaz de capturar la dinámica temporal de las series procesadas, logrando una reconstrucción muy similar. Es importante tener en cuenta que en los datos sintéticos hemos añadido ruido, y deseamos estudiar la robustez del RC ante dicho ruido.
+ 
 
-Utilizaremos un procedimiento similar para calcular las predicciones de una porción futura de la señal. Para ello, predecimos el segmento temporal deseado, utilizando como valor Y la porción temporal de la señal original. Es decir, tomaremos una señal original de un cierto canal y la dividiremos en datos de entrenamiento y predicción. Con la parte de entrenamiento entrenaremos un modelo de Machine Learning, utilizando la porción de predicción como y\_true para la posterior predicción. 
+Para reconstruir la señal de cada canal del EEG para cada sujeto, utilizamos los estados internos obtenidos del procesamiento del modelo RC. Idealmente, la señal reconstruida debe ser lo más similar posible a la señal original. Esto se puede expresar matemáticamente como minimizar la diferencia entre la señal reconstruida $ \hat{S}(t) $ y la señal original $ S(t)$. La diferencia se mide generalmente usando la raíz del error cuadrático medio (RMSE):
 
-Para reconstruir el EEG de cada sujeto, hemos optado por realizar una simple regresión Ridge. Una vez entrenado, con os parámetros que devuelve la regresión podemos reconstruir las señales de cada canal y con la función predict predicaremos la porción de señal original que hemos cortado para dicho cometido. 
+$$
+\text{RMSE} = \sqrt{\frac{1}{N} \sum_{t=1}^N \left( S(t) - \hat{S}(t) \right)^2}
+$$
 
-Evaluaremos la calidad de la reconstrucción de manera visual, representando en una gráfica tanto la señal original como la señal reconstruida (siguiente figura). Posteriormente, utilizaremos el RMSE y la coherencia como métricas. Se espera un RMSE bajo y una alta coherencia en la reconstrucción, lo cual indicaría que el RC ha capturado correctamente los patrones dinámicos de las series temporales procesadas.
+donde $N $ es el número total de puntos en la señal.
+
+**Predicción de Señales Futuras:**
+
+Para la predicción de una porción futura de la señal, se divide la señal original en datos de entrenamiento $ X_{\text{train}} $ y una porción a predecir $ Y_{\text{true}}$. Usamos los datos de entrenamiento para entrenar un modelo de Machine Learning. La predicción $\hat{Y$ de la porción futura se realiza utilizando el modelo entrenado. Matemáticamente, esto puede representarse como:
+
+$$
+\hat{Y} = f(X_{\text{train}})
+$$
+
+donde $ f $ es el modelo entrenado y $ \hat{Y}$ es la predicción.
+
+**Regresión Ridge:**
+
+Para la reconstrucción, utilizamos la regresión Ridge para ajustar el modelo a los datos. La regresión Ridge minimiza la siguiente función de costo:
+
+$$
+J(\theta) = \frac{1}{2} \sum_{i=1}^N \left( S(t_i) - \hat{S}(t_i) \right)^2 + \lambda \sum_{j=1}^M \theta_j^2
+$$
+
+donde $ \lambda $ es el parámetro de regularización que controla la complejidad del modelo, $ \theta $son los parámetros del modelo, y $ M $ es el número de parámetros.
+
+**Evaluación de la Calidad:**
+
+La calidad de la reconstrucción se evalúa visualmente y con métricas cuantitativas. La métrica RMSE se utiliza para medir la precisión de la reconstrucción, y la coherencia mide la correlación entre las señales reconstruidas y originales. Se espera que un RMSE bajo y una alta coherencia indiquen que el modelo RC ha capturado correctamente los patrones dinámicos de las señales temporales:
+
+$$
+\text{Coherencia} = \frac{\text{Cov}(S(t), \hat{S}(t))}{\sqrt{\text{Var}(S(t)) \text{Var}(\hat{S}(t))}
+$$
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/7c78fae1-ed8b-48b7-a2c4-8129030e7ce6" alt="reconstrucción canales Sujeto 0">
