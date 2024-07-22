@@ -14,7 +14,7 @@
    - [Redes neuronales Recurrentes](rrnn)
 
 3. Preprocesamiento de Señales EEG
-   - [Mecanismos de Filtrado](Mecanismos-de-Filtrado)
+   - [Filtrado de señales](Mecanismos-de-Filtrado)
    - [Eliminación de Artefactos](Eliminación-de-Artefactos)
    - [Extracción de Características](Extracción-de-Características)
 
