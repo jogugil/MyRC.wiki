@@ -28,7 +28,7 @@
      - [Clases y Funciones extacción características señales EEG](extracción-EEG)
      - [Clases y Funciones auxiliares](funciones-auxiliares)
 
-7. [Uso del API MyRC](Uso-del-API-MyRC)
+7. Uso del API MyRC 
    - [Modelos de recosntrucción y predicción de señales EEG](Recosntrucción-y-predicción-de-eeg)
    - [Modelos No Supervisados](Modelos-no-Supervisados)
    - [Modelos supervisados con readout](Modelos-Supervisados-con-Readout)
