@@ -134,14 +134,15 @@ f1        = f1_score (labels, labels_pred, average = 'weighted')
 
 cm = confusion_matrix (labels, labels_pred)
 
-# Puedes evaluar e interprestar ls resultados obtenidos.
+# Puedes evaluar e interprestar los resultados obtenidos mediante curva Roc/accuracy-store, F1-store, etc...
 ```
 
 
 ### 1. Recolección de Señales EEG
+
 - Tenemos señales EEG de 47 sujetos, en concreto 23 sujetos jóvenes y 24 sujetos mayores. Estas señales reflejan la actividad eléctrica del cerebro y son utilizadas para estudiar su funcionamiento.
 
-### 2. Preproocesamiento de las señales EEG por sujeto
+### 2. Preprocesamiento de las señales EEG por sujeto
 
 - Realizamos un preprocesado previo de las señales, filtrando la señal y eliminando artefactos con el método ICA (Este último método se aplica de forma opcional y se testean los resultados sin eliminación de artefactos y eliminando artefactos).
 
@@ -152,17 +153,17 @@ cm = confusion_matrix (labels, labels_pred)
 ### 4. Toma de decisión (sobre que salida de la clase MyRC se trabaja).
 
 - Tomamos los estados internos y calculamos la similaridad de cada sujeto.
-- La `matriz de similaridad´ se obtiene a partir del `cálculo de la distancia coseno´.
+- La matriz de similaridad se obtiene a partir del cálculo de la distancia coseno.
 
   * Convertimos los estados neuronales en una matriz tridimensional, donde cada dimensión puede representar el tiempo, los diferentes electrodos y los sujetos.
 
  * Calculamos la distancia coseno entre los estados neuronales de los diferentes sujetos. La distancia coseno mide la similitud entre dos vectores en un espacio de alta dimensión. En este caso, permite cuantificar cuán similares son los estados neuronales entre los diferentes sujetos. Al hacer esto, obtenemos una matriz de similitud, donde cada elemento de la matriz representa la similitud entre dos sujetos.
 
-### 5. Aplicamos módelo no supervisado. Clusterización con K-means
+### 5. Aplicamos modelo no supervisado. Clusterización con K-means
 
-- Utilizamos la matriz de similitud como entrada para un algoritmo de K-means. K-means es un método de clustering que agrupa sujetos en clusters basados en la similitud de sus estados neuronales.
+- Utilizamos la matriz de similitud como entrada para un algoritmo de K-means. K-means es un método de clustering que agrupa sujetos en clústers basados en la similitud de sus estados neuronales.
 
-- El objetivo de K-means es dividir a los sujetos en K grupos (clusters) de tal manera que los sujetos dentro de cada grupo sean lo más similares posible entre sí en términos de sus estados neuronales.
+- El objetivo de K-means es dividir a los sujetos en K grupos (clústers) de tal manera que los sujetos dentro de cada grupo sean lo más similares posible entre sí en términos de sus estados neuronales.
 
 ## Interpretación en Términos de Neurociencia 
 
@@ -187,7 +188,7 @@ cm = confusion_matrix (labels, labels_pred)
 
 - Además de K-means, podríamos usar otros algoritmos de clustering como DBSCAN o el clustering jerárquico, que pueden capturar diferentes estructuras en los datos y podrían ser más adecuados dependiendo de la naturaleza de nuestros datos.
 
-- K-means asume que los clusters son esféricos y de tamaño similar, lo cual puede no ser cierto para datos neurocientíficos complejos.
+- K-means asume que los clústers son esféricos y de tamaño similar, lo cual puede no ser cierto para datos neurocientíficos complejos.
 
 Notar que hemos probado otros métodos como el clustering jerárquico, obteniendo peores resultados debido a la rigidez del método, y DBSCAN, que es muy sensible a sus hiperparámetros, lo que complica aún más la resolución de agrupamiento de los sujetos por métodos no supervisados. Además de K-means, hemos probado mixturas gaussianas obteniendo las métricas asociadas y comparables con K-means, que se muestran en los resultados.
 
@@ -204,7 +205,7 @@ En lugar de calcular la matriz de similitud usando la distancia coseno entre los
 
 - *Obtención de Estados Neuronales:* Utilizar Reservoir Computing para generar estados neuronales a partir de las señales EEG de cada sujeto.
 
-- *Clusterización con K-means:* Aplicar K-means directamente a los estados neuronales obtenidos para agrupar a los sujetos en clusters basados en la similitud de sus perfiles neuronales internos.
+- *Clusterización con K-means:* Aplicar K-means directamente a los estados neuronales obtenidos para agrupar a los sujetos en clústers basados en la similitud de sus perfiles neuronales internos.
 
 - *Evaluación:* Evaluar los clústers obtenidos utilizando métricas de validación interna como el índice de silueta para asegurar la robustez y coherencia de los grupos identificados.
 
