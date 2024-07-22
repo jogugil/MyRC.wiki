@@ -19,7 +19,7 @@ donde $N $ es el número total de puntos en la señal.
 
 **Predicción de Señales Futuras:**
 
-Para la predicción de una porción futura de la señal, se divide la señal original en datos de entrenamiento $ X_{\text{train}} $ y una porción a predecir $ Y_{\text{true}}$. Usamos los datos de entrenamiento para entrenar un modelo de Machine Learning. La predicción $\hat{Y$ de la porción futura se realiza utilizando el modelo entrenado. Matemáticamente, esto puede representarse como:
+Para la predicción de una porción futura de la señal, se divide la señal original en datos de entrenamiento $ X_{\text{train}} $ y una porción a predecir $ Y_{\text{true}}$. Usamos los datos de entrenamiento para entrenar un modelo de Machine Learning. La predicción $\hat{Y}$ de la porción futura se realiza utilizando el modelo entrenado. Matemáticamente, esto puede representarse como:
 
 $$
 \hat{Y} = f(X_{\text{train}})
