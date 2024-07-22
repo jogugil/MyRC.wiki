@@ -25,6 +25,7 @@
    - [Hiperparámetros del RC-ESN](Hiperparámetros)
 
 6. API y Módulos
+     - [Estructura Framework](Estructura-framework)
      - [Clases y Funciones MyRC](API-MyRC)
      - [Clases y Funciones preprocesado señales EEG](API-EEG)
      - [Clases y Funciones extacción características señales EEG](Extracción-de-características-EEG)
