@@ -1,3 +1,6 @@
+<!-- Enlace para volver a la introducción -->
+[Volver a la introducción](https://github.com/jogugil/MyRC/wiki/Introducción)
+
 [1] Andrew P Wickens. A history of the brain: From stone age surgery to modern neuroscience. Psychology Press, 2014. <!-- [[#ref1]] -->
 
 [2] Jia Jie Chai, Colm O’Sullivan, Aoife A Gowen, Brian Rooney, and Jun Xu. Augmented/mixed reality technologies for food: A review. Trends in Food Science & Technology, 124:182–194, 2022. <!-- [[#ref2]] -->
@@ -127,3 +130,6 @@
 [64] Eduardo E. Benarroch. Neocortical Organization and Circuits. Oxford Academic, New York, online edition edition, 2021. <!-- [[#ref64]] -->
 
 [65] Luca Manneschi, Andrew C Lin, and Eleni Vasilaki. Sparse: Improved learning of reservoir computing systems through sparse representations. IEEE Transactions on Neural Networks and Learning Systems, 2021. <!-- [[#ref65]] -->
+
+<!-- Enlace para volver a la introducción -->
+[Volver a la introducción](https://github.com/jogugil/MyRC/wiki/Introducción)
