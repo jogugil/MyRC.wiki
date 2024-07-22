@@ -1,3 +1,10 @@
+<p align="right">
+     <a href="https://github.com/jogugil/MyRC/wiki">
+       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
+
 # Segmentación de Datos y extracción de características
 
 En este proyecto se busca demostrar la robustez que posee el modelo de RC para las señales EEG. Tal que permite obtener patrones de la dinamica temporal de las señales EEG con los cuales poder distinguir entre EEG de jovenes adultos y Mayores. Pero damos la opción de realiar otro camino. En este camino se busca realizar una exracción de caracaterísticas de las señales, las cuales serán la entrada del RC ESN, Para la extracción de características, se realizará una segmentación de las señales temporales. Las señales EEG se segmentan en ventanas temporales para su análisis. Esta segmentación permite una mejor gestión de los datos y facilita la aplicación de técnicas de procesamiento y análisis posteriores.
