@@ -4,6 +4,7 @@
     </a>
 </p>
 <hr class="custom-hr">
+
 ## Echo State Networks (ESN) y DeepESN
 
 Los Echo State Networks (ESN) son una clase de redes neuronales recurrentes que se utilizan en el campo de Reservoir Computing. La principal característica de los ESN es la distinción entre el reservorio y la salida leída. El reservorio consiste en una gran red de neuronas recurrentes con conexiones aleatorias y fijas, mientras que solo los pesos de salida son entrenables. Esta estructura permite que el reservorio proyecte las señales de entrada en un espacio de alta dimensión no lineal, capturando dinámicas temporales complejas.
