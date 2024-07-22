@@ -1,5 +1,4 @@
-# Hiperparámetros
- 
+
 ### 1. Cantidad de Neuronas en el Reservorio $(\(N\))$
 
 La cantidad de neuronas en el reservorio afecta la dimensionalidad del estado del reservorio \(x(t)\) en las ecuaciones diferenciales del RC. Matemáticamente, podemos representarlo como:
