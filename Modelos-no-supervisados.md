@@ -102,7 +102,7 @@ mts_hilbert = enviroment_hilbert (mts_state)
 # mts_inter: idem pero mediante la representación de estos estados internos por ridge, media de transitorios, último transitorio
 # mts_hilbert: optenemos la envolvente de actividad de las neuronas
 
-# Ademñs, en vez de trabajar con los estados internos o la dinamica temporal podríamos obtener la similitud entre sujetos
+# Además, en vez de trabajar con los estados internos o la dinamica temporal podríamos obtener la similitud entre sujetos
 # y trabajar con dicha similitud. En este caso trabajaríamos sosbre la similitud entre estados neuronasles de lso sujetos
 similarity_matrix_state = cosine_similarity (mts_state)
 np.fill_diagonal(similarity_matrix, 0)
@@ -141,24 +141,24 @@ cm = confusion_matrix (labels, labels_pred)
 ### 1. Recolección de Señales EEG
 - Tenemos señales EEG de 47 sujetos, en concreto 23 sujetos jóvenes y 24 sujetos mayores. Estas señales reflejan la actividad eléctrica del cerebro y son utilizadas para estudiar su funcionamiento.
 
-
-### 2. Procesamiento con Reservoir Computing
+### 2. Preproocesamiento de las señales EEG por sujeto
 
 - Realizamos un preprocesado previo de las señales, filtrando la señal y eliminando artefactos con el método ICA (Este último método se aplica de forma opcional y se testean los resultados sin eliminación de artefactos y eliminando artefactos).
 
-- Posteriormente, utilizamos el modelo de Reservoir Computing, que es una técnica de aprendizaje automático para procesar las señales EEG. Esta técnica es particularmente buena para manejar datos secuenciales y temporales, como las señales EEG.
+### 3. Procesamiento con Reservoir Computing
 
-- Al procesar las señales EEG con Reservoir Computing, obtenemos estados neuronales. Estos estados son representaciones de la dinámica de las señales EEG en un espacio de características de alta dimensión.
+- Utilizamos el modelo de Reservoir Computing (MyRC class), para procesar las señales EEG y obtener los estados neuronales. Estos estados son representaciones de la dinámica de las señales EEG en un espacio de características de alta dimensión.
 
-### 3. Cálculo de la Distancia Coseno
+### 4. Toma de decisión (sobre que salida de la clase MyRC se trabaja).
 
-- Convertimos los estados neuronales en una matriz tridimensional, donde cada dimensión puede representar el tiempo, los diferentes electrodos y los sujetos.
+- Tomamos los estados internos y calculamos la similaridad de cada sujeto.
+- La `matriz de similaridad´ se obtiene a partir del `cálculo de la distancia coseno´.
 
-- Calculamos la distancia coseno entre los estados neuronales de los diferentes sujetos. La distancia coseno mide la similitud entre dos vectores en un espacio de alta dimensión. En este caso, permite cuantificar cuán similares son los estados neuronales entre los diferentes sujetos.
+  * Convertimos los estados neuronales en una matriz tridimensional, donde cada dimensión puede representar el tiempo, los diferentes electrodos y los sujetos.
 
-- Al hacer esto, obtenemos una matriz de similitud, donde cada elemento de la matriz representa la similitud entre dos sujetos.
+ * Calculamos la distancia coseno entre los estados neuronales de los diferentes sujetos. La distancia coseno mide la similitud entre dos vectores en un espacio de alta dimensión. En este caso, permite cuantificar cuán similares son los estados neuronales entre los diferentes sujetos. Al hacer esto, obtenemos una matriz de similitud, donde cada elemento de la matriz representa la similitud entre dos sujetos.
 
-### 4. Clusterización con K-means
+### 5. Aplicamos módelo no supervisado. Clusterización con K-means
 
 - Utilizamos la matriz de similitud como entrada para un algoritmo de K-means. K-means es un método de clustering que agrupa sujetos en clusters basados en la similitud de sus estados neuronales.
 
@@ -168,13 +168,12 @@ cm = confusion_matrix (labels, labels_pred)
 
 ### Similitud de Estados Neuronales
 
-- La matriz de similitud calculada permite identificar qué sujetos tienen patrones de actividad cerebral similares. Esta información es útil para entender cómo diferentes individuos pueden tener respuestas neuronales parecidas bajo ciertas condiciones experimentales o estímulos.
+- La matriz de similitud calculada revela qué sujetos presentan patrones de actividad cerebral similares, facilitando la identificación de subgrupos con estados neuronales internos semejantes. Estos clústers, derivados de Reservoir Computing, muestran cómo diferentes individuos responden de manera parecida a condiciones experimentales o estímulos. Esta información ayuda a discernir correlaciones entre características neurofisiológicas compartidas entre los sujetos.
+
 
 ### Agrupamientos de Sujetos 
 
-- Al aplicar K-means a la matriz de similitud, identificamos subgrupos de sujetos con patrones de actividad cerebral similares. Esto puede ayudar a descubrir diferentes subtipos de respuestas neuronales en la población estudiada.
-
-- Por ejemplo, podríamos encontrar que ciertos grupos de sujetos tienen respuestas neuronales parecidas durante una tarea cognitiva específica, lo que podría indicar que estos sujetos comparten ciertas características neurofisiológicas o comportamentales.
+- Al aplicar K-means a la matriz de similitud, identificamos subgrupos de sujetos con patrones de actividad cerebral similares, lo que permite descubrir diferentes subtipos de respuestas neuronales en la población estudiada. Estos clústers reflejan agrupaciones basadas en perfiles neuronales internos similares y pueden revelar correlaciones más profundas con funciones cerebrales específicas. Por ejemplo, podríamos encontrar que ciertos grupos muestran respuestas neuronales semejantes durante una tarea cognitiva, sugiriendo características neurofisiológicas o comportamentales compartidas.
 
 ## Opciones y Razones  
 
@@ -200,25 +199,19 @@ En lugar de calcular la matriz de similitud usando la distancia coseno entre los
 
 - Razón: Los estados neuronales capturan directamente la representación interna de las dinámicas de las señales EEG procesadas por Reservoir Computing. Esto podría ofrecer una representación más precisa de las características neurofisiológicas subyacentes en comparación con la matriz de similitud basada en distancia coseno, que puede no capturar todas las complejidades de los datos neuronales.
 
-#### Interpretación en Términos de Neurociencia
-
-Similitud de Estados Neuronales: En este caso, los clusters obtenidos representan grupos de sujetos cuyos estados neuronales internos, generados por Reservoir Computing, son similares entre sí. Esta información permite identificar subgrupos con patrones neuronales internos comunes, indicando posibles correlaciones con características neurofisiológicas compartidas.
-
-Agrupamientos de Sujetos: Los clusters ahora no solo agrupan sujetos basados en similitud superficial (como en la matriz de similitud), sino que reflejan agrupaciones de sujetos con perfiles neuronales internos similares. Por ejemplo, podríamos descubrir que ciertos grupos de sujetos comparten patrones neuronales característicos durante ciertas actividades cognitivas, lo que podría implicar correlaciones más profundas con funciones cerebrales específicas.
-
+ 
 #### Para implementar esta opción alternativa, adaptaríamos el flujo de trabajo de la siguiente manera:
 
 - *Obtención de Estados Neuronales:* Utilizar Reservoir Computing para generar estados neuronales a partir de las señales EEG de cada sujeto.
 
 - *Clusterización con K-means:* Aplicar K-means directamente a los estados neuronales obtenidos para agrupar a los sujetos en clusters basados en la similitud de sus perfiles neuronales internos.
 
-- *Evaluación:* Evaluar los clusters obtenidos utilizando métricas de validación interna como el índice de silueta para asegurar la robustez y coherencia de los grupos identificados.
+- *Evaluación:* Evaluar los clústers obtenidos utilizando métricas de validación interna como el índice de silueta para asegurar la robustez y coherencia de los grupos identificados.
 
 Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de las similitudes neuronales entre sujetos, sino que también podría proporcionar insights más profundos sobre las variaciones neurofisiológicas dentro de la población estudiada.
 
-### Validación de Clusters  
+### Validación de Clústers  
 
-- Es importante validar los clusters obtenidos. Podríamos usar métodos de validación interna como el índice de silueta o métodos de validación externa si tenemos información adicional sobre los sujetos que podría correlacionarse con los clusters encontrados.
+- Es importante validar los clústers obtenidos. Podríamos usar métodos de validación interna como el índice de silueta o métodos de validación externa si tenemos información adicional sobre los sujetos que podría correlacionarse con los clústers encontrados.
 
-- Validar los clusters nos ayudará a asegurarnos de que los grupos identificados son robustos y significativos.
-
+- Validar los clústers nos ayudará a asegurarnos de que los grupos identificados son robustos y significativos.
