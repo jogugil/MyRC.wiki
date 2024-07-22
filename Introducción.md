@@ -39,6 +39,3 @@ Un aspecto significativo en la evolución de RC es su implementación física ut
 
 A pesar de los avances significativos en el desarrollo y aplicación del Reservoir Computing, todavía existen necesidades abiertas y desafíos por abordar en su aplicación a la neurociencia. Estos incluyen la mejora de la interpretabilidad de los modelos RC, la adaptación a la naturaleza no estacionaria de las señales neuronales y la integración con otras técnicas de análisis de datos neuronales. El estudio del RC en el procesamiento de señales neuronales EEG representa una vía prometedora para abordar estas necesidades y abrir nuevas perspectivas para la comprensión del cerebro humano.
  
----
-<!-- Enlace para volver a la página inicial-->
-[Volver al índice](https://github.com/jogugil/MyRC/wiki)
