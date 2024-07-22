@@ -41,16 +41,17 @@ donde $\lambda$ es el parámetro de regularización que controla la complejidad 
 
 La calidad de la reconstrucción se evalúa visualmente y con métricas cuantitativas. La métrica RMSE se utiliza para medir la precisión de la reconstrucción, y la coherencia mide la correlación entre las señales reconstruidas y originales. Se espera que un RMSE bajo y una alta coherencia indiquen que el modelo RC ha capturado correctamente los patrones dinámicos de las señales temporales:
 
-$$
+\[
 \text{Coherencia} = \frac{\text{Cov}(S(t), \hat{S}(t))}{\sqrt{\text{Var}(S(t)) \text{Var}(\hat{S}(t))}
-$$
+\]
+
+
+
+Visualmente vemos que la reconstrucción es casi perfecta, viendo como la señal reconstruida se solapa con la original. En teoría, cuando usemos datos reales, y debido a la gran cantidad de ruido presente en los datos EEG y las interacciones entre canales (electrodos) del BCI, las señales al reconstruirse no deben ser del todo perfectas. Aunque en los datos sintéticos hemos introducido ruido, y dos procesos que simulan la dinámica temporal y la interacción entre canales, se pueden encontrar de forma rápida los hiperparámetros óptimos para obtener una predicción casi perfecta. En los casos de datos reales veremos que esta situación es idílica y tenemos muchísimos dolores de cabeza, primero para encontrar los hiperparámetros adecuados y segundo par obtener unos resultados tan óptimos 
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/7c78fae1-ed8b-48b7-a2c4-8129030e7ce6" alt="reconstrucción canales Sujeto 0">
 </p>
-
-Visualmente vemos que la reconstrucción es casi perfecta, viendo como la señal reconstruida se solapa con la original. En teoría, cuando usemos datos reales, y debido a la gran cantidad de ruido presente en los datos EEG y las interacciones entre canales (electrodos) del BCI, las señales al reconstruirse no deben ser del todo perfectas. Aunque en los datos sintéticos hemos introducido ruido, y dos procesos que simulan la dinámica temporal y la interacción entre canales, se pueden encontrar de forma rápida los hiperparámetros óptimos para obtener una predicción casi perfecta. En los casos de datos reales veremos que esta situación es idílica y tenemos muchísimos dolores de cabeza, primero para encontrar los hiperparámetros adecuados y segundo par obtener unos resultados tan óptimos 
-
 Aunque vemos visualmente un solapamiento casi perfecto, utilizaremos una métrica para comparar series temporales como es la \textbf{coherencia}. La coherencia es una medida estadística que evalúa la relación lineal y la sincronización temporal entre dos series temporales. En el contexto del EEG (Electroencefalografía), aunque se suele aplicar para determinar la sincronización o relación lineal entre las señales de dos canales diferentes en un mismo EEG, lo cual es crucial para entender cómo diferentes regiones del cerebro están interactuando durante actividades cognitivas específicas. En nuestro caso la utilizaremos para comparar la señal original con la reconstruida y comprobar el porcentaje de fidelidad de la reconstrucción. Y por tanto, calcular la bondad del modelo RC\_ESN para obtener los patrones de las señales que permitan una reconstrucción y predicción óptima. La coherencia de los canales del EEG del sujeto seleccionado  se muestra en la  figura. 
 
 
