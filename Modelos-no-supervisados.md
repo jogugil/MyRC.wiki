@@ -1,4 +1,4 @@
-#párrafo-introductorio
+<!-- #párrafo-introductorio -->
 
 Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritmos de aprendizaje automático para identificar patrones y agrupar sujetos en función de sus similitudes neuronales.
  
