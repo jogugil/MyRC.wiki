@@ -1,5 +1,6 @@
 Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritmos de aprendizaje automático para identificar patrones y agrupar sujetos en función de sus similitudes neuronales.
-<!- #párrafo-introductorio->
+ 
+
 ### 1. Recolección de Señales EEG
 - Tenemos señales EEG de 47 sujetos, en concreto 23 sujetos jóvenes y 24 sujetos mayores. Estas señales reflejan la actividad eléctrica del cerebro y son utilizadas para estudiar su funcionamiento.
 
@@ -77,14 +78,14 @@ Agrupamientos de Sujetos: Los clusters ahora no solo agrupan sujetos basados en 
 
 Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de las similitudes neuronales entre sujetos, sino que también podría proporcionar insights más profundos sobre las variaciones neurofisiológicas dentro de la población estudiada.
 
-### Validación de Clusters [Volver al Inicio](#párrafo-introductorio)
+### Validación de Clusters [Volver al Inicio](### Similitud de Estados Neuronales)
 
 - Es importante validar los clusters obtenidos. Podríamos usar métodos de validación interna como el índice de silueta o métodos de validación externa si tenemos información adicional sobre los sujetos que podría correlacionarse con los clusters encontrados.
 
 - Validar los clusters nos ayudará a asegurarnos de que los grupos identificados son robustos y significativos.
 
 
-## Diagrama de Procesos No Supervisado [Volver al Inicio](#párrafo-introductorio)
+## Diagrama de Procesos No Supervisado [Volver al Inicio](### Similitud de Estados Neuronales)
 
 ```mermaid
 graph TD
