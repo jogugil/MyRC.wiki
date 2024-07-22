@@ -45,7 +45,7 @@
    - [Teoría y Aplicaciones](Teoría-y-Aplicaciones)
    - [Ejemplos Prácticos](Ejemplos-Prácticos)
 
-10. [Optimización de hiperparámetros](Optimización-de-Hiperparámetros)
+10. Optimización de hiperparámetros
     - [Algoritmo genético](Algoritmo-Genético)
     - [Probabilidades bayesianas](Probabilidades-bayesianas)
 11. [Conclusión y Discusiòn](Conclusión-y-disusión)
