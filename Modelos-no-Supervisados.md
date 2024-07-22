@@ -1,5 +1,5 @@
 Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritmos de aprendizaje automático para identificar patrones y agrupar sujetos en función de sus similitudes neuronales.
-
+<!- #párrafo-introductorio->
 ### 1. Recolección de Señales EEG
 - Tenemos señales EEG de 47 sujetos, en concreto 23 sujetos jóvenes y 24 sujetos mayores. Estas señales reflejan la actividad eléctrica del cerebro y son utilizadas para estudiar su funcionamiento.
 
