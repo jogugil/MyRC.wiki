@@ -28,7 +28,7 @@ Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritm
 
 - El objetivo de K-means es dividir a los sujetos en K grupos (clusters) de tal manera que los sujetos dentro de cada grupo sean lo más similares posible entre sí en términos de sus estados neuronales.
 
-## Interpretación en Términos de Neurociencia [Volver al Inicio](#párrafo-introductorio)
+## Interpretación en Términos de Neurociencia 
 
 ### Similitud de Estados Neuronales
 
