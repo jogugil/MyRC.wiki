@@ -18,7 +18,7 @@
 
 4. [Generación Datos Sintéticos EEG](Generación-de-datos-sintéticos)
 
-5. [Reservoir Computing (RC)](Reservoir-Computing)
+5. Reservoir Computing - Echo State Network (RC - ESN) 
    - [Teoría de RC](Teoría-de-RC)
    - [Hiperparámetros del RC-ESN](Hiperparámetros)
 
