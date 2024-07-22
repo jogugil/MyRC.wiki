@@ -32,8 +32,8 @@
 
 7. Uso del API MyRC 
    - [Modelos de recosntrucción y predicción de señales EEG](Recosntrucción-y-predicción-de-eeg)
-   - [Modelos No Supervisados](Modelos-no-Supervisados)
-   - [Modelos supervisados con readout](Modelos-Supervisados-con-Readout)
+   - [Modelos No Supervisados](Modelos-no-supervisados)
+   - [Modelos supervisados con readout](Modelos-supervisados-con-Readout)
 
 8. Resultados
    - [Resultados con datos Sintéticos](Datos-sintéticos)
