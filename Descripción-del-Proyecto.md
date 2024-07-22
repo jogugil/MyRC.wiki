@@ -1,9 +1,10 @@
-<!-- Botón de vuelta a la introducción alineado a la derecha -->
-<div style="text-align: right;">
-    <a href="https://github.com/jogugil/MyRC/wiki" style="background-color: #4CAF50; color: white; padding: 10px 20px; text-align: center; text-decoration: none; display: inline-block; border-radius: 5px;">
-        Volver al índice
+<!-- Enlace de vuelta al índice con una imagen, alineado a la derecha -->
+<p align="right">
+    <a href="https://github.com/jogugil/MyRC/wiki">
+        <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
     </a>
-</div>
+</p>
+<hr class="custom-hr">
  
 El procesamiento de señales EEG desempeña un papel crucial en la neurociencia contemporánea, especialmente en la comprensión de los procesos cognitivos y el envejecimiento neuronal. Este proyecto se centra en desarrollar un framework avanzado basado en reservoir computing, diseñado para capturar y analizar dinámicas temporales complejas presentes en las señales EEG. Este enfoque innovador permite extrapolar principios de funcionamiento cerebral al análisis de datos neurales, facilitando una comprensión más profunda de cómo evolucionan las funciones cognitivas con el tiempo y con el envejecimiento.
 
