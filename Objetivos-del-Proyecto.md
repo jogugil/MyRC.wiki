@@ -1,3 +1,11 @@
+<!-- Enlace de vuelta al índice con una imagen, alineado a la derecha -->
+<p align="right">
+    <a href="https://github.com/jogugil/MyRC/wiki">
+        <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
+
 El proyecto se enfoca en el desarrollo de un Framework de Reservoir Computing destinado al procesamiento de señales EEG, con el objetivo principal de comprender mejor el envejecimiento neuronal y las funciones cognitivas. Este framework avanzado integrará técnicas de reservoir computing en un sistema modular y adaptable, junto con un API diseñado para facilitar la adquisición, preprocesamiento, análisis y evaluación de datos EEG. Se explorará cómo las dinámicas temporales identificadas en datos sintéticos y reales pueden proporcionar insights sobre el envejecimiento neuronal y las variaciones en la salud cognitiva a lo largo del tiempo. Además, se evaluará la utilidad de estos patrones como marcadores predictivos para mejorar la detección temprana de alteraciones cognitivas y optimizar intervenciones personalizadas en salud cerebral.
 
 El proyecto se centra en alcanzar los siguientes objetivos específicos:
