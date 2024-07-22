@@ -27,8 +27,8 @@
 6. API y Módulos
      - [Clases y Funciones MyRC](API-MyRC)
      - [Clases y Funciones preprocesado señales EEG](API-EEG)
-     - [Clases y Funciones extacción características señales EEG](extracción-EEG)
-     - [Clases y Funciones auxiliares](funciones-auxiliares)
+     - [Clases y Funciones extacción características señales EEG](Extracción-de-características-EEG)
+     - [Clases y Funciones auxiliares](Funciones-auxiliares)
 
 7. Uso del API MyRC 
    - [Modelos de recosntrucción y predicción de señales EEG](Recosntrucción-y-predicción-de-eeg)
