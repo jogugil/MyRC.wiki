@@ -49,8 +49,13 @@ Visualmente vemos que la reconstrucción es casi perfecta, viendo como la señal
 La calidad de la reconstrucción se evalúa visualmente y con métricas cuantitativas. La métrica RMSE se utiliza para medir la precisión de la reconstrucción, y la coherencia mide la correlación entre las señales reconstruidas y originales. Se espera que un RMSE bajo y una alta coherencia indiquen que el modelo RC ha capturado correctamente los patrones dinámicos de las señales temporales:
 
 $$
-\text{Coherencia} = \frac{\text{Cov}(S(t), \hat{S}(t))}{\sqrt{\text{Var}(S(t)) \text{Var}(\hat{S}(t))}
+\text{Coherencia} = \frac{\text{Cov}(S(t), \hat{S}(t))}{\sqrt{\text{Var}(S(t)) \text{Var}(\hat{S}(t))}}
 $$
+
+donde:
+- $\text{Cov}(S(t), \hat{S}(t))$ es la covarianza entre las señales $S(t)$ y $\hat{S}(t)$.
+- $\text{Var}(S(t))$ es la varianza de la señal original $S(t)$.
+- $\text{Var}(\hat{S}(t)$ es la varianza de la señal reconstruida $\hat{S}(t)$.
 
 Aunque vemos visualmente un solapamiento casi perfecto, utilizaremos una métrica para comparar series temporales como es la \textbf{coherencia}. La coherencia es una medida estadística que evalúa la relación lineal y la sincronización temporal entre dos series temporales. En el contexto del EEG (Electroencefalografía), aunque se suele aplicar para determinar la sincronización o relación lineal entre las señales de dos canales diferentes en un mismo EEG, lo cual es crucial para entender cómo diferentes regiones del cerebro están interactuando durante actividades cognitivas específicas. En nuestro caso la utilizaremos para comparar la señal original con la reconstruida y comprobar el porcentaje de fidelidad de la reconstrucción. Y por tanto, calcular la bondad del modelo RC\_ESN para obtener los patrones de las señales que permitan una reconstrucción y predicción óptima. La coherencia de los canales del EEG del sujeto seleccionado  se muestra en la  figura. 
 
