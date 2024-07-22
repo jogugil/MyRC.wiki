@@ -35,7 +35,7 @@ $$
 J(\theta) = \frac{1}{2} \sum_{i=1}^N \left( S(t_i) - \hat{S}(t_i) \right)^2 + \lambda \sum_{j=1}^M \theta_j^2
 $$
 
-donde $ \lambda $ es el parámetro de regularización que controla la complejidad del modelo, $\theta$ son los parámetros del modelo, y $M$ es el número de parámetros.
+donde $\lambda$ es el parámetro de regularización que controla la complejidad del modelo, $\theta$ son los parámetros del modelo, y $M$ es el número de parámetros.
 
 **Evaluación de la Calidad:**
 
