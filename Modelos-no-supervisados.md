@@ -1,3 +1,5 @@
+#párrafo-introductorio
+
 Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritmos de aprendizaje automático para identificar patrones y agrupar sujetos en función de sus similitudes neuronales.
  
 
@@ -78,14 +80,14 @@ Agrupamientos de Sujetos: Los clusters ahora no solo agrupan sujetos basados en 
 
 Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de las similitudes neuronales entre sujetos, sino que también podría proporcionar insights más profundos sobre las variaciones neurofisiológicas dentro de la población estudiada.
 
-### Validación de Clusters [Volver al Inicio](### Similitud de Estados Neuronales)
+### Validación de Clusters [Volver al Inicio](#párrafo-introductorio)
 
 - Es importante validar los clusters obtenidos. Podríamos usar métodos de validación interna como el índice de silueta o métodos de validación externa si tenemos información adicional sobre los sujetos que podría correlacionarse con los clusters encontrados.
 
 - Validar los clusters nos ayudará a asegurarnos de que los grupos identificados son robustos y significativos.
 
 
-## Diagrama de Procesos No Supervisado [Volver al Inicio](### Similitud de Estados Neuronales)
+## Diagrama de Procesos No Supervisado [Volver al Inicio](#párrafo-introductorio)
 
 ```mermaid
 graph TD
