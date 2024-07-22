@@ -9,7 +9,7 @@
 Con los estados internos obtenidos para cada sujeto al final del procesamiento del RC, reconstruiremos la señal resultante para cada canal del EEG de cada sujeto. Lo ideal es que las señales sean lo más parecidas posibles, demostrando que el RC es capaz de capturar la dinámica temporal de las series procesadas, logrando una reconstrucción muy similar. Es importante tener en cuenta que en los datos sintéticos hemos añadido ruido, y deseamos estudiar la robustez del RC ante dicho ruido.
  
 
-Para reconstruir la señal de cada canal del EEG para cada sujeto, utilizamos los estados internos obtenidos del procesamiento del modelo RC. Idealmente, la señal reconstruida debe ser lo más similar posible a la señal original. Esto se puede expresar matemáticamente como minimizar la diferencia entre la señal reconstruida $ \hat{S}(t) $ y la señal original $ S(t)$. La diferencia se mide generalmente usando la raíz del error cuadrático medio (RMSE):
+Para reconstruir la señal de cada canal del EEG para cada sujeto, utilizamos los estados internos obtenidos del procesamiento del modelo RC. Idealmente, la señal reconstruida debe ser lo más similar posible a la señal original. Esto se puede expresar matemáticamente como minimizar la diferencia entre la señal reconstruida $\hat{S}(t)$ y la señal original $S(t)$. La diferencia se mide generalmente usando la raíz del error cuadrático medio (RMSE):
 
 $$
 \text{RMSE} = \sqrt{\frac{1}{N} \sum_{t=1}^N \left( S(t) - \hat{S}(t) \right)^2}
@@ -19,7 +19,7 @@ donde $N $ es el número total de puntos en la señal.
 
 **Predicción de Señales Futuras:**
 
-Para la predicción de una porción futura de la señal, se divide la señal original en datos de entrenamiento $ X_{\text{train}} $ y una porción a predecir $ Y_{\text{true}}$. Usamos los datos de entrenamiento para entrenar un modelo de Machine Learning. La predicción $\hat{Y}$ de la porción futura se realiza utilizando el modelo entrenado. Matemáticamente, esto puede representarse como:
+Para la predicción de una porción futura de la señal, se divide la señal original en datos de entrenamiento $X_{\text{train}}$ y una porción a predecir $Y_{\text{true}}$. Usamos los datos de entrenamiento para entrenar un modelo de Machine Learning. La predicción $\hat{Y}$ de la porción futura se realiza utilizando el modelo entrenado. Matemáticamente, esto puede representarse como:
 
 $$
 \hat{Y} = f(X_{\text{train}})
