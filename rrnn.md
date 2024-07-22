@@ -1,3 +1,9 @@
+<p align="right">
+     <a href="https://github.com/jogugil/MyRC/wiki">
+       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
 ## Historia y Evolución de las Redes Neuronales
 
 Las redes neuronales tienen sus raíces en la neurociencia y en los intentos de modelar el funcionamiento del cerebro humano. En la década de 1940, Warren McCulloch y Walter Pitts introdujeron el primer modelo formal de una neurona artificial, basada en la idea de que las neuronas biológicas pueden ser modeladas como elementos de procesamiento binario que reciben señales de entrada, las procesan y generan una salida. Esta conceptualización sentó las bases para el desarrollo de las primeras redes neuronales artificiales.
