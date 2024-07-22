@@ -1,7 +1,7 @@
 <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha -->
 <p style="text-align: right;">
     <a href="https://github.com/jogugil/MyRC/wiki">
-        <img src="https://github.com/user-attachments/assets/b79ca301-56da-498d-a7b0-ef3d45b6866e" alt="Home" width="1" height="1">
+        <img src="https://github.com/user-attachments/assets/b79ca301-56da-498d-a7b0-ef3d45b6866e" alt="Home" width="8" height="8">
     </a>
 </p>
 
