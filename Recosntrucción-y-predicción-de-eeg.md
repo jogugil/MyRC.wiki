@@ -13,7 +13,8 @@ Utilizaremos un procedimiento similar para calcular las predicciones de una porc
 Para reconstruir el EEG de cada sujeto, hemos optado por realizar una simple regresión Ridge. Una vez entrenado, con os parámetros que devuelve la regresión podemos reconstruir las señales de cada canal y con la función predict predicaremos la porción de señal original que hemos cortado para dicho cometido. 
 
 Evaluaremos la calidad de la reconstrucción de manera visual, representando en una gráfica tanto la señal original como la señal reconstruida (Figura \ref{fig:recons-signal}). Posteriormente, utilizaremos el RMSE y la coherencia como métricas. Se espera un RMSE bajo y una alta coherencia en la reconstrucción, lo cual indicaría que el RC ha capturado correctamente los patrones dinámicos de las series temporales procesadas.
-<p align="right">
+
+<p align="center">
 <img src="https://github.com/user-attachments/assets/7c78fae1-ed8b-48b7-a2c4-8129030e7ce6" alt="recoinstrucción canales Sujeto 0">
 </p>
 
@@ -21,11 +22,10 @@ Visualmente vemos que la reconstrucción es casi perfecta, viendo como la señal
 
 Aunque vemos visualmente un solapamiento casi perfecto (Figura \ref{fig:recons-signal}) , utilizaremos una métrica para comparar series temporales como es la \textbf{coherencia}. La coherencia es una medida estadística que evalúa la relación lineal y la sincronización temporal entre dos series temporales. En el contexto del EEG (Electroencefalografía), aunque se suele aplicar para determinar la sincronización o relación lineal entre las señales de dos canales diferentes en un mismo EEG, lo cual es crucial para entender cómo diferentes regiones del cerebro están interactuando durante actividades cognitivas específicas. En nuestro caso la utilizaremos para comparar la señal original con la reconstruida y comprobar el porcentaje de fidelidad de la reconstrucción. Y por tanto, calcular la bondad del modelo RC\_ESN para obtener los patrones de las señales que permitan una reconstrucción y predicción óptima. La coherencia de los canales del EEG del sujeto seleccionado  se muestra en la (Figura \ref{fig:coherencia}). 
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.5\linewidth]{matrix_coherencia_sinteticos_imagen.png}
-    \caption{Matriz Coherencia para la reconstrucción de los datos sintéticos}
-    \label{fig:coherencia}
-\end{figure}
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/50c245ee-5595-4d53-8194-1582000c41f1" alt="Matriz Coherencia para la reconstrucción de los datos sintéticos">
+</p>
+ 
 
 Vemos que la coherencia no llega a ser perfecta, esto se debe al ruido e interacciones entre los canales. Utilizaremos dicha métrica también para el caso de los datos reales.
