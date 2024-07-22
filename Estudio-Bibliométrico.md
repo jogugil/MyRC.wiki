@@ -1,4 +1,10 @@
-## Análisis de aplicaciones similares
+## Análisis de aplicaciones similares <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha -->
+<p align="right">
+    <a href="https://github.com/jogugil/MyRC/wiki">
+        <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
 
 La convergencia entre la neurociencia computacional y cognitiva, junto con la ingeniería de sistemas ha generado avances significativos en el procesamiento de señales EEG (electroencefalografía). Este campo interdisciplinario ha explorado una variedad de técnicas, como el Reservoir Computing (RC), las redes neuronales profundas (DeepNN) y el aprendizaje automático (ML), para abordar una amplia gama de objetivos cognitivos y clínicos.
 
