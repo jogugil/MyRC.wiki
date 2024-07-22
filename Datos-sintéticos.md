@@ -1,3 +1,10 @@
+<p align="right">
+     <a href="https://github.com/jogugil/MyRC/wiki">
+       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
+
 Los datos sintéticos son generados artificialmente para simular situaciones específicas o para llenar lagunas en conjuntos de datos reales. En esta sección, explicamos cómo se generaron los datos sintéticos para simular señales temporales de los diferentes electrodos en cada EEG de cada sujeto. Describimos los métodos y algoritmos utilizados para generar estos datos sintéticos y cómo se ajustan a las características de los datos reales. También es importante mencionar cómo se añadió ruido a los datos sintéticos para simular condiciones más realistas.
 
 Para generar datos sintéticos de EEG que simulen las señales de jóvenes adultos y adultos mayores, se utilizaron diversos métodos basados en modelos generativos y técnicas de simulación. Los pasos clave en la generación de datos sintéticos incluyen:
