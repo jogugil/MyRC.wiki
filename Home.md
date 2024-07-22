@@ -1,9 +1,11 @@
 # Índice del Proyecto
 
-1. [Introducción](Introducción)
+1. Introducción
+   - [Introducción](Introducción)
    - [Descripción del Proyecto](Descripción-del-Proyecto)
    - [Objetivos del Proyecto](Objetivos-del-Proyecto)
    - [Estudio Bibliométrico](Estudio-Bibliométrico)
+
 
 2. Teoría General
    - [Neurociencia](Neurociencia)
