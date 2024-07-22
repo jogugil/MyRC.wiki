@@ -1,3 +1,9 @@
+<p align="right">
+     <a href="https://github.com/jogugil/MyRC/wiki">
+       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
 # Características de las Señales EEG
 
 Las señales de electroencefalografía (EEG) son una representación directa de la actividad eléctrica del cerebro. Estas señales se generan principalmente por los potenciales postsinápticos de las neuronas piramidales en la corteza cerebral, que crean campos eléctricos detectables en el cuero cabelludo. El EEG es una herramienta no invasiva que permite registrar estas señales a través de electrodos colocados en la superficie del cuero cabelludo. 
