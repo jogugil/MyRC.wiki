@@ -34,13 +34,13 @@ Este enfoque combina técnicas avanzadas de procesamiento de señales y algoritm
 
 - La matriz de similitud calculada permite identificar qué sujetos tienen patrones de actividad cerebral similares. Esta información es útil para entender cómo diferentes individuos pueden tener respuestas neuronales parecidas bajo ciertas condiciones experimentales o estímulos.
 
-### Agrupamientos de Sujetos [Volver al Inicio](#párrafo-introductorio)
+### Agrupamientos de Sujetos 
 
 - Al aplicar K-means a la matriz de similitud, identificamos subgrupos de sujetos con patrones de actividad cerebral similares. Esto puede ayudar a descubrir diferentes subtipos de respuestas neuronales en la población estudiada.
 
 - Por ejemplo, podríamos encontrar que ciertos grupos de sujetos tienen respuestas neuronales parecidas durante una tarea cognitiva específica, lo que podría indicar que estos sujetos comparten ciertas características neurofisiológicas o comportamentales.
 
-## Opciones y Razones [Volver al Inicio](#párrafo-introductorio)
+## Opciones y Razones  
 
 ### Usar Otros Métodos de Similaridad 
 
@@ -80,14 +80,14 @@ Agrupamientos de Sujetos: Los clusters ahora no solo agrupan sujetos basados en 
 
 Este enfoque no solo podría ofrecer una perspectiva más precisa y detallada de las similitudes neuronales entre sujetos, sino que también podría proporcionar insights más profundos sobre las variaciones neurofisiológicas dentro de la población estudiada.
 
-### Validación de Clusters [Volver al Inicio](#párrafo-introductorio)
+### Validación de Clusters  
 
 - Es importante validar los clusters obtenidos. Podríamos usar métodos de validación interna como el índice de silueta o métodos de validación externa si tenemos información adicional sobre los sujetos que podría correlacionarse con los clusters encontrados.
 
 - Validar los clusters nos ayudará a asegurarnos de que los grupos identificados son robustos y significativos.
 
 
-## Diagrama de Procesos No Supervisado [Volver al Inicio](#párrafo-introductorio)
+## Diagrama de Procesos No Supervisado 
 
 ```mermaid
 graph TD
@@ -212,4 +212,4 @@ f1        = f1_score (labels, labels_pred, average = 'weighted')
 cm = confusion_matrix (labels, labels_pred)
 
 # Puedes evaluar e interprestar ls resultados obtenidos.
-
+```
