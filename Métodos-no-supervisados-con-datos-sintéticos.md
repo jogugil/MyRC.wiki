@@ -1,3 +1,9 @@
+<p align="right">
+     <a href="https://github.com/jogugil/MyRC/wiki">
+       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
 <p>En este enfoque, desarrollamos un modelo de aprendizaje no supervisado utilizando la representación interna del modelo RC-ESN para obtener clústers basados en los patrones de la dinámica temporal de las señales de EEG de cada sujeto. El objetivo es identificar clústers que agrupen a sujetos jóvenes adultos y mayores de manera homogénea.</p>
 
 <p>Primero, calculamos la distancia coseno y representamos la matriz de similitud de la representación interna del RC para cada sujeto, como se muestra en la Figura 1
