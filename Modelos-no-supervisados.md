@@ -25,7 +25,7 @@ graph TD
     G1 --> F[Interpretación de Resultados]
     G2 --> F;
 ```
-#### Opción 1: Utilizar MyRC directamente para clustering
+####  Utilizar MyRC directamente para clustering
 
 En esta opción, utilizaremos MyRC para realizar el clustering directamente sobre los datos de entrada. Para ello, ajustaremos MyRC y luego aplicaremos métodos de clustering sobre los estados internos obtenidos.
 
