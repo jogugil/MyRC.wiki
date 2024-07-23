@@ -5,12 +5,16 @@ Tal como se muestra en la imagen, el proceso principal del tipo de proyectos aso
 3. **Facilidad de adaptación**
 4. **Instanciación de objetos específicos**
 5. **Mantenimiento de la arquitectura estándar**
-
-![image](https://github.com/user-attachments/assets/c361e88e-b4e9-4fa4-93ac-b5e3cbdefa11)
  
-Para cada fase, se ha desarrollado una librería específica que incluirán clases, objetos y funciones python necesarias, agrupadas en el módulo `/base`.
+ <p align="center">
+  <img src="https://github.com/user-attachments/assets/c361e88e-b4e9-4fa4-93ac-b5e3cbdefa11" alt="image"/>
+</p>
 
-![image](https://github.com/user-attachments/assets/3326cc25-9fdd-4b59-9ff3-280424f475ea)
+Para cada fase, se ha desarrollado una librería específica que incluirán clases, objetos y funciones python necesarias, agrupadas en el módulo `/base`:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/891a3dde-3c92-47e6-9ebb-901ecf78f5d6" alt="image"/>
+</p>
 
 - **Fase de preprocesado de señales EEG:** Se implementa la librería `eeg.py` para el tratamiento, filtrado y eliminación de artefactos. Y la librería `ExtractFeatures.py` para el proceso de extracción de características de las señales EEG y creación de dataset de series multivariables.
 
