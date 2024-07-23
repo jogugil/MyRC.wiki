@@ -499,7 +499,7 @@
     Además, la presencia de disciplinas como las Ciencias Sociales, las Ciencias Físicas y las Humanidades también destaca la naturaleza multidisciplinaria de la investigación en este campo. Estas disciplinas pueden contribuir con perspectivas únicas y métodos de análisis que enriquecen la comprensión global de los fenómenos estudiados.
 </p>
 <div align="center">
-<h3>Tabla 1: Dominios de Investigación. (WoS)</h3>
+<h3>Dominios de Investigación. (WoS)</h3>
 <table>
     <caption>Tabla 5: Dominios de Investigación. (WoS)</caption>
     <thead>
@@ -544,7 +544,7 @@
 </table>
 </div>
 <div align="center">
-<h3>Tabla 2: Principales Conceptos. (WoS)</h3>
+<h3> Principales Conceptos. (WoS)</h3>
 <table>
     <caption>Tabla 6: Principales Conceptos. (WoS)</caption>
     <thead>
