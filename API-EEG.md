@@ -22,7 +22,7 @@ La lectura y manipulación de los ficheros que contienen los datos de EEG para c
  
  <p align="center">
   <img src="https://github.com/user-attachments/assets/8345a6cb-aff0-4875-9754-81158f6d4a84" alt="Clase EEG_Data con los atributos internos y sus métodos">
-<\br> Clase EEG_Data con lo atributos internos y sus métodos
+<br> Clase EEG_Data con lo atributos internos y sus métodos
 </p>
 Además de esta clase, este módulo `eeg.py` contiene las funciones auxiliares para trabajar con la clase de forma más simple:
 
