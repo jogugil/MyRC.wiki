@@ -699,7 +699,7 @@
 <div align="center"> 
 <figure>
     <img src="https://github.com/user-attachments/assets/6233e012-505c-4144-b79b-1f1a1ec96ffa" alt="Publicaciones EEG en Scopus">
-    <figcaption>Figura 4: Publicaciones EEG en Scopus (2000-2024)</figcaption>
+    <br><figcaption>Figura 4: Publicaciones EEG en Scopus (2000-2024)</figcaption>
 </figure> 
 </div>
 <p>
@@ -714,7 +714,7 @@ El análisis de los tipos de documentos en Scopus revela que la mayoría de la i
 <div align="center"> 
 <figure>
     <img src="https://github.com/user-attachments/assets/26c84056-ac08-4ceb-9710-02ca1275e752a" alt="Tipo de documento. (Scopus)">
-    <figcaption>Figura 5: Tipo de documento. (Scopus)</figcaption>
+    <br><figcaption>Figura 5: Tipo de documento. (Scopus)</figcaption>
 </figure> 
 </div>
 <p>
@@ -724,7 +724,7 @@ El análisis del área de investigación en Scopus muestra que la mayoría de lo
 <div align="center"> 
 <figure>
     <img src="https://github.com/user-attachments/assets/ea6860ea-d1e2-4f2c-a7fb-a7f33a3207ed" alt="Área de Investigación. (Scopus)">
-    <figcaption>Figura 6: Área de Investigación. (Scopus)</figcaption>
+    <br><figcaption>Figura 6: Área de Investigación. (Scopus)</figcaption>
 </figure> 
 </div>
 <p>
@@ -734,7 +734,7 @@ El análisis de la distribución geográfica de la investigación en el procesam
 <div align="center"> 
 <figure>
     <img src="https://github.com/user-attachments/assets/a7f6a042-eccd-480d-a119-8497c03751ba" alt="Ciudad donde se publicó. (Scopus)">
-    <figcaption>Figura 7:Ciudad donde se publicó. (Scopus)</figcaption>
+    <br><figcaption>Figura 7:Ciudad donde se publicó. (Scopus)</figcaption>
 </figure> 
 </div>
 <p>
@@ -743,7 +743,7 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
 <div align="center"> 
 <figure>
     <img src="https://github.com/user-attachments/assets/2db67c63-9e87-434e-81a6-ae04ed959d54" alt="Áreas interés últimos tres años. (Scopus)">
-    <figcaption>Figura 8:Áreas interés últimos tres años. (Scopus)</figcaption>
+    <br><figcaption>Figura 8:Áreas interés últimos tres años. (Scopus)</figcaption>
 </figure> 
 </div>
  
@@ -756,7 +756,7 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
 
     <h2>Análisis Temporal de Investigaciones</h2>
     <p>El análisis de las investigaciones encontradas sobre EEG en Dialnet revela una tendencia creciente en el número de publicaciones a lo largo de las últimas décadas. Con un total de 294 investigaciones en la última década (2020-2029), se observa un claro interés y actividad en este campo durante los años más recientes. Este aumento es aún más pronunciado al considerar el período de 2010 a 2019, con un total de 726 investigaciones. A medida que retrocedemos en el tiempo, el número de investigaciones disminuye gradualmente, pero aún así se mantienen cifras significativas, con 281 investigaciones en la década de 2000-2009 y 78 investigaciones en la década de 1990-1999. Estos hallazgos sugieren un interés continuo y sostenido en la investigación en el campo de EEG a lo largo de los años. Aunque las cifras son menores en décadas anteriores, como en la década de 1980-1989 (29 investigaciones), la década de 1970-1979 (10 investigaciones), y períodos anteriores, la presencia de investigaciones demuestra un interés temprano en el estudio de EEG y su aplicación en diversas áreas de la ciencia y la medicina. En resumen, los datos de Dialnet reflejan un crecimiento constante en la investigación sobre EEG a lo largo del tiempo, destacando su importancia continua en la comunidad académica y científica.</p>
-
+<div align="center"> 
     <table>
         <caption>Número de investigaciones sobre EEG en Dialnet por período</caption>
         <thead>
@@ -804,10 +804,10 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
             </tr>
         </tbody>
     </table>
-
+</div > 
     <h2>Distribución por Área de Conocimiento</h2>
     <p>El análisis de las publicaciones sobre EEG en Dialnet revela una distribución significativa en diferentes áreas de conocimiento. Las áreas predominantes en la investigación sobre EEG son las Ciencias de la Salud y la Psicología y Educación, con 272 y 262 publicaciones respectivamente. Esto refleja el interés continuo en comprender los aspectos médicos y psicológicos relacionados con el electroencefalograma. Además, se observa una presencia notable en el ámbito de las Tecnologías, con 154 publicaciones, lo que indica el creciente uso de herramientas tecnológicas en el estudio y análisis de señales cerebrales. Por otro lado, las Ciencias Básicas y Experimentales, así como las Ciencias Biológicas, también muestran una contribución significativa con 43 y 40 publicaciones respectivamente, lo que destaca la multidisciplinariedad de la investigación en EEG. Las Ciencias Sociales, Filologías y Agricultura y Alimentación también presentan un número considerable de publicaciones, lo que sugiere la diversidad de enfoques y aplicaciones del EEG en diferentes campos del conocimiento. Por último, se observa una presencia más limitada en áreas como Economía y Empresa, Ciencias Jurídicas, Geociencias y Humanidades, lo que indica áreas potenciales para futuras investigaciones interdisciplinarias.</p>
-
+<div align="center"> 
     <table>
         <caption>Número de publicaciones por área de conocimiento</caption>
         <thead>
@@ -871,10 +871,10 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
             </tr>
         </tbody>
     </table>
-
+</div > 
     <h2>Distribución por Tipo de Documento</h2>
     <p>En la tabla resumen del número de publicaciones encontradas sobre EEG en Dialnet, clasificadas por tipo de documento. Se observa que la mayoría de las publicaciones son Artículos de Revista, con un total de 870, lo que indica la importancia de la investigación académica y científica en este campo. Las Tesis también representan una proporción significativa, con 436 publicaciones, lo que resalta el interés de los investigadores en desarrollar trabajos de investigación más extensos y detallados sobre el tema. Por otro lado, las publicaciones en forma de Artículos de Libro y Libros son menos frecuentes, con 115 y 4 publicaciones respectivamente, lo que sugiere una menor participación en la difusión del conocimiento a través de estos medios.</p>
-
+<div align="center"> 
     <table>
         <caption>Número de Publicaciones por Tipo de Documento</caption>
         <thead>
@@ -902,10 +902,10 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
             </tr>
         </tbody>
     </table>
-
+</div > 
     <h2>Distribución Geográfica</h2>
     <p>Teniendo en cuenta la región donde se publicaron las investigaciones, España encabeza la lista con 918 publicaciones, seguida por Colombia con 100 y México con 71. Estados Unidos y Alemania también tienen una presencia significativa en la investigación sobre este tema, con 69 y 59 publicaciones respectivamente. Los demás países tienen un número menor de publicaciones, lo que refleja la diversidad geográfica de la investigación en este campo.</p>
-
+<div align="center"> 
     <table>
         <caption>Número de Publicaciones por País</caption>
         <thead>
@@ -1005,10 +1005,10 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
             </tr>
         </tbody>
     </table>
-
+</div> 
     <h2>Tendencias en los Últimos Tres Años</h2>
     <p>Basándonos en la tabla que muestra el número de publicaciones por área de conocimiento, en los últimos tres años, podemos extraer varias conclusiones. Primero, observamos que las investigaciones están predominantemente concentradas en dos áreas principales: ciencias de la salud y psicología, que están estrechamente relacionadas con la neurociencia cognitiva. Estos hallazgos sugieren un interés significativo en comprender los aspectos médicos y psicológicos del cerebro y el comportamiento humano. En segundo lugar, la presencia de un número considerable de publicaciones en el área de tecnologías y ciencias de la computación indica un creciente interés en la neurociencia teórica o computacional, donde se utilizan herramientas y técnicas computacionales para estudiar y simular el funcionamiento del cerebro. Estas conclusiones destacan la importancia de abordar la complejidad del cerebro desde diversas perspectivas interdisciplinarias, lo que promete avances significativos en nuestra comprensión de la mente humana y el desarrollo de tratamientos más efectivos para una variedad de condiciones neurológicas y psicológicas.</p>
-
+<div align="center"> 
     <table>
         <caption>Número de Publicaciones por Área de Conocimiento (Últimos Tres Años)</caption>
         <thead>
@@ -1072,7 +1072,7 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
             </tr>
         </tbody>
     </table>
-
+</div > 
  La tendencia creciente de incremento en el número de investigaciones sobre el procesamiento de señales EEG, como se observa en diversas bases de datos como Web of Science, Scopus,  Dialnet, entre otras, refleja un interés creciente y generalizado en la mejora de la salud, el entendimiento de los procesos neuronales y el desarrollo de técnicas computacionales avanzadas. Este fenómeno es indicativo de una evolución en el panorama científico, impulsada por la necesidad de abordar desafíos médicos, cognitivos y tecnológicos en un contexto de crecimiento exponencial de datos y avances en inteligencia artificial. La intersección de estos campos de investigación promete no solo una comprensión más profunda del cerebro humano y sus funciones, sino también el desarrollo de herramientas y tratamientos más efectivos para una variedad de condiciones médicas y neurológicas. En última instancia, esta tendencia refleja el compromiso continuo de la comunidad científica con la innovación y el progreso en pos de un futuro más saludable y tecnológicamente avanzado.
 
 El análisis de los primeros tres años, en cada una de las bases de datos estudiada, revela una diversidad de enfoques en la investigación sobre señales EEG. Los ejemplos más comunes muestran un interés multifacético: por un lado, la comprensión de estas señales y la interconexión de las redes neuronales, lo que sugiere un impulso hacia una comprensión más profunda de los procesos cerebrales subyacentes. Por otro lado, se observa una búsqueda de mejoras en la comprensión y el tratamiento de ciertas enfermedades y situaciones clínicas, lo que refleja un compromiso con la aplicación práctica de la investigación EEG en el ámbito médico. Además, se destaca el creciente uso y exploración de la computación basada en métodos de inteligencia artificial, machine learning y deep learning. Estos enfoques están orientados tanto a mejorar las técnicas existentes como a utilizar y aplicar estas innovaciones en el procesamiento de datos de señales EEG, lo que señala un horizonte prometedor para el avance en este campo interdisciplinario.
@@ -1117,7 +1117,10 @@ Algunos artículos representativos en cada una de las base de datos son:
 
 <p>Concluyendo este estudio del arte en el procesamiento de señales EEG, y centrándonos en el uso del deep learning que constituye el foco de este TFG, es relevante referenciar el artículo de Yannick Roy <a href="https://iopscience.iop.org/article/10.1088/1741-2552/ab260c/pdf">"Deep learning-based electroencephalography analysis: a systematic review" (2019)</a>. Este estudio ofrece una visión exhaustiva de las investigaciones relacionadas con el procesamiento de EEG mediante tecnologías de deep learning. En este contexto, se identifica una amplia proliferación de estudios que demuestran cómo el deep learning ha sido probado en los principales campos de aplicación del análisis de datos del EEG, destacando la prevalencia de modelos profundos (deep models). Aunque aún no existe una arquitectura dominante claramente establecida, se observa que muchos enfoques aplicados al EEG han sido directamente adaptados de aplicaciones anteriores, como la visión por computadora. Por lo tanto, las convolutional neural networks (CNN) emergen como la arquitectura más comúnmente empleada, aunque también se recurre con frecuencia a autocodificadores y redes recurrentes. Estos hallazgos subrayan la relevancia y la versatilidad del deep learning en el análisis de señales EEG, ofreciendo nuevas posibilidades para mejorar la eficacia y la precisión en diversas aplicaciones de esta disciplina.</p>
 
-<img src="../figs/eeg_process_deep_learning.png" alt="Análisis de Deep Learning en EEG">
+<div align="center"> 
+<img src=["../figs/eeg_process_deep_learning.png](https://github.com/user-attachments/assets/4b823042-8362-43fd-b14c-d8a2f88e8323)" alt="Análisis de Deep Learning en EEG">
+<br><figcaption>Análisis de Deep Learning en EEG</figcaption>
+</div> 
 
 <p>En la imagen se observan los resultados del estudio en el que se identifica que el 40% de los artículos utilizaron CNNs, mientras que las RNNs y los autocodificadores fueron la elección arquitectónica de alrededor del 13% de los trabajos, respectivamente. Además, las combinaciones de CNNs y RNNs se utilizaron en el 7% de los estudios. La profundidad de las arquitecturas utilizadas en DL-EEG sugiere que los modelos menos profundos pueden lograr un mejor rendimiento. La mayoría de los estudios seleccionados (128) utilizaron arquitecturas con un máximo de 10 capas, lo que sugiere que los modelos menos profundos podrían ser más efectivos en este contexto.</p>
 
