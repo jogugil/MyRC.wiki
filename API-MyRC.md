@@ -163,3 +163,24 @@ config = {
     'excitability_factor': 0.01,
     'device': 'cpu'
 }
+
+# Documentación API para `tensorPCA`
+
+## Descripción
+
+La clase `tensorPCA` implementa un PCA (Análisis de Componentes Principales) para datos en forma de tensor tridimensional. Reduce la dimensionalidad a lo largo de la tercera dimensión del tensor, permitiendo obtener una representación de menor tamaño con un número reducido de componentes principales.
+
+## Clase: `tensorPCA`
+
+### Métodos
+
+#### `__init__(self, n_components)`
+Inicializa el objeto `tensorPCA` con el número deseado de componentes principales.
+
+**Parámetros:**
+- `n_components` (int): Número de componentes principales a conservar.
+
+**Ejemplo:**
+```python
+pca = tensorPCA(n_components=5)
+```
