@@ -5,8 +5,7 @@
 </p>
 <hr class="custom-hr">
 
-# Módulo `ExtractFeatures`
-
+ 
 ## Descripción General
 
 El módulo `ExtractFeatures` está diseñado para extraer diversas características de las señales EEG. El módulo proporciona métodos para realizar transformaciones wavelet, calcular características estadísticas y aplicar diferentes técnicas de selección de características.
