@@ -1239,8 +1239,8 @@ Por otro lado, la preeminencia de investigaciones enfocadas en la aplicación de
         <ul>
             <li><strong>Año de publicación</strong>: La gráfica muestra el número de publicaciones por año, así como el porcentaje correspondiente respecto al total de publicaciones. En el año 2024, se registraron 5,137 publicaciones, lo que representa un 2.101% del total. En años anteriores, se observa una tendencia creciente en el número de publicaciones, con un pico en 2022, donde se registraron 15,200 publicaciones, equivalente al 6.218% del total. A partir de entonces, se observa una ligera disminución en el número de publicaciones por año.
                 <div aling="center">
-                    <img src="https://github.com/user-attachments/assets/3c3ed472-d6d2-4262-8767-5968337bf10e" alt="Número de Investigaciones Uso RC para procesamiento de señales EEG, por Año. WoS" style="width: 50%;">
-                </div><br><figcaption>Figura 10: Número de Investigaciones Uso RC para procesamiento de señales EEG, por Año. WoS</figcaption>
+                    <img src="https://github.com/user-attachments/assets/3c3ed472-d6d2-4262-8767-5968337bf10e" alt="Número de Investigaciones Uso RC para procesamiento de señales EEG, por Año. WoS" style="width: 50%;"><br><figcaption>Figura 10: Número de Investigaciones Uso RC para procesamiento de señales EEG, por Año. WoS</figcaption>
+                </div>
             </li>
             <li <strong>Tipo de documento</strong>: En cuanto a tipo de documento es el artículo el documento más utilizado para este tipo de investigación.
                 <div aling="center">
