@@ -5,339 +5,339 @@
 </p>
 <hr class="custom-hr">
 
- 
+# Módulo `ExtractFeatures`
 
-## Overview
+## Descripción General
 
-The `ExtractFeatures` module is designed for extracting various features from EEG signals. The module provides methods to perform wavelet transformations, calculate statistical features, and apply different feature selection techniques.
+El módulo `ExtractFeatures` está diseñado para extraer diversas características de las señales EEG. El módulo proporciona métodos para realizar transformaciones wavelet, calcular características estadísticas y aplicar diferentes técnicas de selección de características.
 
-## Class: `ExtractFeatures`
+## Clase: `ExtractFeatures`
 
-### Methods
+### Métodos
 
 #### `__init__()`
 
-Initializes an `ExtractFeatures` object and sets the creation date to the current datetime.
+Inicializa un objeto `ExtractFeatures` y establece la fecha de creación en la fecha y hora actuales.
 
 #### `add_features(self, nombre_columna, caracteristica)`
 
-Adds features to the internal DataFrame (`features_df`).
+Añade características al DataFrame interno (`features_df`).
 
-**Parameters:**
-- `nombre_columna` (str): The name of the column to add.
-- `caracteristica` (pd.Series or np.ndarray): The feature values to add.
+**Parámetros:**
+- `nombre_columna` (str): El nombre de la columna a añadir.
+- `caracteristica` (pd.Series o np.ndarray): Los valores de las características a añadir.
 
 #### `get_paper_features(self)`
 
-Returns the DataFrame containing all the extracted features.
+Devuelve el DataFrame que contiene todas las características extraídas.
 
-**Returns:**
-- `pd.DataFrame`: The DataFrame with all extracted features.
+**Retorna:**
+- `pd.DataFrame`: El DataFrame con todas las características extraídas.
 
 #### `wavelet_transform(self, data, wavelet, channels, level=3)`
 
-Performs wavelet transformation on the given data using the specified wavelet.
+Realiza la transformación wavelet en los datos proporcionados utilizando la wavelet especificada.
 
-**Parameters:**
-- `data` (np.ndarray): The input signal data.
-- `wavelet` (function): The wavelet transform function from `pywt` or custom.
-- `channels` (list of str): The list of channel names.
-- `level` (int, optional): The level of wavelet decomposition. Default is 3.
+**Parámetros:**
+- `data` (np.ndarray): Los datos de señal de entrada.
+- `wavelet` (función): La función de transformación wavelet de `pywt` o personalizada.
+- `channels` (lista de str): La lista de nombres de los canales.
+- `level` (int, opcional): El nivel de descomposición wavelet. Por defecto es 3.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame containing wavelet transform features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame que contiene las características de la transformación wavelet.
 
 #### `wavelets_to_df(self, res_swt, channels, level=3)`
 
-Converts the wavelet transformation results to a DataFrame.
+Convierte los resultados de la transformación wavelet a un DataFrame.
 
-**Parameters:**
-- `res_swt` (list of np.ndarray): The results from the wavelet transform.
-- `channels` (list of str): The list of channel names.
-- `level` (int, optional): The level of wavelet decomposition. Default is 3.
+**Parámetros:**
+- `res_swt` (lista de np.ndarray): Los resultados de la transformación wavelet.
+- `channels` (lista de str): La lista de nombres de los canales.
+- `level` (int, opcional): El nivel de descomposición wavelet. Por defecto es 3.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with wavelet features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con las características wavelet.
 
 #### `PeaktoPeak(self, psg_signal, channels)`
 
-Calculates the peak-to-peak amplitude for each channel.
+Calcula la amplitud pico a pico para cada canal.
 
-**Parameters:**
-- `psg_signal` (np.ndarray): The input signal data.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `psg_signal` (np.ndarray): Los datos de señal de entrada.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with peak-to-peak amplitude features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con las características de amplitud pico a pico.
 
 #### `PeaktoPeak_to_df(self, res_PeaktoPeak, channels)`
 
-Converts peak-to-peak results to a DataFrame.
+Convierte los resultados pico a pico a un DataFrame.
 
-**Parameters:**
-- `res_PeaktoPeak` (np.ndarray): The results of peak-to-peak calculations.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `res_PeaktoPeak` (np.ndarray): Los resultados de los cálculos pico a pico.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with peak-to-peak features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con las características pico a pico.
 
 #### `Entropy(self, data, channels)`
 
-Calculates the entropy of the signal.
+Calcula la entropía de la señal.
 
-**Parameters:**
-- `data` (np.ndarray): The input signal data.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `data` (np.ndarray): Los datos de señal de entrada.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with entropy features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con las características de entropía.
 
 #### `Entropy_to_df(self, res_entropy, channels)`
 
-Converts entropy results to a DataFrame.
+Convierte los resultados de entropía a un DataFrame.
 
-**Parameters:**
-- `res_entropy` (np.ndarray): The results of entropy calculations.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `res_entropy` (np.ndarray): Los resultados de los cálculos de entropía.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with entropy features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con las características de entropía.
 
 #### `RSP(self, psg_signal, channels)`
 
-Calculates Relative Spectral Power (RSP) features.
+Calcula las características de Poder Espectral Relativo (RSP).
 
-**Parameters:**
-- `psg_signal` (np.ndarray): The input signal data.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `psg_signal` (np.ndarray): Los datos de señal de entrada.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with RSP features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con las características de RSP.
 
 #### `RSP_to_df(self, res_rsp, channels)`
 
-Converts RSP results to a DataFrame.
+Convierte los resultados de RSP a un DataFrame.
 
-**Parameters:**
-- `res_rsp` (np.ndarray): The results of RSP calculations.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `res_rsp` (np.ndarray): Los resultados de los cálculos de RSP.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with RSP features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con las características de RSP.
 
 #### `Hjorth_Parameters(self, psg_signal, channels)`
 
-Calculates Hjorth parameters: Activity, Mobility, and Complexity.
+Calcula los parámetros de Hjorth: Actividad, Movilidad y Complejidad.
 
-**Parameters:**
-- `psg_signal` (np.ndarray): The input signal data.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `psg_signal` (np.ndarray): Los datos de señal de entrada.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with Hjorth parameters.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con los parámetros de Hjorth.
 
 #### `Hjorth_Parameters_to_df(self, res_HJorth, channels)`
 
-Converts Hjorth parameters results to a DataFrame.
+Convierte los resultados de los parámetros de Hjorth a un DataFrame.
 
-**Parameters:**
-- `res_HJorth` (np.ndarray): The results of Hjorth parameter calculations.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `res_HJorth` (np.ndarray): Los resultados de los cálculos de los parámetros de Hjorth.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with Hjorth parameters.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con los parámetros de Hjorth.
 
 #### `Harmonic(self, psg_signal, channels)`
 
-Calculates harmonic parameters including central frequency, bandwidth, and spectral value at the central frequency.
+Calcula parámetros armónicos, incluyendo frecuencia central, ancho de banda y valor espectral en la frecuencia central.
 
-**Parameters:**
-- `psg_signal` (np.ndarray): The input signal data.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `psg_signal` (np.ndarray): Los datos de señal de entrada.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with harmonic parameters.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con parámetros armónicos.
 
 #### `Harmonic_to_df(self, res_harmonic, channels)`
 
-Converts harmonic results to a DataFrame.
+Convierte los resultados armónicos a un DataFrame.
 
-**Parameters:**
-- `res_harmonic` (np.ndarray): The results of harmonic calculations.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `res_harmonic` (np.ndarray): Los resultados de los cálculos armónicos.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with harmonic parameters.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con parámetros armónicos.
 
 #### `CoefAR(self, psg_signal, channels)`
 
-Calculates autoregressive (AR) coefficients.
+Calcula los coeficientes autoregresivos (AR).
 
-**Parameters:**
-- `psg_signal` (np.ndarray): The input signal data.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `psg_signal` (np.ndarray): Los datos de señal de entrada.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with AR coefficients.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con coeficientes AR.
 
 #### `CoefAR_to_df(self, res_coefAR, channels)`
 
-Converts AR coefficients results to a DataFrame.
+Convierte los coeficientes AR a un DataFrame.
 
-**Parameters:**
-- `res_coefAR` (np.ndarray): The results of AR coefficient calculations.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `res_coefAR` (np.ndarray): Los resultados de los cálculos de coeficientes AR.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with AR coefficients.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con coeficientes AR.
 
 #### `Percentil(self, psg_signal, channels)`
 
-Calculates percentile features (25th, 50th, 75th percentiles).
+Calcula características percentiles (percentiles 25, 50 y 75).
 
-**Parameters:**
-- `psg_signal` (np.ndarray): The input signal data.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `psg_signal` (np.ndarray): Los datos de señal de entrada.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with percentile features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con características percentiles.
 
 #### `Percentil_to_df(self, res_percent, channels)`
 
-Converts percentile results to a DataFrame.
+Convierte los resultados percentiles a un DataFrame.
 
-**Parameters:**
-- `res_percent` (np.ndarray): The results of percentile calculations.
-- `channels` (list of str): The list of channel names.
+**Parámetros:**
+- `res_percent` (np.ndarray): Los resultados de los cálculos percentiles.
+- `channels` (lista de str): La lista de nombres de los canales.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with percentile features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con características percentiles.
 
 #### `extract_paper_features(self, eeg_resam, eeg_names, eeg_eog_resam, eeg_eog_names, level=3)`
 
-Extracts various features from the EEG signals and combines them into a single DataFrame.
+Extrae diversas características de las señales EEG y las combina en un único DataFrame.
 
-**Parameters:**
-- `eeg_resam` (np.ndarray): Resampled EEG data.
-- `eeg_names` (list of str): Names of the EEG channels.
-- `eeg_eog_resam` (np.ndarray): Resampled EEG and EOG data.
-- `eeg_eog_names` (list of str): Names of the EEG and EOG channels.
-- `level` (int, optional): Wavelet decomposition level. Default is 3.
+**Parámetros:**
+- `eeg_resam` (np.ndarray): Datos EEG re-muestreados.
+- `eeg_names` (lista de str): Nombres de los canales EEG.
+- `eeg_eog_resam` (np.ndarray): Datos EEG y EOG re-muestreados.
+- `eeg_eog_names` (lista de str): Nombres de los canales EEG y EOG.
+- `level` (int, opcional): Nivel de descomposición wavelet. Por defecto es 3.
 
-**Returns:**
-- `pd.DataFrame`: DataFrame with all extracted features.
+**Retorna:**
+- `pd.DataFrame`: DataFrame con todas las características extraídas.
 
 #### `normalice_matrix_features(self, df_features)`
 
-Normalizes the features in the DataFrame to the range [0, 1].
+Normaliza las características en el DataFrame al rango [0, 1].
 
-**Parameters:**
-- `df_features` (pd.DataFrame): The DataFrame with features to normalize.
+**Parámetros:**
+- `df_features` (pd.DataFrame): El DataFrame con características a normalizar.
 
-**Returns:**
-- `pd.DataFrame`: Normalized DataFrame.
+**Retorna:**
+- `pd.DataFrame`: DataFrame normalizado.
 
 #### `remove_constant_features(self, X, threshold=0.001)`
 
-Removes features with very low variance.
+Elimina características con varianza muy baja.
 
-**Parameters:**
-- `X` (np.ndarray): The matrix of features.
-- `threshold` (float, optional): Minimum variance threshold. Default is 0.001.
+**Parámetros:**
+- `X` (np.ndarray): La matriz de características.
+- `threshold` (float, opcional): Umbral de varianza mínima. Por defecto es 0.001.
 
-**Returns:**
-- `X_filtrado` (np.ndarray): Filtered feature matrix.
-- `indices_eliminados` (list of int): Indices of the removed features.
+**Retorna:**
+- `X_filtrado` (np.ndarray): Matriz de características filtrada.
+- `indices_eliminados` (lista de int): Índices de las características eliminadas.
 
 #### `select_features(self, features, labels, func_select=mutual_info_classif)`
 
-Selects the most relevant features based on a feature selection function and cross-validation.
+Selecciona las características más relevantes basadas en una función de selección de características y validación cruzada.
 
-**Parameters:**
-- `features` (np.ndarray): The matrix of features.
-- `labels` (np.ndarray): The vector of labels.
-- `func_select` (function, optional): Feature selection function. Default is `mutual_info_classif`.
+**Parámetros:**
+- `features` (np.ndarray): La matriz de características.
+- `labels` (np.ndarray): El vector de etiquetas.
+- `func_select` (función, opcional): Función de selección de características. Por defecto es `mutual_info_classif`.
 
-**Returns:**
-- `selected_features` (np.ndarray): Indices of selected features.
+**Retorna:**
+- `selected_features` (np.ndarray): Índices de características seleccionadas.
 
 #### `jaccard_similarity(self, set1, set2)`
 
-Calculates the Jaccard similarity between two sets.
+Calcula la similitud de Jaccard entre dos conjuntos.
 
-**Parameters:**
-- `set1` (set): The first set.
-- `set2` (set): The second set.
+**Parámetros:**
+- `set1` (set): El primer conjunto.
+- `set2` (set): El segundo conjunto.
 
-**Returns:**
-- `float`: Jaccard similarity coefficient.
+**Retorna:**
+- `float`: Coeficiente de similitud de Jaccard.
 
 #### `dice_similarity(self, set1, set2)`
 
-Calculates the Dice similarity between two sets.
+Calcula la similitud de Dice entre dos conjuntos.
 
-**Parameters:**
-- `set1` (set): The first set.
-- `set2` (set): The second set.
+**Parámetros:**
+- `set1` (set): El primer conjunto.
+- `set2` (set): El segundo conjunto.
 
-**Returns:**
-- `float`: Dice similarity coefficient.
+**Retorna:**
+- `float`: Coeficiente de similitud de Dice.
 
 #### `consensus_metric(self, subject_selections)`
 
-Calculates a consensus metric based on feature selections across multiple subjects.
+Calcula una métrica de consenso basada en las selecciones de características a través de múltiples sujetos.
 
-**Parameters:**
-- `subject_selections` (list of lists): List of feature selections from different subjects.
+**Parámetros:**
+- `subject_selections` (lista de listas): Lista de selecciones de características de diferentes sujetos.
 
-**Returns:**
-- `list`: Consensus metric for feature selection.
+**Retorna:**
+- `list`: Métrica de consenso para la selección de características.
 
 #### `select_features_by_consensus(self, features_list, threshold=14)`
 
-Selects features based on consensus across multiple feature selection lists.
+Selecciona características basadas en el consenso a través de múltiples listas de selección de características.
 
-**Parameters:**
-- `features_list` (list of lists): List of feature selections from different subjects.
-- `threshold` (int, optional): Minimum number of subjects that must select a feature. Default is 14.
+**Parámetros:**
+- `features_list` (lista de listas): Lista de selecciones de características de diferentes sujetos.
+- `threshold` (int, opcional): Número mínimo de sujetos que deben seleccionar una característica. Por defecto es 14.
 
-**Returns:**
-- `list`: Indices of selected features by consensus.
+**Retorna:**
+- `list`: Índices de características seleccionadas por consenso.
 
 #### `select_features_with_rfe(self, X, y, num_features=10)`
 
-Selects features using Recursive Feature Elimination (RFE).
+Selecciona características utilizando Eliminación Recursiva de Características (RFE).
 
-**Parameters:**
-- `X` (np.ndarray): The matrix of features.
-- `y` (np.ndarray): The vector of labels.
-- `num_features` (int, optional): Number of features to select. Default is 10.
+**Parámetros:**
+- `X` (np.ndarray): La matriz de características.
+- `y` (np.ndarray): El vector de etiquetas.
+- `num_features` (int, opcional): Número de características a seleccionar. Por defecto es 10.
 
-**Returns:**
-- `list`: Indices of selected features.
+**Retorna:**
+- `list`: Índices de características seleccionadas.
 
-## Example Usage
+## Ejemplo de Uso
 
 ```python
 import numpy as np
 import pandas as pd
 from ExtractFeatures import ExtractFeatures
 
-# Initialize the feature extractor
+# Inicializar el extractor de características
 extractor = ExtractFeatures()
 
-# Create a sample 3D matrix of EEG signals (subjects x channels x samples)
-eeg_data = np.random.rand(10, 5, 1000)  # 10 subjects, 5 channels, 1000 samples
-eeg_names = [f'Channel_{i}' for i in range(5)]
+# Crear una matriz 3D de ejemplo de señales EEG (sujetos x canales x muestras)
+eeg_data = np.random.rand(10, 5, 1000)  # 10 sujetos, 5 canales, 1000 muestras
+eeg_names = [f'Canal_{i}' para i en range(5)]
 
-# Create a sample 3D matrix of EOG signals
-eeg_eog_data = np.random.rand(10, 5, 1000)  # Same dimensions as EEG data
-eeg_eog_names = [f'Channel_{i}' for i in range(5)]
+# Crear una matriz 3D de ejemplo de señales EOG
+eeg_eog_data = np.random.rand(10, 5, 1000)  # Mismas dimensiones que los datos EEG
+eeg_eog_names = [f'Canal_{i}' para i en range(5)]
 
-# Extract features
+# Extraer características
 features_df = extractor.extract_paper_features(eeg_data, eeg_names, eeg_eog_data, eeg_eog_names)
 
-# Normalize features
+# Normalizar características
 normalized_features_df = extractor.normalice_matrix_features(features_df)
 
 print(normalized_features_df)
