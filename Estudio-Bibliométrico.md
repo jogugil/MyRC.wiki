@@ -4,7 +4,283 @@
     </a>
 </p>
 <hr class="custom-hr">
+<p>
+    En cuanto al objetivo del estudio aplicando el procesado de señales EEG, los resultados muestran una variedad de conceptos principales relacionados con dicha investigación. Entre los conceptos más prominentes se encuentran la "Neural Coordination", "Nervous System", "Methods And Techniques" y "Human Medicine Medical Sciences". Estos hallazgos reflejan un enfoque diverso que abarca desde aspectos fundamentales de la fisiología neural hasta aplicaciones prácticas en medicina. La presencia significativa de términos como "Computational Biology", "Models And Simulations" y "Mathematical Biology" sugiere un interés creciente en enfoques computacionales y modelado matemático para comprender y analizar las señales EEG. Además, la inclusión de conceptos como "Behavior", "Psychiatry" y "Pediatrics" resalta la importancia de considerar aspectos clínicos y conductuales en la investigación de EEG. En resumen, estos resultados destacan la interdisciplinariedad y la amplitud de aplicaciones de la electroencefalografía, abarcando desde la investigación básica hasta la práctica clínica en una variedad de campos científicos y médicos.
+</p>
 
+<h3>Tabla 1: Objetivo de estudio. (WoS)</h3>
+<table>
+    <caption>Objetivo de estudio. (WoS)</caption>
+    <thead>
+        <tr>
+            <th>Major Concepts</th>
+            <th>Record Count</th>
+            <th>% of 65,195</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Neural Coordination</td>
+            <td>11,939</td>
+            <td>18.313%</td>
+        </tr>
+        <tr>
+            <td>Nervous System</td>
+            <td>10,629</td>
+            <td>16.303%</td>
+        </tr>
+        <tr>
+            <td>Methods And Techniques</td>
+            <td>9,632</td>
+            <td>14.774%</td>
+        </tr>
+        <tr>
+            <td>Human Medicine Medical Sciences</td>
+            <td>8,792</td>
+            <td>13.486%</td>
+        </tr>
+        <tr>
+            <td>Neurology</td>
+            <td>7,090</td>
+            <td>10.875%</td>
+        </tr>
+        <tr>
+            <td>Computational Biology</td>
+            <td>4,796</td>
+            <td>7.356%</td>
+        </tr>
+        <tr>
+            <td>Behavior</td>
+            <td>4,350</td>
+            <td>6.672%</td>
+        </tr>
+        <tr>
+            <td>Psychiatry</td>
+            <td>3,608</td>
+            <td>5.534%</td>
+        </tr>
+        <tr>
+            <td>Models And Simulations</td>
+            <td>2,049</td>
+            <td>3.143%</td>
+        </tr>
+        <tr>
+            <td>Medical Sciences</td>
+            <td>1,798</td>
+            <td>2.758%</td>
+        </tr>
+        <tr>
+            <td>Mathematical Biology</td>
+            <td>1,705</td>
+            <td>2.615%</td>
+        </tr>
+        <tr>
+            <td>Pediatrics</td>
+            <td>1,555</td>
+            <td>2.385%</td>
+        </tr>
+        <tr>
+            <td>Computer Applications</td>
+            <td>1,299</td>
+            <td>1.992%</td>
+        </tr>
+        <tr>
+            <td>Pharmacology</td>
+            <td>1,280</td>
+            <td>1.963%</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Tabla 2: Base de Datos de Publicación. (WoS)</h3>
+<table>
+    <caption>Base de Datos de Publicación. (WoS)</caption>
+    <thead>
+        <tr>
+            <th>Database</th>
+            <th>Record Count</th>
+            <th>% of 65,195</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Web of Science Core Collection</td>
+            <td>57,865</td>
+            <td>88.757%</td>
+        </tr>
+        <tr>
+            <td>MEDLINE®</td>
+            <td>35,715</td>
+            <td>54.782%</td>
+        </tr>
+        <tr>
+            <td>Current Contents Connect</td>
+            <td>31,811</td>
+            <td>48.794%</td>
+        </tr>
+        <tr>
+            <td>Grants Index</td>
+            <td>2,949</td>
+            <td>4.523%</td>
+        </tr>
+        <tr>
+            <td>ProQuest™ Dissertations & Theses Citation Index</td>
+            <td>2,069</td>
+            <td>3.174%</td>
+        </tr>
+        <tr>
+            <td>KCI-Korean Journal Database</td>
+            <td>389</td>
+            <td>0.597%</td>
+        </tr>
+        <tr>
+            <td>Derwent Innovations Index</td>
+            <td>282</td>
+            <td>0.433%</td>
+        </tr>
+        <tr>
+            <td>SciELO Citation Index</td>
+            <td>130</td>
+            <td>0.199%</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Distribución Global de la Investigación</h3>
+<p>
+    Los datos muestran una distribución global de la investigación en ``EEG process'', con una participación significativa de varios países y regiones en todo el mundo. Algunas observaciones clave incluyen:
+</p>
+<ul>
+    <li><strong>Estados Unidos (USA):</strong> Es el país con la mayor cantidad de investigaciones, representando aproximadamente el 24.95% del total. Esto refleja el liderazgo continuo de los Estados Unidos en la investigación científica y médica, incluida la electroencefalografía.</li>
+    <li><strong>China (incluyendo People's Republic of China y China):</strong> En conjunto, China representa una proporción considerable de la investigación, con un 24.51% del total entre People's Republic of China (13.997%) y China (10.508%). Esto refleja el crecimiento y el interés creciente en la investigación en neurociencia y tecnología médica en China.</li>
+    <li><strong>Alemania (Germany):</strong> Con un 9.71% del total, Alemania también desempeña un papel significativo en la investigación relacionada con ``EEG process'', destacando su posición como líder en investigación científica en Europa.</li>
+    <li><strong>Reino Unido (England y UK):</strong> El Reino Unido contribuye con un 12.15% del total entre England (7.248%) y UK (4.903%), lo que subraya su papel en la investigación biomédica y neurocientífica.</li>
+    <li><strong>Otros países europeos:</strong> Otros países europeos como Italia, Francia, Países Bajos, España, Suiza, Bélgica, Austria y Finlandia también están representados, lo que demuestra la colaboración y la diversidad de la investigación en la región.</li>
+    <li><strong>Otros países:</strong> Además, países como Japón, Canadá, Australia, Corea del Sur, Rusia, Taiwán, Turquía, Irán y Malasia también contribuyen de manera significativa a la investigación en ``EEG process'', mostrando un interés global en esta área.</li>
+</ul>
+
+<figure>
+    <img src="https://drive.google.com/uc?id=1J0Ew3wa9PjH0nd4wljEDGF2DQEpEuhs4" alt="Ciudades/ Regiones donde se publicaron">
+    <figcaption>Figura 1: Ciudades/ Regiones donde se publicaron. (WoS)</figcaption>
+</figure>
+
+<h3>Áreas de Investigación en los Últimos Tres Años</h3>
+<p>
+    Si nos centramos en los últimos 3 años {2022, 2023 y 2024} tenemos 11,215 resultados. Si nos centramos sólo en estos años nos revela;
+</p>
+
+<table>
+    <caption>Áreas de Investigación en los Últimos Tres Años. (WoS)</caption>
+    <thead>
+        <tr>
+            <th>Research Areas</th>
+            <th>Record Count</th>
+            <th>% of 11,215</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Neurosciences Neurology</td>
+            <td>9,364</td>
+            <td>83.495%</td>
+        </tr>
+        <tr>
+            <td>Computer Science</td>
+            <td>6,036</td>
+            <td>53.821%</td>
+        </tr>
+        <tr>
+            <td>Engineering</td>
+            <td>6,003</td>
+            <td>53.527%</td>
+        </tr>
+        <tr>
+            <td>Radiology Nuclear Medicine Medical Imaging</td>
+            <td>5,935</td>
+            <td>52.920%</td>
+        </tr>
+        <tr>
+            <td>Mathematical Computational Biology</td>
+            <td>5,914</td>
+            <td>52.733%</td>
+        </tr>
+        <tr>
+            <td>Communication</td>
+            <td>4,469</td>
+            <td>39.848%</td>
+        </tr>
+        <tr>
+            <td>Behavioral Sciences</td>
+            <td>3,652</td>
+            <td>32.564%</td>
+        </tr>
+        <tr>
+            <td>Psychology</td>
+            <td>3,613</td>
+            <td>32.216%</td>
+        </tr>
+        <tr>
+            <td>Mathematics</td>
+            <td>2,963</td>
+            <td>26.420%</td>
+        </tr>
+        <tr>
+            <td>Science Technology Other Topics</td>
+            <td>2,386</td>
+            <td>21.275%</td>
+        </tr>
+        <tr>
+            <td>Instruments Instrumentation</td>
+            <td>1,303</td>
+            <td>11.618%</td>
+        </tr>
+        <tr>
+            <td>Psychiatry</td>
+            <td>1,109</td>
+            <td>9.889%</td>
+        </tr>
+        <tr>
+            <td>Automation Control Systems</td>
+            <td>878</td>
+            <td>7.829%</td>
+        </tr>
+        <tr>
+            <td>Robotics</td>
+            <td>761</td>
+            <td>6.786%</td>
+        </tr>
+        <tr>
+            <td>Physiology</td>
+            <td>760</td>
+            <td>6.777%</td>
+        </tr>
+        <tr>
+            <td>Physics</td>
+            <td>702</td>
+            <td>6.259%</td>
+        </tr>
+        <tr>
+            <td>Ophthalmology</td>
+            <td>646</td>
+            <td>5.760%</td>
+        </tr>
+        <tr>
+            <td>Chemistry</td>
+            <td>624</td>
+            <td>5.564%</td>
+        </tr>
+        <tr>
+            <td>General Internal Medicine</td>
+            <td>582</td>
+            <td>5.189%</td>
+        </tr>
+        <tr>
+            <td>Pediatrics</td>
+            <td>582</td>
+            <td>5.189%</td>
+        </tr>
+    </tbody>
+</table>
 <p>
     Si a estas áreas de investigación le añadimos los conceptos clave y dominios, nos encontramos con una conexión profunda entre los dominios de investigación y los principales conceptos en el campo de estudio. Las Neurociencias y la Neurología, por ejemplo, son áreas prominentes que se encuentran principalmente en los dominios de Ciencia y Tecnología, así como en Ciencias de la Vida y Biomedicina. Esto se refleja en conceptos clave como la Coordinación Neural, el Sistema Nervioso y la Neurología, que ocupan un lugar destacado en la investigación.
 </p>
