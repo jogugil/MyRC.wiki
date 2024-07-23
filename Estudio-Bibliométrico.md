@@ -4,7 +4,48 @@
     </a>
 </p>
 <hr class="custom-hr">
- 
+
+<h1>Análisis de los Últimos Tres Años en el Procesamiento de Señales EEG</h1>
+
+<p>El análisis de los últimos tres años, en cada una de las bases de datos estudiadas, revela una diversidad de enfoques en la investigación sobre señales EEG. Los ejemplos más comunes muestran un interés multifacético: por un lado, la comprensión de estas señales y la interconexión de las redes neuronales, lo que sugiere un impulso hacia una comprensión más profunda de los procesos cerebrales subyacentes. Por otro lado, se observa una búsqueda de mejoras en la comprensión y el tratamiento de ciertas enfermedades y situaciones clínicas, lo que refleja un compromiso con la aplicación práctica de la investigación EEG en el ámbito médico. Además, se destaca el creciente uso y exploración de la computación basada en métodos de inteligencia artificial, machine learning y deep learning. Estos enfoques están orientados tanto a mejorar las técnicas existentes como a utilizar y aplicar estas innovaciones en el procesamiento de datos de señales EEG, lo que señala un horizonte prometedor para el avance en este campo interdisciplinario.</p>
+
+<p>Por otro lado, la preeminencia de investigaciones enfocadas en la aplicación de métodos y técnicas de ingeniería y computación en el procesamiento de señales EEG, como vemos en Scopus, refleja la creciente intersección entre disciplinas. Este enfoque interdisciplinario es fundamental para abordar los desafíos en neurociencia y salud cerebral, ya que permite aprovechar tanto los avances tecnológicos como la comprensión de los procesos neuronales. Al explorar cómo estas técnicas pueden aplicarse para mejorar el diagnóstico, tratamiento y comprensión de trastornos neurológicos, los investigadores están allanando el camino hacia soluciones innovadoras y más efectivas. Este enfoque no solo amplía nuestro entendimiento de la complejidad del cerebro humano, sino que también impulsa el desarrollo de tecnologías prometedoras que tienen el potencial de transformar la atención médica y mejorar la calidad de vida de las personas.</p>
+
+<h2>Ejemplos Representativos</h2>
+
+<h3>Web Of Science:</h3>
+<ul>
+    <li><a href="https://www.webofscience.com/wos/alldb/full-record/WOS:000849263500011">Zhong, P., Wang, D., & Miao, C. (2020). EEG-based emotion recognition using regularized graph neural networks. IEEE Transactions on Affective Computing, 13(3), 1290-1301.</a></li>
+    <li><a href="https://www.webofscience.com/wos/alldb/full-record/WOS:000766268600034">Giannakakis, G., et al. (2019). Review on psychological stress detection using biosignals. IEEE Transactions on Affective Computing, 13(1), 440-460.</a></li>
+    <li><a href="https://www.webofscience.com/wos/alldb/full-record/WOS:000988498100001">Bairagi, V. K., & Elgandelwar, S. M. (2023). Early diagnosis of Alzheimer disease using EEG signals: the role of pre-processing. International Journal of Biomedical Engineering and Technology, 41(4), 317-339.</a></li>
+    <li><a href="https://www.webofscience.com/wos/alldb/full-record/WOS:000776483700014">Troller-Renfree, S. V., et al. (2022). The impact of a poverty reduction intervention on infant brain activity. Proceedings of the National Academy of Sciences, 119(5), e2115649119.</a></li>
+    <li><a href="https://www.webofscience.com/wos/alldb/full-record/WOS:000804643000001">Li, Y., et al. (2019). From regional to global brain: A novel hierarchical spatial-temporal neural network model for EEG emotion recognition. IEEE Transactions on Affective Computing, 13(2), 568-578.</a></li>
+</ul>
+
+<h3>Scopus:</h3>
+<ul>
+    <li><a href="https://ieeexplore.ieee.org/document/9751224">Cheng, B., et al. (2022). Measuring and computing cognitive statuses of construction workers based on electroencephalogram: a critical review. IEEE Transactions on Computational Social Systems, 9(6), 1644-1659.</a></li>
+    <li><a href="https://www.sciencedirect.com/science/article/pii/S1364661321002928/pdfft?md5=221eede45541d52a2aba1d502d154ede&pid=1-s2.0-S1364661321002928-main.pdf">Wolff, A., et al. (2022). Intrinsic neural timescales: temporal integration and segregation. Trends in Cognitive Sciences, 26(2), 159-173.</a></li>
+    <li><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9845479">Xie, J., et al. (2022). A transformer-based approach combining deep learning network and spatial-temporal information for raw EEG classification. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 30, 2126-2136.</a></li>
+    <li><a href="https://www.mdpi.com/1424-8220/22/8/2976">Algarni, M., et al. (2022). Deep learning-based approach for emotion recognition using electroencephalography (EEG) signals using bi-directional long short-term memory (Bi-LSTM). Sensors, 22(8), 2976.</a></li>
+</ul>
+
+<h3>Dialnet:</h3>
+<ul>
+    <li><a href="https://www.sciencedirect.com/science/article/pii/S1697260022000515">Luo, X., Che, X., & Li, H. (2023). Concurrent TMS-EEG and EEG reveal neuroplastic and oscillatory changes associated with self-compassion and negative emotions. International Journal of Clinical and Health Psychology, 23(1), 100343.</a></li>
+    <li><a href="https://digibug.ugr.es/bitstream/handle/10481/80006/101693%281%29.pdf?sequence=4&isAllowed=y">Pérez Valero, E. (2023). Automated Detection of Alzheimer's disease and other neurophysiological applications based on EEG.</a></li>
+    <li><a href="https://revistas.eia.edu.co/index.php/reveia/article/download/1670/1558">Cid, F. M., et al. (2023). Análisis no-lineal de la onda gamma del EEG en una prueba de atención e inhibición. Revista EIA, 20(40), 4007-pp.</a></li>
+    <li><a href="https://digital.csic.es/bitstream/10261/284667/1/EEG_data_for_user_authentication.pdf">Hernández-Álvarez, L., et al. (2022). EEG Data for User Authentication with Multi-Class and One-Class Classifiers.</a></li>
+</ul>
+
+<h2>Enfoque en Deep Learning</h2>
+
+<p>Concluyendo este estudio del arte en el procesamiento de señales EEG, y centrándonos en el uso del deep learning que constituye el foco de este TFG, es relevante referenciar el artículo de Yannick Roy <a href="https://iopscience.iop.org/article/10.1088/1741-2552/ab260c/pdf">"Deep learning-based electroencephalography analysis: a systematic review" (2019)</a>. Este estudio ofrece una visión exhaustiva de las investigaciones relacionadas con el procesamiento de EEG mediante tecnologías de deep learning. En este contexto, se identifica una amplia proliferación de estudios que demuestran cómo el deep learning ha sido probado en los principales campos de aplicación del análisis de datos del EEG, destacando la prevalencia de modelos profundos (deep models). Aunque aún no existe una arquitectura dominante claramente establecida, se observa que muchos enfoques aplicados al EEG han sido directamente adaptados de aplicaciones anteriores, como la visión por computadora. Por lo tanto, las convolutional neural networks (CNN) emergen como la arquitectura más comúnmente empleada, aunque también se recurre con frecuencia a autocodificadores y redes recurrentes. Estos hallazgos subrayan la relevancia y la versatilidad del deep learning en el análisis de señales EEG, ofreciendo nuevas posibilidades para mejorar la eficacia y la precisión en diversas aplicaciones de esta disciplina.</p>
+
+<img src="../figs/eeg_process_deep_learning.png" alt="Análisis de Deep Learning en EEG">
+
+<p>En la imagen se observan los resultados del estudio en el que se identifica que el 40% de los artículos utilizaron CNNs, mientras que las RNNs y los autocodificadores fueron la elección arquitectónica de alrededor del 13% de los trabajos, respectivamente. Además, las combinaciones de CNNs y RNNs se utilizaron en el 7% de los estudios. La profundidad de las arquitecturas utilizadas en DL-EEG sugiere que los modelos menos profundos pueden lograr un mejor rendimiento. La mayoría de los estudios seleccionados (128) utilizaron arquitecturas con un máximo de 10 capas, lo que sugiere que los modelos menos profundos podrían ser más efectivos en este contexto.</p>
+
 
 <h2>Tecnologías</h2>
 
