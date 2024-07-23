@@ -4,6 +4,207 @@
     </a>
 </p>
 <hr class="custom-hr">
+
+<h1>Análisis de Aplicaciones Similares</h1>
+
+<p>
+    La convergencia entre la neurociencia computacional y cognitiva, junto con la ingeniería de sistemas, ha generado avances significativos en el procesamiento de señales EEG (electroencefalografía). Este campo interdisciplinario ha explorado una variedad de técnicas, como el Reservoir Computing (RC), las redes neuronales profundas (DeepNN) y el aprendizaje automático (ML), para abordar una amplia gama de objetivos cognitivos y clínicos.
+</p>
+
+<p>
+    Esta colaboración entre disciplinas no solo ha permitido avanzar en la comprensión de la actividad cerebral, sino que también ha impulsado el desarrollo de tecnologías innovadoras. Además, esta simbiosis ha promovido un flujo bidireccional de conocimientos, donde los avances tecnológicos informan y enriquecen nuestra comprensión de la neurociencia, mientras que los descubrimientos neurocientíficos inspiran nuevas aplicaciones y enfoques en ingeniería y computación.
+</p>
+
+<p>
+    Para contextualizar aún más el panorama, iniciaremos un breve estudio bibliométrico sobre la neurociencia y el procesamiento de señales fisiológicas EEG utilizando diversas tecnologías. A lo largo de las últimas décadas, ha habido un crecimiento significativo en la investigación en este campo, como lo demuestran los numerosos estudios publicados en revistas especializadas y conferencias científicas. El análisis de la literatura científica revela una tendencia ascendente en la cantidad de publicaciones relacionadas con el uso de EEG en el estudio del cerebro humano y sus funciones cognitivas.
+</p>
+
+<p>
+    Dentro de esta área, se observa un interés particular en la detección de emociones, la interpretación de la actividad cerebral, el análisis de la intención o la interconexión y actividad entre las redes neuronales y circuitos corticales, así como su capacidad de plasticidad intrínseca, entre otros aspectos relevantes para comprender la mente humana. Estas líneas de investigación han sido impulsadas por avances en técnicas de procesamiento de señales, las redes neuronales profundas y el aprendizaje automático, que han permitido una exploración más profunda de la información contenida en las señales EEG.
+</p>
+
+<p>
+    El pequeño estudio bibliométrico sobre el procesamiento de señales fisiológicas EEG con diversas tecnologías a lo largo de las últimas décadas estará orientado a analizar la evolución temporal y número de investigaciones en dicho campo, así como su clasificación en diferentes áreas y enfoques de conocimiento y las zonas y áreas geográficas donde se producen mayor número de investigaciones.
+</p>
+
+<p>
+    Para llevar a cabo este estudio, utilizaremos las siguientes bases de datos:
+</p>
+
+<ul>
+    <li><strong>Web of Science:</strong> Esta plataforma proporciona acceso a una amplia colección de revistas académicas y científicas. Permite realizar búsquedas por términos de autor, palabras clave y más, y ofrece herramientas para el análisis bibliométrico.</li>
+    <li><strong>Scopus:</strong> Es una base de datos multidisciplinaria que cubre una amplia gama de áreas temáticas, incluyendo ciencia, tecnología, medicina, ciencias sociales y más. Ofrece herramientas de análisis bibliométrico y permite realizar búsquedas avanzadas.</li>
+    <li><strong>Dialnet:</strong> Es una plataforma que ofrece acceso a una amplia gama de contenidos científicos en español, siendo útil para encontrar artículos publicados en revistas españolas y latinoamericanas.</li>
+</ul>
+
+<p>
+    Además, utilizaremos términos de búsqueda relevantes que abarquen nuestras áreas de interés clínico y tecnológico. Por ejemplo, incluiremos términos como "EEG", "EEG processing", "EEG cognitive neuroscience", "EEG neural network", "EEG deep learning", "cognitive EEG", "cortical EEG" para el aspecto clínico.
+</p>
+
+<p>
+    Una vez obtenidos los resultados de la búsqueda, analizaremos los resultados para identificar tendencias temporales y patrones en la investigación, utilizando herramientas de análisis bibliométrico que aportan cada una de las web's indiciadas para visualizar los datos de manera efectiva y obtener información significativa.
+</p>
+
+<p>
+    Finalmente, compararemos los resultados obtenidos de las diferentes bases de datos para identificar posibles discrepancias o áreas de solapamiento, lo que nos permitirá tener una visión más completa del panorama de investigación en nuestro campo de interés. Los grados que obtendremos estarán relacionados con las citaciones y la concurrencia de palabras clave. Para el análisis bibliométrico, hemos utilizado diferentes herramientas que nos proporciona las mismas bases de datos de Web Of Science, Scopus y Google Scholar para poder acceder a otras bases de datos científicas.
+</p>
+
+<h2>Resultados de la Búsqueda en Web Of Science</h2>
+
+<p>
+    Con los términos de búsqueda {EEG process y EEG cognitive neuroscience} obtenemos 65,206 resultados desde 2000 hasta 2024. (búsqueda: 6/mayo/2024)
+</p>
+
+<p>
+    Se observa una tendencia general creciente en el número de investigaciones en "EEG process" a lo largo de los años, lo que sugiere un aumento en el interés y la actividad de investigación en esta área. A partir del año 2010, se ha registrado un incremento más notable en el número de publicaciones en "EEG process". Este período coincide con avances tecnológicos significativos en la captura y análisis de señales EEG, así como con un mayor interés en la neurociencia cognitiva y la aplicación de EEG en diversas áreas, como la medicina, la psicología y la neurociencia. Es particularmente notable el aumento en el número de publicaciones en los últimos años, destacándose los incrementos considerables en 2023 y 2024. Estos incrementos podrían indicar un mayor enfoque en esta área de investigación y posiblemente avances significativos en tecnologías relacionadas con EEG.
+</p>
+
+<figure>
+    <img src="https://drive.google.com/uc?id=1J0Ew3wa9PjH0nd4wljEDGF2DQEpEuhs4" alt="Tendencia Temporal EEG Processing">
+    <figcaption>Figura 1: Tendencia temporal: EEG processing. (WoS)</figcaption>
+</figure>
+
+<p>
+    Los artículos representan el tipo de documento más común en las investigaciones sobre "EEG process", constituyendo aproximadamente el 73.08% del total de documentos. Esto indica que la mayoría de las investigaciones en esta área son presentadas en forma de artículos científicos. El segundo tipo de documento más común es "Other" (Otros), que representa alrededor del 30.54% del total de documentos. Este tipo de categoría generalmente incluye una variedad de formatos, como presentaciones, informes técnicos, cartas, entre otros. Las reuniones también representan un porcentaje significativo de los documentos, con un 25.36% del total. Esto sugiere que las conferencias y reuniones científicas son importantes para la difusión de investigaciones relacionadas con "EEG process". Las tesis de doctorado representan el 3.17% del total de documentos, lo que indica la contribución de investigaciones académicas en profundidad a la literatura sobre "EEG process". Por último, los libros constituyen el 1.12% del total de documentos. Aunque menos comunes que los artículos, los libros pueden ser importantes para proporcionar una visión más completa y detallada sobre temas relacionados con "EEG process".
+</p>
+
+<table>
+    <caption>Tipo de Documento. (WoS)</caption>
+    <thead>
+        <tr>
+            <th>Tipo de Documento</th>
+            <th>Recuento de Documentos (% de 65,195)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Article</td>
+            <td>47,643 (73.078%)</td>
+        </tr>
+        <tr>
+            <td>Other</td>
+            <td>19,907 (30.535%)</td>
+        </tr>
+        <tr>
+            <td>Meeting</td>
+            <td>16,536 (25.364%)</td>
+        </tr>
+        <tr>
+            <td>Review Article</td>
+            <td>3,307 (5.072%)</td>
+        </tr>
+        <tr>
+            <td>Awarded Grant</td>
+            <td>2,949 (4.523%)</td>
+        </tr>
+        <tr>
+            <td>Dissertation Thesis</td>
+            <td>2,069 (3.174%)</td>
+        </tr>
+        <tr>
+            <td>Abstract</td>
+            <td>1,708 (2.620%)</td>
+        </tr>
+        <tr>
+            <td>Clinical Trial</td>
+            <td>1,467 (2.250%)</td>
+        </tr>
+        <tr>
+            <td>Book</td>
+            <td>733 (1.124%)</td>
+        </tr>
+        <tr>
+            <td>Case Report</td>
+            <td>575 (0.882%)</td>
+        </tr>
+    </tbody>
+</table>
+
+<p>
+    El análisis de las áreas de investigación relacionadas con "EEG process" revela un enfoque predominante en las neurociencias y la neurología, seguido de cerca por las ciencias de la computación y la ingeniería. Estos hallazgos subrayan la importancia del estudio de la actividad cerebral y su aplicación en una variedad de campos, desde el diagnóstico médico hasta la comprensión del comportamiento humano. Además, la integración de técnicas de imagen médica con la EEG y el énfasis en el modelado computacional y el análisis matemático reflejan la naturaleza interdisciplinaria de la investigación en esta área. Este panorama diverso demuestra el continuo interés y la amplia aplicación de la electroencefalografía en la ciencia y la medicina contemporáneas.
+</p>
+
+<table>
+    <caption>Áreas de Conocimiento. (WoS)</caption>
+    <thead>
+        <tr>
+            <th>Área de Investigación</th>
+            <th>Recuento de Documentos (% de 65,195)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Neurosciences Neurology</td>
+            <td>51,641 (79.210%)</td>
+        </tr>
+        <tr>
+            <td>Computer Science</td>
+            <td>33,204 (50.930%)</td>
+        </tr>
+        <tr>
+            <td>Engineering</td>
+            <td>32,400 (49.697%)</td>
+        </tr>
+        <tr>
+            <td>Radiology Nuclear Medicine Medical Imaging</td>
+            <td>31,437 (48.220%)</td>
+        </tr>
+        <tr>
+            <td>Mathematical Computational Biology</td>
+            <td>27,990 (42.933%)</td>
+        </tr>
+        <tr>
+            <td>Behavioral Sciences</td>
+            <td>23,667 (36.302%)</td>
+        </tr>
+        <tr>
+            <td>Communication</td>
+            <td>22,608 (34.678%)</td>
+        </tr>
+        <tr>
+            <td>Psychology</td>
+            <td>21,867 (33.541%)</td>
+        </tr>
+        <tr>
+            <td>Mathematics</td>
+            <td>20,288 (31.119%)</td>
+        </tr>
+        <tr>
+            <td>Science Technology Other Topics</td>
+            <td>12,882 (19.759%)</td>
+        </tr>
+        <tr>
+            <td>Physiology</td>
+            <td>6,735 (10.331%)</td>
+        </tr>
+        <tr>
+            <td>Psychiatry</td>
+            <td>6,269 (9.616%)</td>
+        </tr>
+        <tr>
+            <td>Pediatrics</td>
+            <td>6,099 (9.355%)</td>
+        </tr>
+        <tr>
+            <td>Ophthalmology</td>
+            <td>5,694 (8.734%)</td>
+        </tr>
+        <tr>
+            <td>Instruments Instrumentation</td>
+            <td>4,895 (7.508%)</td>
+        </tr>
+        <tr>
+            <td>Automation Control Systems</td>
+            <td>4,438 (6.807%)</td>
+        </tr>
+    </tbody>
+</table>
+
+<figure>
+    <img src="https://drive.google.com/uc?id=1D1avbsTXbndhxx2Je0ZoUNfyxurpB7Uu" alt="Dominio de Estudio EEG">
+    <figcaption>Figura 2: Dominio de Estudio. (WoS)</figcaption>
+</figure>
+
 <p>
     En cuanto al objetivo del estudio aplicando el procesado de señales EEG, los resultados muestran una variedad de conceptos principales relacionados con dicha investigación. Entre los conceptos más prominentes se encuentran la "Neural Coordination", "Nervous System", "Methods And Techniques" y "Human Medicine Medical Sciences". Estos hallazgos reflejan un enfoque diverso que abarca desde aspectos fundamentales de la fisiología neural hasta aplicaciones prácticas en medicina. La presencia significativa de términos como "Computational Biology", "Models And Simulations" y "Mathematical Biology" sugiere un interés creciente en enfoques computacionales y modelado matemático para comprender y analizar las señales EEG. Además, la inclusión de conceptos como "Behavior", "Psychiatry" y "Pediatrics" resalta la importancia de considerar aspectos clínicos y conductuales en la investigación de EEG. En resumen, estos resultados destacan la interdisciplinariedad y la amplitud de aplicaciones de la electroencefalografía, abarcando desde la investigación básica hasta la práctica clínica en una variedad de campos científicos y médicos.
 </p>
