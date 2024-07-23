@@ -749,13 +749,10 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
  
  
 
- <h1>Dialnet - Análisis de Investigaciones sobre EEG</h1>
-
-    <h2>Resumen de Resultados</h2>
-    <p>Con los términos de búsqueda <strong>EEG</strong> obtenemos <strong>1.428 resultados desde 2020 hasta 2024</strong> (búsqueda: 6/mayo/2024).</p>
-
-    <h2>Análisis Temporal de Investigaciones</h2>
-    <p>El análisis de las investigaciones encontradas sobre EEG en Dialnet revela una tendencia creciente en el número de publicaciones a lo largo de las últimas décadas. Con un total de 294 investigaciones en la última década (2020-2029), se observa un claro interés y actividad en este campo durante los años más recientes. Este aumento es aún más pronunciado al considerar el período de 2010 a 2019, con un total de 726 investigaciones. A medida que retrocedemos en el tiempo, el número de investigaciones disminuye gradualmente, pero aún así se mantienen cifras significativas, con 281 investigaciones en la década de 2000-2009 y 78 investigaciones en la década de 1990-1999. Estos hallazgos sugieren un interés continuo y sostenido en la investigación en el campo de EEG a lo largo de los años. Aunque las cifras son menores en décadas anteriores, como en la década de 1980-1989 (29 investigaciones), la década de 1970-1979 (10 investigaciones), y períodos anteriores, la presencia de investigaciones demuestra un interés temprano en el estudio de EEG y su aplicación en diversas áreas de la ciencia y la medicina. En resumen, los datos de Dialnet reflejan un crecimiento constante en la investigación sobre EEG a lo largo del tiempo, destacando su importancia continua en la comunidad académica y científica.</p>
+<h1>Dialnet - Análisis de Investigaciones sobre EEG</h1>
+<p>Con los términos de búsqueda <strong>EEG</strong> obtenemos <strong>1.428 resultados desde 2020 hasta 2024</strong> (búsqueda: 6/mayo/2024).</p>
+<h2>Análisis Temporal de Investigaciones</h2>
+<p>El análisis de las investigaciones encontradas sobre EEG en Dialnet revela una tendencia creciente en el número de publicaciones a lo largo de las últimas décadas. Con un total de 294 investigaciones en la última década (2020-2029), se observa un claro interés y actividad en este campo durante los años más recientes. Este aumento es aún más pronunciado al considerar el período de 2010 a 2019, con un total de 726 investigaciones. A medida que retrocedemos en el tiempo, el número de investigaciones disminuye gradualmente, pero aún así se mantienen cifras significativas, con 281 investigaciones en la década de 2000-2009 y 78 investigaciones en la década de 1990-1999. Estos hallazgos sugieren un interés continuo y sostenido en la investigación en el campo de EEG a lo largo de los años. Aunque las cifras son menores en décadas anteriores, como en la década de 1980-1989 (29 investigaciones), la década de 1970-1979 (10 investigaciones), y períodos anteriores, la presencia de investigaciones demuestra un interés temprano en el estudio de EEG y su aplicación en diversas áreas de la ciencia y la medicina. En resumen, los datos de Dialnet reflejan un crecimiento constante en la investigación sobre EEG a lo largo del tiempo, destacando su importancia continua en la comunidad académica y científica.</p>
 <div align="center"> 
     <table>
         <caption>Número de investigaciones sobre EEG en Dialnet por período</caption>
