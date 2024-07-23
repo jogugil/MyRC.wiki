@@ -720,9 +720,11 @@ El análisis de los tipos de documentos en Scopus revela que la mayoría de la i
 El análisis del área de investigación en Scopus muestra que la mayoría de los documentos sobre el procesamiento de señales EEG se encuentran dentro del campo de la neurociencia, representando aproximadamente el 21.1\% del total. Esto refleja el enfoque principal en comprender la actividad cerebral y sus aplicaciones clínicas y científicas. La medicina es otro campo importante, con aproximadamente el 16.7\% del total de documentos, lo que resalta la relevancia de la EEG en el diagnóstico y tratamiento de diversas condiciones médicas. La informática y la ingeniería también son áreas destacadas, representando el 14.9\% y el 13.0\% del total respectivamente, lo que refleja el papel crucial de la tecnología y el desarrollo de algoritmos en el análisis de señales EEG. La psicología, la bioquímica y la biología molecular también muestran una presencia significativa en la investigación en EEG, destacando la interdisciplinariedad de este campo y su impacto en diversas áreas del conocimiento.
 </p>
  
+ 
+
 <div align="center">
 <figure>
-    <img src="https://github.com/user-attachments/assets/5f502cba-f7af-42f4-b3b4-ac23abf76b7" alt="Área de Investigación. (Scopus)">
+    <img src="https://github.com/user-attachments/assets/ea6860ea-d1e2-4f2c-a7fb-a7f33a3207ed" alt="Área de Investigación. (Scopus)">
     <figcaption>Figura 6: Área de Investigación. (Scopus)</figcaption>
 </figure>
 </div>
