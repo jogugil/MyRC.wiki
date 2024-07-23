@@ -5,6 +5,223 @@
 </p>
 <hr class="custom-hr">
 
+<p>
+    Si a estas áreas de investigación le añadimos los conceptos clave y dominios, nos encontramos con una conexión profunda entre los dominios de investigación y los principales conceptos en el campo de estudio. Las Neurociencias y la Neurología, por ejemplo, son áreas prominentes que se encuentran principalmente en los dominios de Ciencia y Tecnología, así como en Ciencias de la Vida y Biomedicina. Esto se refleja en conceptos clave como la Coordinación Neural, el Sistema Nervioso y la Neurología, que ocupan un lugar destacado en la investigación.
+</p>
+
+<p>
+    Por otro lado, áreas como la Informática, la Ingeniería y la Biología Computacional, que también tienen una presencia significativa en los dominios de investigación, están relacionadas con conceptos como Técnicas y Métodos, y Biología Computacional. Estos resultados subrayan la estrecha interrelación entre las áreas de investigación y los conceptos fundamentales que sustentan la investigación en el campo.
+</p>
+
+<p>
+    Además, la presencia de disciplinas como las Ciencias Sociales, las Ciencias Físicas y las Humanidades también destaca la naturaleza multidisciplinaria de la investigación en este campo. Estas disciplinas pueden contribuir con perspectivas únicas y métodos de análisis que enriquecen la comprensión global de los fenómenos estudiados.
+</p>
+
+<h3>Tabla 1: Dominios de Investigación. (WoS)</h3>
+<table>
+    <caption>Dominios de Investigación. (WoS)</caption>
+    <thead>
+        <tr>
+            <th>Research Domains</th>
+            <th>Record Count</th>
+            <th>% of 11,215</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Science Technology</td>
+            <td>10,633</td>
+            <td>94.811%</td>
+        </tr>
+        <tr>
+            <td>Life Sciences Biomedicine</td>
+            <td>10,078</td>
+            <td>89.862%</td>
+        </tr>
+        <tr>
+            <td>Social Sciences</td>
+            <td>7,587</td>
+            <td>67.650%</td>
+        </tr>
+        <tr>
+            <td>Technology</td>
+            <td>6,709</td>
+            <td>59.822%</td>
+        </tr>
+        <tr>
+            <td>Physical Sciences</td>
+            <td>3,662</td>
+            <td>32.653%</td>
+        </tr>
+        <tr>
+            <td>Arts Humanities</td>
+            <td>140</td>
+            <td>1.248%</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Tabla 2: Principales Conceptos. (WoS)</h3>
+<table>
+    <caption>Principales Conceptos. (WoS)</caption>
+    <thead>
+        <tr>
+            <th>Major Concepts</th>
+            <th>Record Count</th>
+            <th>% of 11,215</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Methods And Techniques</td>
+            <td>1,739</td>
+            <td>15.506%</td>
+        </tr>
+        <tr>
+            <td>Neural Coordination</td>
+            <td>1,590</td>
+            <td>14.177%</td>
+        </tr>
+        <tr>
+            <td>Human Medicine Medical Sciences</td>
+            <td>1,412</td>
+            <td>12.590%</td>
+        </tr>
+        <tr>
+            <td>Nervous System</td>
+            <td>1,402</td>
+            <td>12.501%</td>
+        </tr>
+        <tr>
+            <td>Neurology</td>
+            <td>1,122</td>
+            <td>10.004%</td>
+        </tr>
+        <tr>
+            <td>Computational Biology</td>
+            <td>942</td>
+            <td>8.399%</td>
+        </tr>
+        <tr>
+            <td>Behavior</td>
+            <td>803</td>
+            <td>7.160%</td>
+        </tr>
+        <tr>
+            <td>Psychiatry</td>
+            <td>660</td>
+            <td>5.885%</td>
+        </tr>
+        <tr>
+            <td>Models And Simulations</td>
+            <td>474</td>
+            <td>4.226%</td>
+        </tr>
+        <tr>
+            <td>Mathematical Biology</td>
+            <td>292</td>
+            <td>2.604%</td>
+        </tr>
+        <tr>
+            <td>Computer Applications</td>
+            <td>279</td>
+            <td>2.488%</td>
+        </tr>
+        <tr>
+            <td>Pediatrics</td>
+            <td>247</td>
+            <td>2.202%</td>
+        </tr>
+        <tr>
+            <td>Medical Sciences</td>
+            <td>222</td>
+            <td>1.979%</td>
+        </tr>
+        <tr>
+            <td>Allied Medical Sciences</td>
+            <td>166</td>
+            <td>1.480%</td>
+        </tr>
+        <tr>
+            <td>Sensory Reception</td>
+            <td>166</td>
+            <td>1.480%</td>
+        </tr>
+        <tr>
+            <td>Pharmacology</td>
+            <td>157</td>
+            <td>1.400%</td>
+        </tr>
+        <tr>
+            <td>Biochemistry And Molecular Biophysics</td>
+            <td>132</td>
+            <td>1.177%</td>
+        </tr>
+        <tr>
+            <td>Radiology</td>
+            <td>130</td>
+            <td>1.159%</td>
+        </tr>
+        <tr>
+            <td>Sense Organs</td>
+            <td>115</td>
+            <td>1.025%</td>
+        </tr>
+        <tr>
+            <td>Cardiovascular Medicine</td>
+            <td>89</td>
+            <td>0.794%</td>
+        </tr>
+        <tr>
+            <td>Equipment Apparatus Devices And Instrumentation</td>
+            <td>87</td>
+            <td>0.776%</td>
+        </tr>
+        <tr>
+            <td>Communication</td>
+            <td>81</td>
+            <td>0.722%</td>
+        </tr>
+        <tr>
+            <td>Linguistics</td>
+            <td>64</td>
+            <td>0.571%</td>
+        </tr>
+        <tr>
+            <td>Clinical Chemistry</td>
+            <td>61</td>
+            <td>0.544%</td>
+        </tr>
+        <tr>
+            <td>Clinical Immunology</td>
+            <td>59</td>
+            <td>0.526%</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Scopus</h3>
+<p>
+    Con los términos de búsqueda <em>{EEG process y EEG cognitive neuroscience}</em> <strong>obtenemos 19,053 resultados desde 2000 hasta 2024.</strong> (búsqueda: 6/mayo/2024)
+</p>
+
+<p>
+    El análisis de la cantidad de investigaciones sobre el procesamiento de señales EEG a lo largo de los años en Scopus muestra un claro incremento en el número de documentos publicados. Desde el año 2000 hasta el 2024, se observa una tendencia general de crecimiento, con algunos picos en ciertos años. Por ejemplo, en los últimos años, como 2023 y 2024, se evidencia un aumento considerable en comparación con años anteriores. Este aumento progresivo puede indicar un mayor interés y actividad de investigación en esta área específica.
+</p>
+
+<p>
+    Además, el hecho de que se haya producido un incremento notable en la cantidad de documentos a partir de cierto punto en el tiempo, como a partir del año 2010, sugiere que ha habido un cambio significativo en la dinámica de investigación relacionada con el procesamiento de señales EEG. Esto podría estar influenciado por avances tecnológicos, cambios en las metodologías de investigación, o una mayor disponibilidad de datos y recursos para los investigadores.
+</p>
+
+<figure>
+    <img src="https://drive.google.com/uc?id=1J0Ew3wa9PjH0nd4wljEDGF2DQEpEuhs4" alt="Publicaciones EEG en Scopus">
+    <figcaption>Figura 1: Publicaciones EEG en Scopus (2000-2024)</figcaption>
+</figure>
+
+<p>
+    Se puede observar que la publicación de artículos en el campo del procesamiento de señales EEG ha crecido significativamente desde el año 2000. La gráfica muestra una tendencia creciente en el número de documentos, especialmente en los últimos años, lo que indica un aumento en la actividad de investigación en este campo.
+</p>
+
 <h1>Análisis de los Últimos Tres Años en el Procesamiento de Señales EEG</h1>
 
 <p>El análisis de los últimos tres años, en cada una de las bases de datos estudiadas, revela una diversidad de enfoques en la investigación sobre señales EEG. Los ejemplos más comunes muestran un interés multifacético: por un lado, la comprensión de estas señales y la interconexión de las redes neuronales, lo que sugiere un impulso hacia una comprensión más profunda de los procesos cerebrales subyacentes. Por otro lado, se observa una búsqueda de mejoras en la comprensión y el tratamiento de ciertas enfermedades y situaciones clínicas, lo que refleja un compromiso con la aplicación práctica de la investigación EEG en el ámbito médico. Además, se destaca el creciente uso y exploración de la computación basada en métodos de inteligencia artificial, machine learning y deep learning. Estos enfoques están orientados tanto a mejorar las técnicas existentes como a utilizar y aplicar estas innovaciones en el procesamiento de datos de señales EEG, lo que señala un horizonte prometedor para el avance en este campo interdisciplinario.</p>
