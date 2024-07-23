@@ -58,12 +58,12 @@
 <p>
     Se observa una tendencia general creciente en el número de investigaciones en "EEG process" a lo largo de los años, lo que sugiere un aumento en el interés y la actividad de investigación en esta área. A partir del año 2010, se ha registrado un incremento más notable en el número de publicaciones en "EEG process". Este período coincide con avances tecnológicos significativos en la captura y análisis de señales EEG, así como con un mayor interés en la neurociencia cognitiva y la aplicación de EEG en diversas áreas, como la medicina, la psicología y la neurociencia. Es particularmente notable el aumento en el número de publicaciones en los últimos años, destacándose los incrementos considerables en 2023 y 2024. Estos incrementos podrían indicar un mayor enfoque en esta área de investigación y posiblemente avances significativos en tecnologías relacionadas con EEG.
 </p>
- 
+<div align="center"> 
 <figure>
     <img src="https://github.com/user-attachments/assets/38c29c92-3409-4ea7-97fb-f1903b786ecd" alt="Tendencia Temporal EEG Processing">
-    <figcaption  align="center">Figura 1: Tendencia temporal: EEG processing. (WoS)</figcaption>
+    <figcaption>Figura 1: Tendencia temporal: EEG processing. (WoS)</figcaption>
 </figure>
-
+</div >
 <p>
     Los artículos representan el tipo de documento más común en las investigaciones sobre "EEG process", constituyendo aproximadamente el 73.08% del total de documentos. Esto indica que la mayoría de las investigaciones en esta área son presentadas en forma de artículos científicos. El segundo tipo de documento más común es "Other" (Otros), que representa alrededor del 30.54% del total de documentos. Este tipo de categoría generalmente incluye una variedad de formatos, como presentaciones, informes técnicos, cartas, entre otros. Las reuniones también representan un porcentaje significativo de los documentos, con un 25.36% del total. Esto sugiere que las conferencias y reuniones científicas son importantes para la difusión de investigaciones relacionadas con "EEG process". Las tesis de doctorado representan el 3.17% del total de documentos, lo que indica la contribución de investigaciones académicas en profundidad a la literatura sobre "EEG process". Por último, los libros constituyen el 1.12% del total de documentos. Aunque menos comunes que los artículos, los libros pueden ser importantes para proporcionar una visión más completa y detallada sobre temas relacionados con "EEG process".
 </p>
