@@ -61,14 +61,14 @@
  
 <figure>
     <img src="https://github.com/user-attachments/assets/38c29c92-3409-4ea7-97fb-f1903b786ecd" alt="Tendencia Temporal EEG Processing">
-    <figcaption>Figura 1: Tendencia temporal: EEG processing. (WoS)</figcaption>
+    <figcaption  align="center">Figura 1: Tendencia temporal: EEG processing. (WoS)</figcaption>
 </figure>
 
 <p>
     Los artículos representan el tipo de documento más común en las investigaciones sobre "EEG process", constituyendo aproximadamente el 73.08% del total de documentos. Esto indica que la mayoría de las investigaciones en esta área son presentadas en forma de artículos científicos. El segundo tipo de documento más común es "Other" (Otros), que representa alrededor del 30.54% del total de documentos. Este tipo de categoría generalmente incluye una variedad de formatos, como presentaciones, informes técnicos, cartas, entre otros. Las reuniones también representan un porcentaje significativo de los documentos, con un 25.36% del total. Esto sugiere que las conferencias y reuniones científicas son importantes para la difusión de investigaciones relacionadas con "EEG process". Las tesis de doctorado representan el 3.17% del total de documentos, lo que indica la contribución de investigaciones académicas en profundidad a la literatura sobre "EEG process". Por último, los libros constituyen el 1.12% del total de documentos. Aunque menos comunes que los artículos, los libros pueden ser importantes para proporcionar una visión más completa y detallada sobre temas relacionados con "EEG process".
 </p>
-
-<table aling ="center">
+<div align="center">
+<table  >
     <caption>Tipo de Documento. (WoS)</caption>
     <thead>
         <tr>
@@ -119,7 +119,7 @@
         </tr>
     </tbody>
 </table>
-
+</div>
 <p>
     El análisis de las áreas de investigación relacionadas con "EEG process" revela un enfoque predominante en las neurociencias y la neurología, seguido de cerca por las ciencias de la computación y la ingeniería. Estos hallazgos subrayan la importancia del estudio de la actividad cerebral y su aplicación en una variedad de campos, desde el diagnóstico médico hasta la comprensión del comportamiento humano. Además, la integración de técnicas de imagen médica con la EEG y el énfasis en el modelado computacional y el análisis matemático reflejan la naturaleza interdisciplinaria de la investigación en esta área. Este panorama diverso demuestra el continuo interés y la amplia aplicación de la electroencefalografía en la ciencia y la medicina contemporáneas.
 </p>
