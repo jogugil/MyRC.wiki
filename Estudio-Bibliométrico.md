@@ -708,12 +708,14 @@
 El análisis de los tipos de documentos en Scopus revela que la mayoría de la investigación sobre el procesamiento de señales EEG se publica en forma de artículos científicos, representando aproximadamente el 68.3\% del total. Esto subraya la importancia de la investigación original y la contribución al avance del conocimiento en este campo. Los documentos tipo "Conference Paper" también son significativos, representando aproximadamente el 21.4\% del total, lo que indica la relevancia de las conferencias y reuniones científicas como plataformas para la presentación y discusión de hallazgos en este campo. Las revisiones (reviews) constituyen otro tipo de documento importante, representando alrededor del 5.2\% del total, lo que demuestra el interés por la síntesis y evaluación crítica de la literatura existente sobre el tema. En menor medida, se encuentran los capítulos de libros, las revisiones de conferencias y otros tipos de documentos, lo que refleja la diversidad de formatos utilizados para comunicar y compartir conocimientos en el ámbito del procesamiento de señales EEG.
  
 </p>
+
 <div align="center">
 <figure>
     <img src="https://github.com/user-attachments/assets/26c84056-ac08-4ceb-9710-02ca1275e752a" alt="Tipo de documento. (Scopus)">
-    <figcaption>Figura 4: Tipo de documento. (Scopus)</figcaption>
+    <figcaption>Figura 5: Tipo de documento. (Scopus)</figcaption>
 </figure>
 </div>
+
 <p>
 El análisis del área de investigación en Scopus muestra que la mayoría de los documentos sobre el procesamiento de señales EEG se encuentran dentro del campo de la neurociencia, representando aproximadamente el 21.1\% del total. Esto refleja el enfoque principal en comprender la actividad cerebral y sus aplicaciones clínicas y científicas. La medicina es otro campo importante, con aproximadamente el 16.7\% del total de documentos, lo que resalta la relevancia de la EEG en el diagnóstico y tratamiento de diversas condiciones médicas. La informática y la ingeniería también son áreas destacadas, representando el 14.9\% y el 13.0\% del total respectivamente, lo que refleja el papel crucial de la tecnología y el desarrollo de algoritmos en el análisis de señales EEG. La psicología, la bioquímica y la biología molecular también muestran una presencia significativa en la investigación en EEG, destacando la interdisciplinariedad de este campo y su impacto en diversas áreas del conocimiento.
 </p>
@@ -721,9 +723,10 @@ El análisis del área de investigación en Scopus muestra que la mayoría de lo
 <div align="center">
 <figure>
     <img src="https://github.com/user-attachments/assets/5f502cba-f7af-42f4-b3b4-ac23abf76b7" alt="Área de Investigación. (Scopus)">
-    <figcaption>Figura 4: Área de Investigación. (Scopus)</figcaption>
+    <figcaption>Figura 6: Área de Investigación. (Scopus)</figcaption>
 </figure>
 </div>
+
 <p>
 El análisis de la distribución geográfica de la investigación en el procesamiento de señales EEG revela una participación significativa de varios países en todo el mundo. Estados Unidos lidera la lista con un total de 4056 documentos, lo que refleja su liderazgo continuo en la investigación científica y médica. China y Alemania también muestran una presencia notable en el campo, con 2564 y 2300 documentos respectivamente, lo que sugiere un creciente interés y desarrollo en la investigación de la EEG en estas naciones. El Reino Unido e India también están entre los principales contribuyentes, con 1564 y 1070 documentos respectivamente. Otros países como Italia, Francia, Canadá, Rusia y los Países Bajos también tienen una presencia significativa en la investigación en EEG. La inclusión de una amplia gama de países en este análisis demuestra el interés global y la importancia de la EEG en el ámbito científico y médico a nivel internacional.
 </p>
@@ -731,18 +734,21 @@ El análisis de la distribución geográfica de la investigación en el procesam
 <div align="center">
 <figure>
     <img src="https://github.com/user-attachments/assets/a7f6a042-eccd-480d-a119-8497c03751ba" alt="Ciudad donde se publicó. (Scopus)">
-    <figcaption>Figura 4:Ciudad donde se publicó. (Scopus)</figcaption>
+    <figcaption>Figura 7:Ciudad donde se publicó. (Scopus)</figcaption>
 </figure>
 </div>
+
 <p>
 Al igual que en el caso de Web Of Science, revelaremos los estudios realizados en los tres últimos años y las tendencias de investigación. En este caso vemos un número relevante de  4209 investigaciones. Las cuales se centran en su mayoría en el campo de la neurociencia, estableciendo nuevamente el empuje del interés en este área que va de la mano del empuje de técnicas como aprendizaje automático y redes profundas. como se corrobora al ser este campo el promer área de interés dentro del procesado de datos fisiológicos EEG.
 </p>
+
 <div>
 <figure>
     <img src="https://github.com/user-attachments/assets/2db67c63-9e87-434e-81a6-ae04ed959d54" alt="Áreas interés últimos tres años. (Scopus)">
-    <figcaption>Figura 4:Áreas interés últimos tres años. (Scopus)</figcaption>
+    <figcaption>Figura 8:Áreas interés últimos tres años. (Scopus)</figcaption>
 </figure>
 </div>
+
  <h1>Dialnet - Análisis de Investigaciones sobre EEG</h1>
 
     <h2>Resumen de Resultados</h2>
