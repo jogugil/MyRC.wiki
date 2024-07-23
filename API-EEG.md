@@ -21,6 +21,7 @@ La lectura y manipulación de los ficheros que contienen los datos de EEG para c
 
 ![Clase EEG_Data con lo atributos internos y sus métodos](https://github.com/user-attachments/assets/8345a6cb-aff0-4875-9754-81158f6d4a84)
 
+ 
 Además de esta clase, este módulo `eeg.py` contiene las funciones auxiliares para trabajar con la clase de forma más simple:
 
 1. **visualize_eeg_data_mne (eeg_instance)**
@@ -77,68 +78,4 @@ Además de esta clase, este módulo `eeg.py` contiene las funciones auxiliares p
 18. **evaluate_clustering(labels, labels_pred)**
     - **Descripción:** Calcula y muestra varias métricas de evaluación para el clustering, incluyendo la matriz de confusión, frecuencia, precisión, recall, F1 score, ROC AUC score y la curva ROC. También muestra el reporte de clasificación.
 
-## Reservoir Computing Echo State Network (RC ESN)
-
-La idea es dividir la implementación del Reservoir Computing (RC) en dos objetos: uno que defina la arquitectura base de un RC y otro que implemente la lógica específica de un Echo State Network (ESN). De esta manera, si queremos modificar la lógica para procesar la entrada de otra forma, podríamos hacerlo fácilmente. Además, si deseamos explorar arquitecturas más complejas como deepESN, esta estructura modular nos permitirá adaptarnos sin grandes cambios.
-
-Para lograr esto, crearemos dos clases independientes. Una clase definirá un objeto que mantenga la arquitectura básica de cualquier RC, con una capa de entrada, una capa interna o reservorio, y una capa de salida. La segunda clase instanciará un objeto ESN, que permitirá que el RC se comporte como un ESN, procesando la información como una serie temporal y capturando su dinámica temporal. De esta forma, en el futuro, podremos modificar la lógica del reservorio interno sin afectar la arquitectura estándar del RC.
-
-## Opciones y razones
-
-1. **Separación de la arquitectura y la lógica**
-    - Mantener la arquitectura y la lógica separadas facilita la modificación y mejora de cada parte sin afectar la otra. Esto promueve la reutilización del código y permite ajustes específicos de manera eficiente.
-
-2. **Modularidad**
-    - Crear una implementación modular permite explorar y desarrollar arquitecturas más complejas, como DeepESN, sin realizar grandes cambios en el código base. La modularidad es clave para la escalabilidad y el mantenimiento del sistema. Esta forma de implementación facilita la creación de una arquitectura profunda de ESN denominada DeepESN (ver Apéndice *DeepESN*).
-
-3. **Facilidad de adaptación**
-    - Al tener la lógica de procesamiento separada, se puede cambiar cómo se procesan las entradas sin alterar la estructura general del RC. Esto es útil para experimentar con diferentes métodos de procesamiento y mejorar el rendimiento del sistema.
-
-4. **Instanciación de objetos específicos**
-    - Instanciar un objeto específico para ESN asegura que el sistema se comporte según los principios del ESN, capturando la dinámica temporal de las series de datos. Esto también facilita la futura implementación de otros tipos de RC sin reescribir toda la arquitectura.
-
-5. **Mantenimiento de la arquitectura estándar**
-    - Tener una arquitectura estándar y estable permite que cualquier cambio en la lógica del reservorio interno no afecte el funcionamiento general del RC. Esto es crucial para mantener la integridad del sistema.
-
-Tanto la clase MyESN como MyRC y el módulo tensorPCA.py se incluye en un módulo creado para ello denominado `MyRC.py`. Dicho módulo `MyRC.py` requiere los siguientes paquetes de Python para su correcto funcionamiento. Asegúrate de que todos ellos estén instalados antes de ejecutar el módulo:
-
-- `torch`
-- `torch.nn`
-- `torch.optim`
-- `torch.nn.init`
-- `re`
-- `os`
-- `time`
-- `random`
-- `numpy` (`np`)
-- `seaborn` (`sns`)
-- `networkx` (`nx`)
-- `matplotlib.pyplot` (`plt`)
-- `sklearn.svm.SVC`
-- `scipy.io.loadmat`
-- `sklearn.manifold.TSNE`
-- `sklearn.decomposition.PCA`
-- `sklearn.linear_model.Ridge`
-- `scipy.spatial.distance.cdist`
-- `sklearn.multiclass.OneVsRestClassifier`
-- `sklearn.neural_network.MLPClassifier`
-- `sklearn.metrics.accuracy_score`
-- `sklearn.metrics.f1_score`
-- `sklearn.metrics.multilabel_confusion_matrix`
-- `sklearn.metrics.precision_score`
-- `sklearn.metrics.recall_score`
-- `sklearn.metrics.roc_auc_score`
-- `sklearn.metrics.roc_curve`
-- `sklearn.metrics.classification_report`
-- `scipy.spatial.distance.pdist`
-- `scipy.spatial.distance.squareform`
-- `base.tensorPCA`
-- `from pyunicorn.timeseries.recurrence_plot import RecurrencePlot`
-
-Este módulo proporciona una arquitectura flexible para la implementación de RC, permitiendo modificaciones y mejoras en la lógica del procesamiento de señales sin afectar la estructura general del sistema. Esto es especialmente útil para la investigación y desarrollo en el campo del aprendizaje automático y la neurociencia.
-
-## Apéndice DeepESN
-
-Para llevar esta implementación un paso más allá, podríamos considerar la arquitectura de un DeepESN. Un DeepESN consta de múltiples capas de reservorios, cada una de las cuales captura diferentes niveles de temporalidad en las señales. La modularidad y la separación de la lógica en nuestra implementación permiten fácilmente la adaptación de una arquitectura DeepESN en el futuro.
-
-La arquitectura DeepESN se puede implementar añadiendo capas adicionales de reservorios y ajustando los parámetros de cada capa para capturar diferentes dinámicas temporales. Este enfoque ha demostrado ser eficaz en diversas aplicaciones, incluyendo el procesamiento de señales temporales complejas como las EEG.
+ 
