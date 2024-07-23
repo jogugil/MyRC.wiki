@@ -19,10 +19,11 @@ La lectura y manipulación de los ficheros que contienen los datos de EEG para c
 
   A continuación, se presentan la clase con las funciones base y las funciones auxiliares que presenta el módulo `eeg.py`.
 
-<p align="center">
-![Clase EEG_Data con lo atributos internos y sus métodos](https://github.com/user-attachments/assets/8345a6cb-aff0-4875-9754-81158f6d4a84)
-</p>
  
+ <p align="center">
+  <img src="https://github.com/user-attachments/assets/8345a6cb-aff0-4875-9754-81158f6d4a84" alt="Clase EEG_Data con los atributos internos y sus métodos">
+Clase EEG_Data con lo atributos internos y sus métodos
+</p>
 Además de esta clase, este módulo `eeg.py` contiene las funciones auxiliares para trabajar con la clase de forma más simple:
 
 1. **visualize_eeg_data_mne (eeg_instance)**
