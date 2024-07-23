@@ -163,7 +163,7 @@ config = {
     'excitability_factor': 0.01,
     'device': 'cpu'
 }
-
+```
 # Documentación API para `tensorPCA`
 
 ## Descripción
