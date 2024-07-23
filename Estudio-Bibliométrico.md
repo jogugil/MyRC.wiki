@@ -123,7 +123,7 @@
 <p>
     El análisis de las áreas de investigación relacionadas con "EEG process" revela un enfoque predominante en las neurociencias y la neurología, seguido de cerca por las ciencias de la computación y la ingeniería. Estos hallazgos subrayan la importancia del estudio de la actividad cerebral y su aplicación en una variedad de campos, desde el diagnóstico médico hasta la comprensión del comportamiento humano. Además, la integración de técnicas de imagen médica con la EEG y el énfasis en el modelado computacional y el análisis matemático reflejan la naturaleza interdisciplinaria de la investigación en esta área. Este panorama diverso demuestra el continuo interés y la amplia aplicación de la electroencefalografía en la ciencia y la medicina contemporáneas.
 </p>
-
+<div align="center">
 <table>
     <caption>Áreas de Conocimiento. (WoS)</caption>
     <thead>
@@ -199,16 +199,19 @@
         </tr>
     </tbody>
 </table>
+</div>
 
+
+<div align="center">
 <figure>
-    <img src="https://drive.google.com/uc?id=1D1avbsTXbndhxx2Je0ZoUNfyxurpB7Uu" alt="Dominio de Estudio EEG">
+    <img src="https://github.com/user-attachments/assets/db62dc21-c0c6-4192-bfbe-a0543a4bf7bb" alt="Dominio de Estudio EEG">
     <figcaption>Figura 2: Dominio de Estudio. (WoS)</figcaption>
 </figure>
-
+</div>
 <p>
     En cuanto al objetivo del estudio aplicando el procesado de señales EEG, los resultados muestran una variedad de conceptos principales relacionados con dicha investigación. Entre los conceptos más prominentes se encuentran la "Neural Coordination", "Nervous System", "Methods And Techniques" y "Human Medicine Medical Sciences". Estos hallazgos reflejan un enfoque diverso que abarca desde aspectos fundamentales de la fisiología neural hasta aplicaciones prácticas en medicina. La presencia significativa de términos como "Computational Biology", "Models And Simulations" y "Mathematical Biology" sugiere un interés creciente en enfoques computacionales y modelado matemático para comprender y analizar las señales EEG. Además, la inclusión de conceptos como "Behavior", "Psychiatry" y "Pediatrics" resalta la importancia de considerar aspectos clínicos y conductuales en la investigación de EEG. En resumen, estos resultados destacan la interdisciplinariedad y la amplitud de aplicaciones de la electroencefalografía, abarcando desde la investigación básica hasta la práctica clínica en una variedad de campos científicos y médicos.
 </p>
-
+<div align="center">
 <h3>Tabla 1: Objetivo de estudio. (WoS)</h3>
 <table>
     <caption>Objetivo de estudio. (WoS)</caption>
@@ -292,7 +295,8 @@
         </tr>
     </tbody>
 </table>
-
+</div>
+<div align="center">
 <h3>Tabla 2: Base de Datos de Publicación. (WoS)</h3>
 <table>
     <caption>Base de Datos de Publicación. (WoS)</caption>
@@ -346,7 +350,7 @@
         </tr>
     </tbody>
 </table>
-
+</div>
 <h3>Distribución Global de la Investigación</h3>
 <p>
     Los datos muestran una distribución global de la investigación en ``EEG process'', con una participación significativa de varios países y regiones en todo el mundo. Algunas observaciones clave incluyen:
@@ -359,17 +363,17 @@
     <li><strong>Otros países europeos:</strong> Otros países europeos como Italia, Francia, Países Bajos, España, Suiza, Bélgica, Austria y Finlandia también están representados, lo que demuestra la colaboración y la diversidad de la investigación en la región.</li>
     <li><strong>Otros países:</strong> Además, países como Japón, Canadá, Australia, Corea del Sur, Rusia, Taiwán, Turquía, Irán y Malasia también contribuyen de manera significativa a la investigación en ``EEG process'', mostrando un interés global en esta área.</li>
 </ul>
-
+<div align="center">
 <figure>
-    <img src="https://drive.google.com/uc?id=1J0Ew3wa9PjH0nd4wljEDGF2DQEpEuhs4" alt="Ciudades/ Regiones donde se publicaron">
+    <img src="https://github.com/user-attachments/assets/b0e4e0dd-c252-43db-9a40-858a6332418c" alt="Ciudades/ Regiones donde se publicaron">
     <figcaption>Figura 1: Ciudades/ Regiones donde se publicaron. (WoS)</figcaption>
 </figure>
-
+</div>
 <h3>Áreas de Investigación en los Últimos Tres Años</h3>
 <p>
     Si nos centramos en los últimos 3 años {2022, 2023 y 2024} tenemos 11,215 resultados. Si nos centramos sólo en estos años nos revela;
 </p>
-
+<div align="center">
 <table>
     <caption>Áreas de Investigación en los Últimos Tres Años. (WoS)</caption>
     <thead>
@@ -482,6 +486,7 @@
         </tr>
     </tbody>
 </table>
+</div>
 <p>
     Si a estas áreas de investigación le añadimos los conceptos clave y dominios, nos encontramos con una conexión profunda entre los dominios de investigación y los principales conceptos en el campo de estudio. Las Neurociencias y la Neurología, por ejemplo, son áreas prominentes que se encuentran principalmente en los dominios de Ciencia y Tecnología, así como en Ciencias de la Vida y Biomedicina. Esto se refleja en conceptos clave como la Coordinación Neural, el Sistema Nervioso y la Neurología, que ocupan un lugar destacado en la investigación.
 </p>
@@ -493,7 +498,7 @@
 <p>
     Además, la presencia de disciplinas como las Ciencias Sociales, las Ciencias Físicas y las Humanidades también destaca la naturaleza multidisciplinaria de la investigación en este campo. Estas disciplinas pueden contribuir con perspectivas únicas y métodos de análisis que enriquecen la comprensión global de los fenómenos estudiados.
 </p>
-
+<div align="center">
 <h3>Tabla 1: Dominios de Investigación. (WoS)</h3>
 <table>
     <caption>Dominios de Investigación. (WoS)</caption>
@@ -537,7 +542,8 @@
         </tr>
     </tbody>
 </table>
-
+</div>
+<div align="center">
 <h3>Tabla 2: Principales Conceptos. (WoS)</h3>
 <table>
     <caption>Principales Conceptos. (WoS)</caption>
@@ -676,7 +682,7 @@
         </tr>
     </tbody>
 </table>
-
+</div>
 <h3>Scopus</h3>
 <p>
     Con los términos de búsqueda <em>{EEG process y EEG cognitive neuroscience}</em> <strong>obtenemos 19,053 resultados desde 2000 hasta 2024.</strong> (búsqueda: 6/mayo/2024)
@@ -689,12 +695,12 @@
 <p>
     Además, el hecho de que se haya producido un incremento notable en la cantidad de documentos a partir de cierto punto en el tiempo, como a partir del año 2010, sugiere que ha habido un cambio significativo en la dinámica de investigación relacionada con el procesamiento de señales EEG. Esto podría estar influenciado por avances tecnológicos, cambios en las metodologías de investigación, o una mayor disponibilidad de datos y recursos para los investigadores.
 </p>
-
+<div align="center">
 <figure>
-    <img src="https://drive.google.com/uc?id=1J0Ew3wa9PjH0nd4wljEDGF2DQEpEuhs4" alt="Publicaciones EEG en Scopus">
+    <img src="https://github.com/user-attachments/assets/6233e012-505c-4144-b79b-1f1a1ec96ffa" alt="Publicaciones EEG en Scopus">
     <figcaption>Figura 1: Publicaciones EEG en Scopus (2000-2024)</figcaption>
 </figure>
-
+</div>
 <p>
     Se puede observar que la publicación de artículos en el campo del procesamiento de señales EEG ha crecido significativamente desde el año 2000. La gráfica muestra una tendencia creciente en el número de documentos, especialmente en los últimos años, lo que indica un aumento en la actividad de investigación en este campo.
 </p>
