@@ -5,7 +5,7 @@
 </p>
 <hr class="custom-hr">
 
-# `ExtractFeatures` Module Documentation
+ 
 
 ## Overview
 
