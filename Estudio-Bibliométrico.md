@@ -1113,9 +1113,10 @@ Algunos artículos representativos en cada una de las base de datos son:
 <h2>Enfoque en Deep Learning</h2>
 
 <p>Concluyendo este estudio del arte en el procesamiento de señales EEG, y centrándonos en el uso del deep learning que constituye el foco de este TFG, es relevante referenciar el artículo de Yannick Roy <a href="https://iopscience.iop.org/article/10.1088/1741-2552/ab260c/pdf">"Deep learning-based electroencephalography analysis: a systematic review" (2019)</a>. Este estudio ofrece una visión exhaustiva de las investigaciones relacionadas con el procesamiento de EEG mediante tecnologías de deep learning. En este contexto, se identifica una amplia proliferación de estudios que demuestran cómo el deep learning ha sido probado en los principales campos de aplicación del análisis de datos del EEG, destacando la prevalencia de modelos profundos (deep models). Aunque aún no existe una arquitectura dominante claramente establecida, se observa que muchos enfoques aplicados al EEG han sido directamente adaptados de aplicaciones anteriores, como la visión por computadora. Por lo tanto, las convolutional neural networks (CNN) emergen como la arquitectura más comúnmente empleada, aunque también se recurre con frecuencia a autocodificadores y redes recurrentes. Estos hallazgos subrayan la relevancia y la versatilidad del deep learning en el análisis de señales EEG, ofreciendo nuevas posibilidades para mejorar la eficacia y la precisión en diversas aplicaciones de esta disciplina.</p>
+![image](9)
 
 <div align="center"> 
-<img src=["../figs/eeg_process_deep_learning.png](https://github.com/user-attachments/assets/4b823042-8362-43fd-b14c-d8a2f88e8323)" alt="Análisis de Deep Learning en EEG">
+<img src= "https://github.com/user-attachments/assets/4b823042-8362-43fd-b14c-d8a2f88e8323" alt="Análisis de Deep Learning en EEG">
 <br><figcaption>Análisis de Deep Learning en EEG</figcaption>
 </div> 
 
