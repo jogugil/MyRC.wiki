@@ -1242,17 +1242,17 @@ Algunos artículos representativos en cada una de las base de datos son:
         <ul>
             <li><strong>Año de publicación</strong>: La gráfica muestra el número de publicaciones por año, así como el porcentaje correspondiente respecto al total de publicaciones. En el año 2024, se registraron 5,137 publicaciones, lo que representa un 2.101% del total. En años anteriores, se observa una tendencia creciente en el número de publicaciones, con un pico en 2022, donde se registraron 15,200 publicaciones, equivalente al 6.218% del total. A partir de entonces, se observa una ligera disminución en el número de publicaciones por año.
                 <div class="center">
-                    <img src="visualization.jpg" alt="Número de Investigaciones Uso RC para procesamiento de señales EEG, por Año. WoS" style="width: 50%;">
+                    <img src="https://github.com/user-attachments/assets/3c3ed472-d6d2-4262-8767-5968337bf10e" alt="Número de Investigaciones Uso RC para procesamiento de señales EEG, por Año. WoS" style="width: 50%;">
                 </div>
             </li>
             <li><strong>Tipo de documento</strong>: En cuanto a tipo de documento es el artículo el documento más utilizado para este tipo de investigación.
                 <div class="center">
-                    <img src="visualization (1).jpg" alt="Tipo de Documento. WoS" style="width: 50%;">
+                    <img src="https://github.com/user-attachments/assets/2625b01a-4412-48fa-8b6a-7d43ca49400c" alt="Tipo de Documento. WoS" style="width: 50%;">
                 </div>
             </li>
             <li><strong>Área de Conocimiento</strong>: En relación al área de conocimiento de este tipo de investigación es en el ámbito de la neurociencia donde más se produce.
                 <div class="center">
-                    <img src="visualization (2).jpg" alt="Área de Conocimiento. WoS" style="width: 50%;">
+                    <img src="https://github.com/user-attachments/assets/1d2f22e8-b768-4bd8-9322-387592f68837" alt="Área de Conocimiento. WoS" style="width: 50%;">
                 </div>
             </li>
         </ul>
@@ -1261,17 +1261,17 @@ Algunos artículos representativos en cada una de las base de datos son:
         <ul>
             <li><strong>Año de publicación</strong>: Este conjunto de datos refleja una distribución variable en la cantidad de documentos por año, con algunos años con mayor actividad de investigación que otros. Siendo el año 2023 en el que más investigaciones se tiene.
                 <div class="center">
-                    <img src="SCOPUS_By_Year.png" alt="Número de investigaciones por año" style="width: 50%;">
+                    <img src="https://github.com/user-attachments/assets/855447c4-d4f6-49fe-86d4-25802f5aa073" alt="Número de investigaciones por año" style="width: 50%;">
                 </div>
             </li>
             <li><strong>Tipo de documento</strong>: Esta desglose ilustra la variedad de tipos de documentos presentes en el conjunto de datos, que incluyen ponencias de conferencias, artículos, revisiones de conferencias y revisiones regulares. Siendo los de conferencia los más habituales junto con los artículos.
                 <div class="center">
-                    <img src="scopus_type_document.png" alt="Tipo de documento" style="width: 50%;">
+                    <img src="https://github.com/user-attachments/assets/34075bd2-ae9a-4cf3-8aa1-1e2d139d42ae" alt="Tipo de documento" style="width: 50%;">
                 </div>
             </li>
             <li><strong>Área de Conocimiento</strong>: Esta distribución muestra que la mayoría de los documentos están relacionados con Ciencias de la Computación, seguidos por Matemáticas, lo que sugiere un enfoque predominantemente técnico y cuantitativo en los estudios analizados.
                 <div class="center">
-                    <img src="scopus_area_invest.png" alt="Área de investigación" style="width: 50%;">
+                    <img src="https://github.com/user-attachments/assets/2bb86452-3517-43c3-8805-ff2a31b8f508" alt="Área de investigación" style="width: 50%;">
                 </div>
             </li>
         </ul>
