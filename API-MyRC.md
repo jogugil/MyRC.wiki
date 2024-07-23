@@ -48,7 +48,7 @@ La clase `MyRC` gestiona la lógica general del RC utilizando la capa interna de
 
 La configuración del framework es altamente personalizable, permitiendo ajustar diversos parámetros que afectan el comportamiento y el rendimiento del modelo. A continuación se detallan las opciones de configuración y su funcionalidad, divididas en bloques distintivos.
 
-### Parámetros de Configuración del Reservorio [Volver al Inicio](#API-y-Módulos-para-MyRC)
+### Parámetros de Configuración del Reservorio [Volver al Inicio](#Home)
 
 #### 0. Entrada de Datos y Capa de Entrada del RC: ESN 
 
