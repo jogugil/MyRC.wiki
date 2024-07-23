@@ -106,7 +106,8 @@ La configuración del framework es altamente personalizable, permitiendo ajustar
   - Si `readout_type` es `'lin'`:
     - **`w_ridge`**: Regularización de la regresión de ridge.
   - Si `readout_type` es `'mlp'`:
-    - **`num_epochs`**: Número de épocas para entrenar el MLP.
+    - **`mlp_w_l2`**: Parámetro de regularización para norma L2 con el que se entrena el MLP.
+    - **`mlp_num_epochs`**: Número de épocas para entrenar el MLP.
     - **`mlp_layout`**: Neuronas en cada capa del MLP.
     - **`mlp_batch_size`**: Tamaño del batch para el entrenamiento del MLP.
     - **`mlp_learning_rate`**: Tasa de aprendizaje del MLP.
