@@ -375,7 +375,7 @@
 </p>
 <div align="center">
 <table>
-    <caption>Áreas de Investigación en los Últimos Tres Años. (WoS)</caption>
+    <caption>Tabla 5:Áreas de Investigación en los Últimos Tres Años. (WoS)</caption>
     <thead>
         <tr>
             <th>Research Areas</th>
@@ -501,7 +501,7 @@
 <div align="center">
 <h3>Dominios de Investigación. (WoS)</h3>
 <table>
-    <caption>Tabla 5: Dominios de Investigación. (WoS)</caption>
+    <caption>Tabla 6: Dominios de Investigación. (WoS)</caption>
     <thead>
         <tr>
             <th>Research Domains</th>
@@ -546,7 +546,7 @@
 <div align="center">
 <h3> Principales Conceptos. (WoS)</h3>
 <table>
-    <caption>Tabla 6: Principales Conceptos. (WoS)</caption>
+    <caption>Tabla 7: Principales Conceptos. (WoS)</caption>
     <thead>
         <tr>
             <th>Major Concepts</th>
@@ -755,7 +755,7 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
 <p>El análisis de las investigaciones encontradas sobre EEG en Dialnet revela una tendencia creciente en el número de publicaciones a lo largo de las últimas décadas. Con un total de 294 investigaciones en la última década (2020-2029), se observa un claro interés y actividad en este campo durante los años más recientes. Este aumento es aún más pronunciado al considerar el período de 2010 a 2019, con un total de 726 investigaciones. A medida que retrocedemos en el tiempo, el número de investigaciones disminuye gradualmente, pero aún así se mantienen cifras significativas, con 281 investigaciones en la década de 2000-2009 y 78 investigaciones en la década de 1990-1999. Estos hallazgos sugieren un interés continuo y sostenido en la investigación en el campo de EEG a lo largo de los años. Aunque las cifras son menores en décadas anteriores, como en la década de 1980-1989 (29 investigaciones), la década de 1970-1979 (10 investigaciones), y períodos anteriores, la presencia de investigaciones demuestra un interés temprano en el estudio de EEG y su aplicación en diversas áreas de la ciencia y la medicina. En resumen, los datos de Dialnet reflejan un crecimiento constante en la investigación sobre EEG a lo largo del tiempo, destacando su importancia continua en la comunidad académica y científica.</p>
 <div align="center"> 
     <table>
-        <caption>Tabla 7: Número de investigaciones sobre EEG en Dialnet por período</caption>
+        <caption>Tabla 8: Número de investigaciones sobre EEG en Dialnet por período</caption>
         <thead>
             <tr>
                 <th>Período</th>
@@ -806,7 +806,7 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
     <p>El análisis de las publicaciones sobre EEG en Dialnet revela una distribución significativa en diferentes áreas de conocimiento. Las áreas predominantes en la investigación sobre EEG son las Ciencias de la Salud y la Psicología y Educación, con 272 y 262 publicaciones respectivamente. Esto refleja el interés continuo en comprender los aspectos médicos y psicológicos relacionados con el electroencefalograma. Además, se observa una presencia notable en el ámbito de las Tecnologías, con 154 publicaciones, lo que indica el creciente uso de herramientas tecnológicas en el estudio y análisis de señales cerebrales. Por otro lado, las Ciencias Básicas y Experimentales, así como las Ciencias Biológicas, también muestran una contribución significativa con 43 y 40 publicaciones respectivamente, lo que destaca la multidisciplinariedad de la investigación en EEG. Las Ciencias Sociales, Filologías y Agricultura y Alimentación también presentan un número considerable de publicaciones, lo que sugiere la diversidad de enfoques y aplicaciones del EEG en diferentes campos del conocimiento. Por último, se observa una presencia más limitada en áreas como Economía y Empresa, Ciencias Jurídicas, Geociencias y Humanidades, lo que indica áreas potenciales para futuras investigaciones interdisciplinarias.</p>
 <div align="center"> 
     <table>
-        <caption>Tabla 8: Número de publicaciones por área de conocimiento</caption>
+        <caption>Tabla 9: Número de publicaciones por área de conocimiento</caption>
         <thead>
             <tr>
                 <th>Área de conocimiento</th>
@@ -873,7 +873,7 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
     <p>En la tabla resumen del número de publicaciones encontradas sobre EEG en Dialnet, clasificadas por tipo de documento. Se observa que la mayoría de las publicaciones son Artículos de Revista, con un total de 870, lo que indica la importancia de la investigación académica y científica en este campo. Las Tesis también representan una proporción significativa, con 436 publicaciones, lo que resalta el interés de los investigadores en desarrollar trabajos de investigación más extensos y detallados sobre el tema. Por otro lado, las publicaciones en forma de Artículos de Libro y Libros son menos frecuentes, con 115 y 4 publicaciones respectivamente, lo que sugiere una menor participación en la difusión del conocimiento a través de estos medios.</p>
 <div align="center"> 
     <table>
-        <caption>Tabla 9: Número de Publicaciones por Tipo de Documento</caption>
+        <caption>Tabla 10: Número de Publicaciones por Tipo de Documento</caption>
         <thead>
             <tr>
                 <th>Tipo de Documento</th>
@@ -904,7 +904,7 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
     <p>Teniendo en cuenta la región donde se publicaron las investigaciones, España encabeza la lista con 918 publicaciones, seguida por Colombia con 100 y México con 71. Estados Unidos y Alemania también tienen una presencia significativa en la investigación sobre este tema, con 69 y 59 publicaciones respectivamente. Los demás países tienen un número menor de publicaciones, lo que refleja la diversidad geográfica de la investigación en este campo.</p>
 <div align="center"> 
     <table>
-        <caption>Tabla 10: Número de Publicaciones por País</caption>
+        <caption>Tabla 11: Número de Publicaciones por País</caption>
         <thead>
             <tr>
                 <th>País</th>
@@ -1007,7 +1007,7 @@ Al igual que en el caso de Web Of Science, revelaremos los estudios realizados e
     <p>Basándonos en la tabla que muestra el número de publicaciones por área de conocimiento, en los últimos tres años, podemos extraer varias conclusiones. Primero, observamos que las investigaciones están predominantemente concentradas en dos áreas principales: ciencias de la salud y psicología, que están estrechamente relacionadas con la neurociencia cognitiva. Estos hallazgos sugieren un interés significativo en comprender los aspectos médicos y psicológicos del cerebro y el comportamiento humano. En segundo lugar, la presencia de un número considerable de publicaciones en el área de tecnologías y ciencias de la computación indica un creciente interés en la neurociencia teórica o computacional, donde se utilizan herramientas y técnicas computacionales para estudiar y simular el funcionamiento del cerebro. Estas conclusiones destacan la importancia de abordar la complejidad del cerebro desde diversas perspectivas interdisciplinarias, lo que promete avances significativos en nuestra comprensión de la mente humana y el desarrollo de tratamientos más efectivos para una variedad de condiciones neurológicas y psicológicas.</p>
 <div align="center"> 
     <table>
-        <caption>Tabla 11: Número de Publicaciones por Área de Conocimiento (Últimos Tres Años)</caption>
+        <caption>Tabla 12: Número de Publicaciones por Área de Conocimiento (Últimos Tres Años)</caption>
         <thead>
             <tr>
                 <th>Área de conocimiento</th>
@@ -1140,7 +1140,7 @@ Por otro lado, la preeminencia de investigaciones enfocadas en la aplicación de
 
 <div class="center">
     <table>
-        <caption>Tabla 12: Examples of subjects in RC applications. Gouhei Tanaka [@tanaka2019recent]</caption>
+        <caption>Tabla 13: Examples of subjects in RC applications. Gouhei Tanaka [@tanaka2019recent]</caption>
         <thead>
             <tr>
                 <th>Category</th>
@@ -1194,7 +1194,7 @@ Por otro lado, la preeminencia de investigaciones enfocadas en la aplicación de
 
 <div class="center">
     <table>
-        <caption>Tabla 13: Applications and related benchmark tasks of RC. Gouhei Tanaka [@tanaka2019recent]</caption>
+        <caption>Tabla 14: Applications and related benchmark tasks of RC. Gouhei Tanaka [@tanaka2019recent]</caption>
         <thead>
             <tr>
                 <th>Category</th>
