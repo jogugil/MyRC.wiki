@@ -140,7 +140,7 @@
 
 [65] Luca Manneschi, Andrew C Lin, and Eleni Vasilaki. Sparse: Improved learning of reservoir computing systems through sparse representations. IEEE Transactions on Neural Networks and Learning Systems, 2021. <!-- [[#ref65]] -->
 
-[66] S. Tian, L. Qu, L. Wang, K. Hu, N. Li, and W. Xu. A neural architecture search based framework for liquid state machine design. Neurocomputing, 443:174–182, 2021.<!-- [[#ref66]] ->
+[66] S. Tian, L. Qu, L. Wang, K. Hu, N. Li, and W. Xu. A neural architecture search based framework for liquid state machine design. Neurocomputing, 443:174–182, 2021.<!-- [[#ref66]] -->
 
 [67]  Wen Xin Cheng, Ruobin Gao, PN Suganthan, and Kum Fai Yuen. Eeg-based emotion recognition using random convolutional neural networks. Engineering applications of artificial intelligence, 116:105349, 2022<!-- [[#ref67]] -->
 
