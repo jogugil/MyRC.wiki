@@ -156,7 +156,7 @@ Sin embargo, las RNN tradicionales sufren de problemas de entrenamiento, como el
 
 ##### Tipos y Arquitecturas de Reservoir Computing
 
-1. **Echo State Network (ESN)**
+* 1. **Echo State Network (ESN)**
 
    La ecuación de actualización de una Echo State Network (ESN) se define como:
 
@@ -180,7 +180,7 @@ $$
    - Modelado dinámico.
  
 
-2. **Liquid State Machine (LSM)**
+* 2. **Liquid State Machine (LSM)**
 
    Las Liquid State Machines son otra arquitectura dentro del Reservoir Computing que se inspira en el comportamiento dinámico de los circuitos neuronales biológicos. La idea es usar un reservorio de neuronas con conexiones recurrentes que actúan como un "líquido" capaz de transformar las entradas en una representación dinámica útil para la tarea de salida.
 
@@ -215,7 +215,7 @@ El Liquid State Machine se utiliza en diversas aplicaciones, incluyendo:
 - Procesamiento de señales biológicas: El LSM puede utilizarse para analizar y procesar señales biológicas complejas, como las provenientes del cerebro o de otros sistemas biológicos.
 - Reconocimiento de patrones complejos: Debido a su capacidad para capturar y procesar información de manera dinámica, el LSM es útil en aplicaciones de reconocimiento de patrones donde se requiere la detección de relaciones complejas entre diferentes variables.
 
-3. **Extreme Learning Machine (ELM) [harikumar2023extreme, zhou2021recognition, ma2020driving]**:
+* 3. **Extreme Learning Machine (ELM) [harikumar2023extreme, zhou2021recognition, ma2020driving]**:
 
 <p align="center">
      <img src="https://github.com/jogugil/MyRC/assets/15160072/43defbdd-80f1-4a68-839d-dad7656788d3" alt="Extreme Learning Machine Base" >
