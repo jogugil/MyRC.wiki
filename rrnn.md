@@ -4,6 +4,7 @@
     </a>
 </p>
 <hr class="custom-hr">
+
 ## Historia y Evolución de las Redes Neuronales
 
 Las redes neuronales tienen sus raíces en la neurociencia y en los intentos de modelar el funcionamiento del cerebro humano. En la década de 1940, Warren McCulloch y Walter Pitts introdujeron el primer modelo formal de una neurona artificial, basada en la idea de que las neuronas biológicas pueden ser modeladas como elementos de procesamiento binario que reciben señales de entrada, las procesan y generan una salida. Esta conceptualización sentó las bases para el desarrollo de las primeras redes neuronales artificiales.
@@ -156,7 +157,7 @@ Sin embargo, las RNN tradicionales sufren de problemas de entrenamiento, como el
 
 ##### Tipos y Arquitecturas de Reservoir Computing
 
-1. **Echo State Network (ESN)**
+1. **Echo State Network (ESN)**[[71]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref71),[[72]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref72),[[73]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref73):
 
    La ecuación de actualización de una Echo State Network (ESN) se define como:
 
