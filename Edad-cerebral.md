@@ -4,7 +4,7 @@ La conectividad cerebral es un tema de gran interés en la neurociencia, especia
 
 - Geerligs, L., Renken, R. J., Saliasi, E., Maurits, N. M., & Lorist, M. M. (2015). A brain-wide study of age-related changes in functional connectivity. Cerebral cortex, 25(7), 1987-1999.
 
-- Meunier D, Achard S, Morcom A, Bullmore E. Age-related changes in modular organization of human brain functional networks. Neuroimage. 2009 Feb 1;44(3):715-23. doi: 10.1016/j.neuroimage.2008.09.062. Epub 2008 Nov 5. PMID: 19027073. (https://www.sciencedirect.com/science/article/pii/S1053811908011026?casa_token=NcSJJwF8xV4AAAAA:qBwRvqEFw-vpwyMJtRMCaeOtVtmuv1oOftpOsSryz6ThmgyJtEDHShvMwTgs0zWEuGdYGhI7lP4).
+- Meunier D, Achard S, Morcom A, Bullmore E. Age-related changes in modular organization of human brain functional networks. Neuroimage. 2009 Feb 1;44(3):715-23. doi: 10.1016/j.neuroimage.2008.09.062. Epub 2008 Nov 5. PMID: 19027073. 
 
 - SETTON, Roni, et al. Age differences in the functional architecture of the human brain. Cerebral Cortex, 2023, vol. 33, no 1, p. 114-134.
 
