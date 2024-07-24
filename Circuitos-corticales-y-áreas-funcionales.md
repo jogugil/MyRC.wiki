@@ -236,19 +236,3 @@
 
 <p>Estos electrodos cubrirán las regiones clave donde es probable que se encuentren diferencias significativas en las actividades cerebrales entre los dos grupos de edad.
 </p>
-
-###Algunas consideraciones adicionales sobre las señales EEG
-
-<p>El análisis de las señales EEG permite identificar distintos tipos de ondas cerebrales, cada una asociada con diferentes estados mentales y actividades. Estas ondas se clasifican según sus frecuencias y características específicas, proporcionando información valiosa sobre la actividad cerebral:
-</p>
-
-<ul>
-    <li><strong>Ondas Delta (1-5 Hz):</strong> Asociadas con el sueño profundo y son predominantes en bebés.</li>
-    <li><strong>Ondas Theta (4-7 Hz):</strong> Asociadas con creatividad y espontaneidad, pero también con distracción, ensoñaciones, depresión y otros trastornos emocionales. Los niños presentan amplitudes de ondas Theta mayores que los adultos.</li>
-    <li><strong>Ondas Alfa (8-12 Hz):</strong> Relacionadas con la meditación y la sensación de calma interior. Son prominentes en las áreas posteriores del cerebro; sin embargo, su predominio en las zonas frontales puede indicar TDA-H, depresión y otros trastornos.</li>
-    <li><strong>Ondas Beta (13-21 Hz):</strong> Comprenden la actividad de ondas rápidas y se asocian con concentración, orientación hacia el exterior o estados de reflexión. Las frecuencias dominantes de Beta son mayores en adultos que en niños, con máxima amplitud normalmente en regiones frontales del cerebro.</li>
-    <li><strong>Ondas Hi-Beta o Beta rápida (20-32 Hz):</strong> Asociadas con la actividad cognitiva (resolver problemas, estudiar), pero también con preocupaciones, ansiedad y obsesiones.</li>
-</ul>
-
-<p>Las ondas cerebrales y su distribución específica de energía pueden ser registradas mediante electrodos colocados en regiones específicas del cuero cabelludo, según el sistema 10-20 de EEG vistos en la sección anterior.
-</p>
