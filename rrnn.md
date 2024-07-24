@@ -7,12 +7,22 @@
 ## Historia y Evolución de las Redes Neuronales
 
 Las redes neuronales tienen sus raíces en la neurociencia y en los intentos de modelar el funcionamiento del cerebro humano. En la década de 1940, Warren McCulloch y Walter Pitts introdujeron el primer modelo formal de una neurona artificial, basada en la idea de que las neuronas biológicas pueden ser modeladas como elementos de procesamiento binario que reciben señales de entrada, las procesan y generan una salida. Esta conceptualización sentó las bases para el desarrollo de las primeras redes neuronales artificiales.
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/c291bada-61b0-490f-a8e3-63796df48756)
+
+<p align="center">
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/c291bada-61b0-490f-a8e3-63796df48756" alt="Redes neuronales artificiales" >
+     <br><fcaption>Figura 1: Redes neuronales artificiales</fcaption>
+</p>
+ 
 
 Durante las décadas de 1950 y 1960, se realizaron avances significativos en el campo de las redes neuronales, especialmente en el ámbito de la teoría del aprendizaje y la cibernética. Sin embargo, la falta de poder computacional y la ausencia de conjuntos de datos adecuados limitaron el progreso en este campo durante varios años.
 
 En la década de 1980, hubo un resurgimiento en el interés por las redes neuronales, impulsado por avances en la informática y el desarrollo de algoritmos de aprendizaje eficientes. Se propusieron varios modelos de redes neuronales, incluidas las redes de retroalimentación hacia adelante (feedforward) y las redes recurrentes, que permitieron el procesamiento de datos secuenciales y la captura de dependencias temporales en los datos.
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/0c588014-7b4e-4b4b-94f1-28ab1ef22c1c)
+ 
+<p align="center">
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/0c588014-7b4e-4b4b-94f1-28ab1ef22c1c" alt="Redes Neuronales Simples" >
+     <br><fcaption>Figura 2: Redes Neuronales Simples</fcaption>
+</p>
+
 En los últimos años, con el aumento masivo de datos y el desarrollo de técnicas de optimización más sofisticadas, las redes neuronales han demostrado un rendimiento sobresaliente en una variedad de tareas de inteligencia artificial, incluido el reconocimiento de imágenes, el procesamiento del lenguaje natural y el aprendizaje automático. Este avance ha llevado al surgimiento de las redes neuronales profundas, también conocidas como redes neuronales multicapa, que han revolucionado el campo de la inteligencia artificial.
 
 ## Redes Neuronales
@@ -45,8 +55,11 @@ Las redes neuronales profundas han demostrado un rendimiento sobresaliente en un
 
 Si bien las redes neuronales profundas son excelentes para modelar datos estáticos y secuenciales, como imágenes y texto, tienen limitaciones en la modelización de datos con dependencias temporales más complejas. Aquí es donde entran en juego las redes neuronales recurrentes (RNN), una clase de redes neuronales diseñadas específicamente para modelar secuencias temporales. Las RNN tienen conexiones retroalimentadas que les permiten mantener un estado interno y procesar datos secuenciales de longitud variable.
 
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/7f57f12b-f7b2-408a-8d3a-916a2c3e0d62)
-
+ 
+<p align="center">
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/7f57f12b-f7b2-408a-8d3a-916a2c3e0d62" alt="Redes Neuronales Profundas" >
+     <br><fcaption>Figura 3: Redes Neuronales Profundas</fcaption>
+</p>
 
 El enlace entre las redes neuronales profundas y las redes neuronales recurrentes radica en su complementariedad en la modelización de datos complejos. Mientras que las redes neuronales profundas son excelentes para capturar características estáticas y de corto plazo en los datos, las redes neuronales recurrentes son ideales para modelar dependencias temporales a largo plazo y capturar la estructura temporal en secuencias de datos. Al combinar estas dos arquitecturas, es posible construir modelos más poderosos y versátiles que pueden manejar una amplia gama de tareas de inteligencia artificial con éxito.
 
@@ -184,7 +197,11 @@ $$
    - Procesamiento de señales neuronales.
    - Reconocimiento de patrones temporales.
 
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/78bf9552-f94c-4617-97d8-07bdda13c1d1)
+ 
+<p align="center">
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/78bf9552-f94c-4617-97d8-07bdda13c1d1" alt="Redes Neuronales Profundas" >
+     <br><fcaption>Figura 4: Liquid State Machine Base</fcaption>
+</p>
 
 - Inspirado en la neurociencia: El LSM se basa en los principios biológicos del cerebro, especialmente en la dinámica de las redes neuronales.
 - Gran número de neuronas en el reservorio: El LSM cuenta con un reservorio compuesto por un gran número de neuronas interconectadas, lo que permite capturar una amplia gama de dinámicas.
@@ -200,7 +217,11 @@ El Liquid State Machine se utiliza en diversas aplicaciones, incluyendo:
 - **Extreme Learning Machine (ELM) [harikumar2023extreme, zhou2021recognition, ma2020driving]**:
 
 
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/43defbdd-80f1-4a68-839d-dad7656788d3)
+ 
+<p align="center">
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/43defbdd-80f1-4a68-839d-dad7656788d3" alt="Extreme Learning Machine Base" >
+     <br><fcaption>Figura 5: Extreme Learning Machine Base</fcaption>
+</p>
 
 - Inspirado en la neurociencia: El LSM se basa en los principios biológicos del cerebro, especialmente en la dinámica de las redes neuronales.
 - Gran número de neuronas en el reservorio: El LSM cuenta con un reservorio compuesto por un gran número de neuronas interconectadas, lo que permite capturar una amplia gama de dinámicas.
