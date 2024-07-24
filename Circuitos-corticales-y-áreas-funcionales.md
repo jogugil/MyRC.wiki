@@ -36,14 +36,14 @@
 
 <p>Estas áreas comparten una composición celular básica de neuronas excitatorias e inhibidoras, cuyas conexiones forman circuitos que procesan información y cuya disfunción subyace a trastornos neurológicos y psiquiátricos como convulsiones, demencia y esquizofrenia.</p>
 
-    <figure>
-        <img src="regiones_lobulos_cortical.png" alt="Áreas de regiones corticales" style="width:40%;">
-        <figcaption>Áreas de regiones corticales</figcaption>
-    </figure>
+<p align="center">
+     <img src="regiones_lobulos_cortical.png" alt="Áreas de regiones corticales" style="width:40%;">
+     <br><figcaption>Áreas de regiones corticales</figcaption>
+</p>
 
-    <p>Estos circuitos, distribuidos a lo largo de diferentes regiones cerebrales, desempeñan roles específicos en el procesamiento de información y la generación de patrones de actividad neuronal. Además, la arquitectura neuronal del cerebro exhibe una organización meticulosa en múltiples niveles, desde las conexiones sinápticas a nivel microscópico hasta las interacciones entre regiones corticales a nivel macroscópico. Esta intrincada red de neuronas y conexiones desempeña un papel fundamental en la generación y transmisión de señales eléctricas, las cuales pueden ser registradas mediante técnicas como la electroencefalografía (EEG). Esta comprensión profunda sienta las bases para explorar las técnicas de procesado de señales temporales presentes en los EEG, con el fin de capturar patrones complejos de actividad neuronal y, con ello, conocer aspectos de la cognición del sujeto, como sus emociones, estados neuronales, movimientos o percepciones visuales y/o auditivas.</p>
+<p>Estos circuitos, distribuidos a lo largo de diferentes regiones cerebrales, desempeñan roles específicos en el procesamiento de información y la generación de patrones de actividad neuronal. Además, la arquitectura neuronal del cerebro exhibe una organización meticulosa en múltiples niveles, desde las conexiones sinápticas a nivel microscópico hasta las interacciones entre regiones corticales a nivel macroscópico. Esta intrincada red de neuronas y conexiones desempeña un papel fundamental en la generación y transmisión de señales eléctricas, las cuales pueden ser registradas mediante técnicas como la electroencefalografía (EEG). Esta comprensión profunda sienta las bases para explorar las técnicas de procesado de señales temporales presentes en los EEG, con el fin de capturar patrones complejos de actividad neuronal y, con ello, conocer aspectos de la cognición del sujeto, como sus emociones, estados neuronales, movimientos o percepciones visuales y/o auditivas.</p>
 
-    <figure>
+<p align="center">
         <img src="levels_brain_signals.png" alt="Representación Esquemática de los Niveles de Estructura en el Sistema Nervioso" style="width:50%;">
         <figcaption>Representación Esquemática de los Niveles de Estructura en el Sistema Nervioso. <cite>Churchland, 1992</cite></figcaption>
-    </figure>
+</p>
