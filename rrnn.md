@@ -189,7 +189,7 @@ $$
    
    $$h_t = f(W_{in} \cdot x_t + W_{res} \cdot h_{t-1})$$
 
-   Donde $h_t$ es el estado del reservorio en el tiempo $t$, $x_t$es la entrada en el tiempo $t$, $ W_{in}$ y $W_{res}$ son matrices de pesos, y $f$ es una función de activación.
+   Donde $h_t$ es el estado del reservorio en el tiempo $t$, $x_t$ es la entrada en el tiempo $t$, $W_{in}$ y $W_{res}$ son matrices de pesos, y $f$ es una función de activación.
 
    **Características**:
    - Inspirada en la neurociencia.
