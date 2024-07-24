@@ -150,5 +150,11 @@
 
  [70] Yuliang Ma, Songjie Zhang, Donglian Qi, Zhizeng Luo, Rihui Li, Thomas Potter, and Yingchun Zhang. Driving drowsiness detection with eeg using a modified hierarchical extreme learning machine algorithm with particle swarm optimization: A pilot study. Electronics, 9(5):775, 2020.<!-- [[#ref70]] ->
 
+[70] Jiyao Liu, Hao Wu, Li Zhang, and Yanxi Zhao. Spatial-temporal transformers for eeg emotion recognition. In Proceedings of the 6th International Conference on Advances in Artificial Intelligence, pages 116–120, 2022. <!-- [[#ref70]] ->
+
+[71] Jian Zhou, Tiantian Zhao, Yong Xie, Fu Xiao, and Lijuan Sun. Emotion recognition based on brain connectivity reservoir and valence lateralization for cyber-physical-social systems. Pattern Recognition Letters, 161:154–160, 2022. <!-- [[#ref71]] ->
+
+[72] Marcel F Hinss, Emilie S Jahanpour, Bertille Somon, Lou Pluchon, Frédéric Dehais, and Raphaëlle N Roy. Open multi-session and multi-task eeg cognitive dataset for passive brain-computer interface applications. Scientific Data, 10(1):85, 2023. <!-- [[#ref72]] ->
+
 <!-- Enlace para volver a la introducción -->
 [Volver a la introducción](https://github.com/jogugil/MyRC/wiki/Introducción)
