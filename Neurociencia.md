@@ -24,7 +24,7 @@ El cerebro está compuesto por diversas estructuras que trabajan de manera integ
 
 <p align="center">
      <img src="https://github.com/user-attachments/assets/0b89fa9d-cdd6-4a03-929b-ecf9de85a107" alt="Anatomía base" >
-     <br><fcaption>_Figura 1: Anatomía Base_</fcaption>
+     <br><fcaption>Figura 1: Anatomía Base</fcaption>
 </p>
 
 - **Hemisferios Cerebrales**: Divididos en izquierdo y derecho, los hemisferios cerebrales son responsables de la mayoría de las funciones cognitivas superiores, incluyendo el lenguaje, el razonamiento y la planificación. Están conectados por el cuerpo calloso, una estructura de fibras nerviosas que permite la comunicación entre ambos hemisferios.
