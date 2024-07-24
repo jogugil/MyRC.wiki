@@ -142,19 +142,19 @@
 
 [66] S. Tian, L. Qu, L. Wang, K. Hu, N. Li, and W. Xu. A neural architecture search based framework for liquid state machine design. Neurocomputing, 443:174–182, 2021.<!-- [[#ref66]] ->
 
-[67]  Wen Xin Cheng, Ruobin Gao, PN Suganthan, and Kum Fai Yuen. Eeg-based emotion recognition using random convolutional neural networks. Engineering applications of artificial intelligence, 116:105349, 2022<!-- [[#ref67]] ->
+[67]  Wen Xin Cheng, Ruobin Gao, PN Suganthan, and Kum Fai Yuen. Eeg-based emotion recognition using random convolutional neural networks. Engineering applications of artificial intelligence, 116:105349, 2022<!-- [[#ref67]] -->
 
-[68] R Harikumar, C Ganesh Babu, and M Gowri Shankar. Extreme learning machine (elm) based performance analysis and epilepsy identification from eeg signals. IETE Journal of Research, 69(9):6304–6314, 2023. <!-- [[#ref68]] ->
+[68] R Harikumar, C Ganesh Babu, and M Gowri Shankar. Extreme learning machine (elm) based performance analysis and epilepsy identification from eeg signals. IETE Journal of Research, 69(9):6304–6314, 2023.<!-- [[#ref68]] -->
 
-[69] Jie Zhou, Xiongtao Zhang, and Zhibin Jiang. Recognition of imbalanced epileptic eeg signals by a graph-based extreme learning machine. Wireless Communications and Mobile Computing, 2021:1–12, 2021. <!-- [[#ref69]] ->
+[69] Jie Zhou, Xiongtao Zhang, and Zhibin Jiang. Recognition of imbalanced epileptic eeg signals by a graph-based extreme learning machine. Wireless Communications and Mobile Computing, 2021:1–12, 2021.<!-- [[#ref69]] -->
 
- [70] Yuliang Ma, Songjie Zhang, Donglian Qi, Zhizeng Luo, Rihui Li, Thomas Potter, and Yingchun Zhang. Driving drowsiness detection with eeg using a modified hierarchical extreme learning machine algorithm with particle swarm optimization: A pilot study. Electronics, 9(5):775, 2020.<!-- [[#ref70]] ->
+ [70] Yuliang Ma, Songjie Zhang, Donglian Qi, Zhizeng Luo, Rihui Li, Thomas Potter, and Yingchun Zhang. Driving drowsiness detection with eeg using a modified hierarchical extreme learning machine algorithm with particle swarm optimization: A pilot study. Electronics, 9(5):775, 2020.<!-- [[#ref70]] -->
 
-[70] Jiyao Liu, Hao Wu, Li Zhang, and Yanxi Zhao. Spatial-temporal transformers for eeg emotion recognition. In Proceedings of the 6th International Conference on Advances in Artificial Intelligence, pages 116–120, 2022. <!-- [[#ref70]] ->
+[71] Jiyao Liu, Hao Wu, Li Zhang, and Yanxi Zhao. Spatial-temporal transformers for eeg emotion recognition. In Proceedings of the 6th International Conference on Advances in Artificial Intelligence, pages 116–120, 2022.<!-- [[#ref71]] -->
 
-[71] Jian Zhou, Tiantian Zhao, Yong Xie, Fu Xiao, and Lijuan Sun. Emotion recognition based on brain connectivity reservoir and valence lateralization for cyber-physical-social systems. Pattern Recognition Letters, 161:154–160, 2022. <!-- [[#ref71]] ->
+[72] Jian Zhou, Tiantian Zhao, Yong Xie, Fu Xiao, and Lijuan Sun. Emotion recognition based on brain connectivity reservoir and valence lateralization for cyber-physical-social systems. Pattern Recognition Letters, 161:154–160, 2022.<!-- [[#ref72]] -->
 
-[72] Marcel F Hinss, Emilie S Jahanpour, Bertille Somon, Lou Pluchon, Frédéric Dehais, and Raphaëlle N Roy. Open multi-session and multi-task eeg cognitive dataset for passive brain-computer interface applications. Scientific Data, 10(1):85, 2023. <!-- [[#ref72]] ->
+[73] Marcel F Hinss, Emilie S Jahanpour, Bertille Somon, Lou Pluchon, Frédéric Dehais, and Raphaëlle N Roy. Open multi-session and multi-task eeg cognitive dataset for passive brain-computer interface applications. Scientific Data, 10(1):85, 2023.<!-- [[#ref73]] -->
 
 <!-- Enlace para volver a la introducción -->
 [Volver a la introducción](https://github.com/jogugil/MyRC/wiki/Introducción)
