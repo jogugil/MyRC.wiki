@@ -16,21 +16,51 @@ Las señales de electroencefalografía (EEG) son una representación directa de 
 
 Las señales EEG se forman mediante la superposición de múltiples corrientes sinápticas generadas por la actividad sincronizada de grandes poblaciones neuronales. Las corrientes sinápticas crean dipolos eléctricos cuyos campos se suman y pueden ser detectados a nivel macroelectrodo. La amplitud y frecuencia de las ondas EEG reflejan la dinámica de la actividad neuronal subyacente.
 
-Las ondas EEG se clasifican en varios tipos, cada una con características de frecuencia y amplitud específicas:
-
-* **Ondas Delta (0.5-4 Hz):** Predominan durante el sueño profundo y están asociadas con actividades regenerativas del cerebro.
-* **Ondas Theta (4-8 Hz):** Comunes en estados de somnolencia, meditación y etapas tempranas del sueño. También se observan durante tareas de memoria y aprendizaje.
-* **Ondas Alfa (8-12 Hz):** Asociadas con estados de relajación y alerta tranquila. Se generan principalmente en las regiones occipitales durante la vigilia relajada con los ojos cerrados.
-* **Ondas Beta (12-30 Hz):** Relacionadas con la actividad mental activa, atención y procesamiento de información. Se observan en estados de alerta y concentración.
-* **Ondas Gamma (30-100 Hz):** Asociadas con el procesamiento de información de alto nivel, la percepción consciente y la integración de diferentes modalidades sensoriales.
-
 El análisis de las señales EEG permite identificar distintos tipos de ondas cerebrales, cada una asociada con diferentes estados mentales y actividades. Estas ondas se clasifican según sus frecuencias y características específicas, proporcionando información valiosa sobre la actividad cerebral:
 
-* **Ondas Delta (1-5 Hz):** Asociadas con el sueño profundo y son predominantes en bebés.
-* **Ondas Theta (4-7 Hz):** Asociadas con creatividad y espontaneidad, pero también con distracción, ensoñaciones, depresión y otros trastornos emocionales. Los niños presentan amplitudes de ondas Theta mayores que los adultos.
-* **Ondas Alfa (8-12 Hz):** Relacionadas con la meditación y la sensación de calma interior. Son prominentes en las áreas posteriores del cerebro; sin embargo, su predominio en las zonas frontales puede indicar TDA-H, depresión y otros trastornos.
-* **Ondas Beta (13-21 Hz):** Comprenden la actividad de ondas rápidas y se asocian con concentración, orientación hacia el exterior o estados de reflexión. Las frecuencias dominantes de Beta son mayores en adultos que en niños, con máxima amplitud normalmente en regiones frontales del cerebro.
-* **Ondas Hi-Beta o Beta rápida (20-32 Hz):** Asociadas con la actividad cognitiva (resolver problemas, estudiar), pero también con preocupaciones, ansiedad y obsesiones.
+<ul>
+<li><strong>Ondas Delta:</strong>
+    <ul>
+    <li><strong>Frecuencia:</strong> 0.5-4 Hz</li>
+    <li><strong>Descripción:</strong> Predominan durante el sueño profundo y están asociadas con actividades regenerativas del cerebro. También son predominantes en bebés.</li>
+    </ul>
+</li>
+
+<li><strong>Ondas Theta:</strong>
+    <ul>
+    <li><strong>Frecuencia:</strong> 4-8 Hz (o 4-7 Hz según otras fuentes)</li>
+    <li><strong>Descripción:</strong> Comunes en estados de somnolencia, meditación y etapas tempranas del sueño. También se observan durante tareas de memoria y aprendizaje. Asociadas con creatividad, espontaneidad, distracción, ensoñaciones y ciertos trastornos emocionales. Los niños presentan amplitudes de ondas Theta mayores que los adultos.</li>
+    </ul>
+</li>
+
+<li><strong>Ondas Alfa:</strong>
+    <ul>
+    <li><strong>Frecuencia:</strong> 8-12 Hz</li>
+    <li><strong>Descripción:</strong> Asociadas con estados de relajación y alerta tranquila. Se generan principalmente en las regiones occipitales durante la vigilia relajada con los ojos cerrados. Pueden indicar TDA-H, depresión y otros trastornos cuando predominan en las zonas frontales.</li>
+    </ul>
+</li>
+
+<li><strong>Ondas Beta:</strong>
+    <ul>
+    <li><strong>Frecuencia:</strong> 12-30 Hz (o 13-21 Hz según otras fuentes)</li>
+    <li><strong>Descripción:</strong> Relacionadas con la actividad mental activa, atención y procesamiento de información. Se observan en estados de alerta y concentración. Las frecuencias dominantes de Beta son mayores en adultos que en niños, con máxima amplitud normalmente en regiones frontales del cerebro.</li>
+    </ul>
+</li>
+
+<li><strong>Ondas Gamma:</strong>
+    <ul>
+    <li><strong>Frecuencia:</strong> 30-100 Hz</li>
+    <li><strong>Descripción:</strong> Asociadas con el procesamiento de información de alto nivel, la percepción consciente y la integración de diferentes modalidades sensoriales.</li>
+    </ul>
+</li>
+
+<li><strong>Ondas Hi-Beta o Beta rápida:</strong>
+    <ul>
+    <li><strong>Frecuencia:</strong> 20-32 Hz</li>
+    <li><strong>Descripción:</strong> Asociadas con la actividad cognitiva (resolver problemas, estudiar), pero también con preocupaciones, ansiedad y obsesiones.</li>
+    </ul>
+</li>
+</ul>
 
 Las ondas EEG tienen una distribución específica de energía que puede variar según el estado mental y las actividades del individuo:
 
