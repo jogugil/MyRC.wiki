@@ -9,8 +9,9 @@
 
 2. Teoría General
    - [Neurociencia](Neurociencia)
-   - [Señales EEG](Señales-EEG)
+   - [Circuitos corticales y áreas funcionales](Circuitos-corticales-y-áreas-funcionales)
    - [Tipos de BCI](Tipos-de-BCI)
+   - [Señales EEG](Señales-EEG)
    - [Redes neuronales Recurrentes](rrnn)
 
 3. Preprocesamiento de Señales EEG
