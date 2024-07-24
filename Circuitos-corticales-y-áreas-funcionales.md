@@ -54,5 +54,5 @@
 
 <div align="center">
         <img src="https://github.com/user-attachments/assets/57a089d6-7c89-44a3-9150-b481b990e2d4" alt="Representación Esquemática de los Niveles de Estructura en el Sistema Nervioso" style="width:50%;">
-        <figcaption>Figura 2: Representación esquemática de los niveles de estructura en el sistema nervioso <a href="https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref74">[74]</a> </figcaption>.
+       <br><figcaption>Figura 2: Representación esquemática de los niveles de estructura en el sistema nervioso <a href="https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref74">[74]</a> </figcaption>.
 </div>
