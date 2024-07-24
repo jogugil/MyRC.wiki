@@ -334,12 +334,12 @@ Cada tipo de interfaz y electrodo en los sistemas BCI, tanto no invasivos como i
         </tbody>
 </table>
 
-<div aling='center'>
+<div align='center'>
         <img src="https://github.com/user-attachments/assets/90773eb6-946a-4e40-9e5a-15fe6bc860d9" alt="Posicionamiento electrodos Sistema Internacional 10-20" style="width:50%;">
         <br><figcaption>Figura 2: Posicionamiento electrodos Sistema Internacional 10-20</figcaption>
 </div>
 
-<div aling='center>
+<div align='center>
         <img src="https://github.com/user-attachments/assets/b029d8e7-4179-40e8-933f-e0702d221818" alt="Posicionamiento electrodos Sistema Internacional 10-10" style="width:50%;">
         <br><figcaption>Figura 3: Posicionamiento electrodos Sistema Internacional 10-10</figcaption>
 </div>
