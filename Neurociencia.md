@@ -193,8 +193,8 @@ Existen diferentes **tipos de circuitos neuronales:**
 3. **Circuitos divergentes:** Una neurona envía señales a múltiples neuronas, lo que permite la distribución de información a múltiples destinos.
 
 <p align="center">
-     <img src="https://github.com/jogugil/MyRC/assets/15160072/d6a30edb-52a1-4393-b7ab-119e678966b1" alt="Circuitos neuronales" >
-     <br><fcaption>Figura 5: Circuitos neuronales</fcaption>
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/d6a30edb-52a1-4393-b7ab-119e678966b1" alt="Tipos de circuitos neuronales" >
+     <br><fcaption>Figura 5: Tipos de circuitos neuronales</fcaption>
 </p>
 
 Además de su función específica, los circuitos neuronales también pueden interactuar entre sí para llevar a cabo tareas complejas y coordinar funciones cognitivas superiores. Por ejemplo, en la memoria y el aprendizaje, múltiples circuitos neuronales pueden trabajar en conjunto para almacenar, recuperar y procesar información de manera eficiente.
