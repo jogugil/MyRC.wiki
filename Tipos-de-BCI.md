@@ -4,8 +4,10 @@
     </a>
 </p>
 <hr class="custom-hr">
-## La electroencefalografías
-<a name="cap:apendice_bci"></a>
+
+## Interfaces Cerebrales No Invasivas mediante sensorización
+
+### La electroencefalografías
 
 La electroencefalografía, desarrollada por Hans Berger en 1929, es una técnica que monitorea la actividad eléctrica del sistema nervioso central en tiempo real mediante electrodos ubicados en el cuero cabelludo. Estos electrodos registran las diferencias de potencial generadas por las células piramidales de la corteza cerebral, que actúan como pequeños dipolos eléctricos cuya polaridad varía según el tipo de impulso recibido, ya sea inhibitorio o excitatorio. El EEG amplifica y analiza estas diferencias de potencial, permitiendo estudiar la topografía, polaridad y variaciones espaciales y temporales de los campos eléctricos cerebrales.
 
@@ -16,6 +18,7 @@ Los **interfaces Cerebro-Computadora (BCI)** representan una tecnología innovad
      <br><fcaption>Figura 1: Interfaces Cerebro-Computadora </fcaption>
  
 </p>
+
 ### Electrodos de superficie
 
 - **Localización**: Las señales EEG no invasivas se obtienen mediante electrodos de superficie que se colocan en el cuero cabelludo. Estos electrodos recogen las fluctuaciones de voltaje resultantes de la actividad neuronal en la corteza cerebral.
@@ -25,10 +28,6 @@ Los **interfaces Cerebro-Computadora (BCI)** representan una tecnología innovad
 
 - **Localización**: Se localizan en el cuero cabelludo, pero a diferencia de los electrodos de gel, los electrodos secos no requieren un medio conductor entre el electrodo y la piel. Recogen señales EEG similares a las de los electrodos de superficie tradicionales, aunque pueden tener mayor impedancia y ruido.
 - **Tipo de Onda y función**: Capturan las mismas ondas cerebrales que los electrodos de superficie tradicionales, incluyendo las ondas alfa, beta, theta y delta. Son más convenientes y rápidos de usar, ya que no necesitan preparación previa. Sin embargo, la calidad de la señal puede ser inferior comparada con los electrodos con gel, lo cual puede limitar su uso. Los electrodos de gel son preferidos para estudios que requieren alta precisión. Por ejemplo en el estudio de enfermedades o detección de lesiones. Mientras que los secos son más convenientes para aplicaciones menos exigentes en términos de calidad de señal y sobre todo en entornos donde la rapidez es más primordial, como por ejemplo en urgencias.
-
-## Otras Interfaces Cerebrales No Invasivas
-
-Además de los electrodos de superficie, existen interfaces cerebrales no invasivas basadas en otras tecnologías:
 
 ### Magnetoencefalografía (MEG)
 
