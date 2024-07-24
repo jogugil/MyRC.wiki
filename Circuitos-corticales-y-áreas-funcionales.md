@@ -166,31 +166,29 @@
 <p>Adicionalmente podemos tener en cuenta las regiones cerebrales y su funciones asociadas, relacionándolos con los electrodos presentes en dichas regiones:</p>
 
 <ul>
-    <li><strong>Descripción de Actividad Cerebral por Regiones y Electrodos Asociados</strong></li>
+<li><strong>Descripción de Actividad Cerebral por Regiones y Electrodos Asociados</strong></li>
+<li><strong>Corteza Frontal</strong>
+<p>Electrodos como Fp1, Fp2, F3, F4, F7 y F8 registran actividad desde la corteza prefrontal, involucrada en funciones ejecutivas, toma de decisiones y regulación emocional, incluyendo áreas como la corteza cingulada anterior y el córtex orbitofrontal.</p>
+</li>
 
-    <li><strong>Corteza Frontal</strong>
-        <p>Electrodos como Fp1, Fp2, F3, F4, F7 y F8 registran actividad desde la corteza prefrontal, involucrada en funciones ejecutivas, toma de decisiones y regulación emocional, incluyendo áreas como la corteza cingulada anterior y el córtex orbitofrontal.</p>
-    </li>
+<li><strong>Corteza Central</strong>
+<p>Electrodos como C3, C4 y Cz capturan actividad desde el área motora primaria y la corteza somatosensorial, fundamentales para la planificación y ejecución motora, así como el procesamiento sensorial.</p>
+</li>
 
-    <li><strong>Corteza Central</strong>
-        <p>Electrodos como C3, C4 y Cz capturan actividad desde el área motora primaria y la corteza somatosensorial, fundamentales para la planificación y ejecución motora, así como el procesamiento sensorial.</p>
-    </li>
+<li><strong>Corteza Parietal</strong>
+<p>Electrodos como P3, P4, Pz, PO7 y PO8 registran actividad desde regiones relacionadas con procesamiento espacial, control atencional y funciones sensoriomotoras, incluyendo el precuneus y la corteza parieto-occipital.</p>
+</li>
 
-    <li><strong>Corteza Parietal</strong>
-        <p>Electrodos como P3, P4, Pz, PO7 y PO8 registran actividad desde regiones relacionadas con procesamiento espacial, control atencional y funciones sensoriomotoras, incluyendo el precuneus y la corteza parieto-occipital.</p>
-    </li>
+<li><strong>Corteza Occipital</strong>
+<p>Electrodos como O1, O2 y Oz registran actividad desde el córtex visual primario y áreas asociativas visuales, esenciales para la percepción visual, reconocimiento de objetos y orientación espacial.</p>
+</li>
 
-    <li><strong>Corteza Occipital</strong>
-        <p>Electrodos como O1, O2 y Oz registran actividad desde el córtex visual primario y áreas asociativas visuales, esenciales para la percepción visual, reconocimiento de objetos y orientación espacial.</p>
-    </li>
-
-    <li><strong>Corteza Temporal</strong>
-        <p>Electrodos como T3, T4, T5 y T6 capturan actividad asociada con procesamiento auditivo, comprensión del lenguaje, memoria y regulación emocional, incluyendo áreas como el giro temporal superior y la unión temporoparietal.</p>
-    </li>
-
-    <li><strong>Electrodos Adicionales</strong>
-        <p>Electrodos como M1, M2 y los de referencia y tierra, ubicados fuera del área del cuero cabelludo, sirven como puntos de referencia cruciales para las grabaciones de EEG, asegurando una adquisición y análisis precisos de la señal.</p>
-    </li>
+<li><strong>Corteza Temporal</strong>
+<p>Electrodos como T3, T4, T5 y T6 capturan actividad asociada con procesamiento auditivo, comprensión del lenguaje, memoria y regulación emocional, incluyendo áreas como el giro temporal superior y la unión temporoparietal.</p>
+</li>
+<li><strong>Electrodos Adicionales</strong>
+<p>Electrodos como M1, M2 y los de referencia y tierra, ubicados fuera del área del cuero cabelludo, sirven como puntos de referencia cruciales para las grabaciones de EEG, asegurando una adquisición y análisis precisos de la señal.</p>
+</li>
 </ul>
 
 <p>Estos puntos integran las diferentes consideraciones sobre las ondas EEG con los estados mentales y las regiones de la corteza cerebral, resaltando la importancia de la localización de los electrodos en la investigación de la actividad cerebral y los procesos cognitivos.
@@ -199,19 +197,6 @@
 <p>Es importante tener en cuenta que los estados neuronales en reposo pueden implicar una red compleja de interacciones entre múltiples regiones del cerebro. Los electrodos específicos registran la actividad eléctrica en áreas cercanas a su ubicación en el cuero cabelludo, permitiendo así identificar patrones característicos asociados con diferentes estados cognitivos y emocionales.
 </p>
 
-<blockquote>
-<p>Una de las hipótesis de partida que barajamos, es la posible diferenciación en el EEG entre jóvenes y mayores debido al agotamiento o envejecimiento de funciones neuronales. Generalmente, los jóvenes son más activos, lo que implica una actividad neuronal más persistente. Presentando un ritmo de actividad neuronal más distintiva entre ellos.</p>
-
-<p>Nuestra hipótesis se basa en que los patrones EEG pueden cambiar con la edad. Los sujetos mayores pueden tener patrones más homogéneos debido a la atenuación de ciertas actividades cerebrales con el envejecimiento. Por otro lado, los sujetos jóvenes pueden mostrar mayor variabilidad en sus actividades cerebrales debido a diferencias en estilos de vida, niveles de actividad y otros factores no tan presentes en sujetos mayores, como diferencias en ritmos circadianos y niveles de estrés. Las pequeñas diferencias entre los sujetos mayores podrían deberse a diversos factores como diferentes grados de envejecimiento cerebral, posibles condiciones neurológicas, variabilidad en las respuestas cognitivas, y calidad de vida. Factores adicionales pueden incluir situaciones de estrés y enfermedades específicas que afectan a cada sujeto de manera diferente.</p>
-
-<p>En este sentido, deseamos determinar si el RC (Reservoir Computing) puede capturar características específicas de las señales EEG que reflejen estas diferencias de homogeneidad y variabilidad. Esto indicaría que el RC es efectivo en capturar características relevantes de las señales EEG para la clasificación. Además, confirmaríamos esta variabilidad y envejecimiento neuronal que se transforma en una atenuación de los patrones de actividad en los circuitos corticales.</p>
-
-<p>Para lograrlo, analizamos las representaciones internas del RC después de procesar las señales EEG de cada sujeto. Utilizamos métricas de similitud, como la similitud del coseno, para evaluar cómo de similares o diferentes son estas representaciones entre los jóvenes y los mayores. Al observar que los jóvenes tienen menos similitud entre ellos comparado con los mayores, podemos inferir que las actividades cerebrales de los jóvenes son más diversas. Este resultado es consistente con la idea de que los jóvenes tienen estilos de vida y patrones de actividad más variados.</p>
-
-<p>Por otro lado, una mayor similitud entre los sujetos mayores sugiere una mayor homogeneidad en sus patrones EEG, lo cual podría estar relacionado con una menor variabilidad en sus actividades diarias y un envejecimiento neuronal más uniforme. Si el RC capta efectivamente estas diferencias, su uso podría extenderse a aplicaciones clínicas, como la identificación temprana de patrones anormales asociados con el envejecimiento o condiciones neurológicas específicas.</p>
-
-<p>Este enfoque no solo tiene implicaciones teóricas sino también prácticas, ya que una mejor comprensión de cómo varían los patrones EEG con la edad puede mejorar los métodos de diagnóstico y seguimiento de enfermedades neurodegenerativas. En resumen, el RC podría convertirse en una herramienta poderosa para la neurociencia y la medicina, al proporcionar insights valiosos sobre la relación entre la edad y la actividad cerebral.</p>
-</blockquote>
 
 <h2>Selección de electrodos y patrones de EEG para distinguir entre jóvenes adultos y adultos mayores</h2>
 
@@ -220,13 +205,13 @@
 
 
 <ul>
-    <li><strong>Región Frontal</strong> (Fp1, Fp2, F3, F4, F7, F8, Fz, AFz): Las áreas frontales están asociadas con funciones ejecutivas, atención y memoria de trabajo. Con la edad, estas funciones pueden cambiar, lo que puede reflejarse en las señales EEG.</li>
+<li><strong>Región Frontal</strong> (Fp1, Fp2, F3, F4, F7, F8, Fz, AFz): Las áreas frontales están asociadas con funciones ejecutivas, atención y memoria de trabajo. Con la edad, estas funciones pueden cambiar, lo que puede reflejarse en las señales EEG.</li>
 
-    <li><strong>Región Central</strong> (C3, C4, Cz): La región central está relacionada con la integración sensoriomotora. Cambios en la plasticidad y en la actividad neuronal con la edad pueden ser detectados aquí.</li>
+<li><strong>Región Central</strong> (C3, C4, Cz): La región central está relacionada con la integración sensoriomotora. Cambios en la plasticidad y en la actividad neuronal con la edad pueden ser detectados aquí.</li>
 
-    <li><strong>Región Parietal</strong> (P3, P4, Pz): La actividad parietal está asociada con la atención y el procesamiento sensorial. Diferencias en la atención y el procesamiento cognitivo entre jóvenes y mayores pueden ser capturadas en estas áreas.</li>
+<li><strong>Región Parietal</strong> (P3, P4, Pz): La actividad parietal está asociada con la atención y el procesamiento sensorial. Diferencias en la atención y el procesamiento cognitivo entre jóvenes y mayores pueden ser capturadas en estas áreas.</li>
 
-    <li><strong>Región Occipital</strong> (O1, O2, Oz): La actividad occipital está relacionada con el procesamiento visual. Cambios en los ritmos alfa, que son prominentes en el estado de reposo, pueden ser un buen indicador de diferencias entre jóvenes y adultos mayores.</li>
+<li><strong>Región Occipital</strong> (O1, O2, Oz): La actividad occipital está relacionada con el procesamiento visual. Cambios en los ritmos alfa, que son prominentes en el estado de reposo, pueden ser un buen indicador de diferencias entre jóvenes y adultos mayores.</li>
 </ul>
 
 <h3>Patrón de Frecuencia</h3>
