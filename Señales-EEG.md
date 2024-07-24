@@ -10,6 +10,7 @@ Las señales de electroencefalografía (EEG) son una representación directa de 
 
 <p align="center">
   <img src="https://github.com/jogugil/MyRC/assets/15160072/64fd9a4a-99d1-4904-a285-3c9548122e8a" alt="imagen">
+<br><fcaption>>Figura 1: Esquema adquisición señales EEG</fcaption>
 </p>
 
 Las señales EEG se forman mediante la superposición de múltiples corrientes sinápticas generadas por la actividad sincronizada de grandes poblaciones neuronales. Las corrientes sinápticas crean dipolos eléctricos cuyos campos se suman y pueden ser detectados a nivel macroelectrodo. La amplitud y frecuencia de las ondas EEG reflejan la dinámica de la actividad neuronal subyacente.
