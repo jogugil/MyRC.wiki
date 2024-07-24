@@ -157,7 +157,7 @@ Sin embargo, las RNN tradicionales sufren de problemas de entrenamiento, como el
 
 ##### Tipos y Arquitecturas de Reservoir Computing
 
-1. **Echo State Network (ESN)**[[71]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref71),[[72]]:(https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref72),[[73]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref73):
+1. **Echo State Network (ESN)** [[71]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref71),[[72]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref72),[[73]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref73):
 
    La ecuación de actualización de una Echo State Network (ESN) se define como:
 
