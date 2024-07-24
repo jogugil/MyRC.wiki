@@ -60,46 +60,15 @@ Por otro lado, los **electrodos invasivos** se implantan directamente en el cere
 
 ### Electrodos intracorticales
 
-- **Señal obtenida**: Registran la actividad eléctrica directamente desde las neuronas individuales o grupos pequeños de neuronas en la corteza cerebral.
-- **Cómo lo hacen**: Se implantan microelectrodos en el tejido cerebral, captando potenciales de acción de una o más neuronas, proporcionando una resolución temporal y espacial muy alta.
-- **Utilización**: Se utilizan principalmente en investigaciones neurocientíficas avanzadas y en aplicaciones de BCI para controlar prótesis robóticas y otros dispositivos mediante la decodificación de señales neuronales precisas.
+Los microelectrodos implantados en el tejido cerebral permiten registrar la actividad eléctrica directamente desde neuronas individuales o pequeños grupos de neuronas en la corteza cerebral, proporcionando una resolución temporal y espacial muy alta. Para lograr esto, se implantan arrays de microelectrodos, como el Utah array, en áreas específicas de la corteza motora o sensorial. Estos electrodos intracorticales captan potenciales de acción y campos locales de múltiples neuronas, decodificando estas señales para controlar dispositivos externos. Esta técnica avanzada se utiliza principalmente en investigaciones neurocientíficas y en aplicaciones de interfaces cerebro-computadora (BCI), permitiendo a pacientes con parálisis restaurar funciones motoras. A través de la decodificación precisa de señales neuronales, los pacientes pueden controlar prótesis robóticas, mover cursores en pantallas de computadora y manejar otros dispositivos mediante el pensamiento, mejorando significativamente su calidad de vida.
 
 ### Electrocorticografía (ECoG)
 
-- **Señal obtenida**: La ECoG mide los potenciales eléctricos desde la superficie de la corteza cerebral.
-- **Cómo lo hacen**: Se colocan electrodos directamente sobre la superficie del cerebro, debajo de la duramadre, mediante una cirugía craneal. Registran las señales con una resolución mejor que la EEG de superficie, pero menos invasiva que los electrodos intracorticales.
-- **Utilización**: Se utiliza en estudios prequirúrgicos para mapear funciones cerebrales antes de la cirugía de epilepsia, así como en BCIs para aplicaciones de control motor y comunicación en pacientes con parálisis.
+La electrocorticografía (ECoG) mide los potenciales eléctricos directamente desde la superficie de la corteza cerebral. Para lograr esto, se colocan electrodos sobre la superficie del cerebro, debajo de la duramadre, mediante una cirugía craneal. Esta técnica proporciona una resolución mejor que la electroencefalografía (EEG) de superficie, pero es menos invasiva que los electrodos intracorticales. Los electrodos ECoG registran potenciales de campo locales, captando señales que luego se procesan para extraer comandos de control. La ECoG se utiliza en estudios prequirúrgicos para mapear funciones cerebrales antes de la cirugía de epilepsia, y en interfaces cerebro-computadora (BCI) para aplicaciones de control motor y comunicación en pacientes con parálisis. Estas interfaces permiten el control de dispositivos de asistencia, facilitando la comunicación y la rehabilitación neurocognitiva, con un menor riesgo quirúrgico en comparación con las BCIs intracorticales.
 
 ### Electrodos profundos (DBS, Deep Brain Stimulation)
 
-- **Señal obtenida**: Aunque principalmente se utilizan para estimular en lugar de registrar, algunos sistemas de DBS pueden registrar la actividad neuronal en áreas profundas del cerebro, como el tálamo, núcleo subtalámico y el globo pálido.
-- **Cómo lo hacen**: Los electrodos se implantan profundamente en el cerebro mediante un procedimiento quirúrgico. Pueden proporcionar estimulación eléctrica para tratar trastornos neurológicos como el Parkinson, temblor esencial y distonía.
-- **Utilización**: Además del tratamiento de trastornos del movimiento, algunos sistemas de DBS registran señales para investigar patrones de actividad cerebral y ajustar la estimulación terapéutica.
+La estimulación cerebral profunda (DBS) se utiliza principalmente para proporcionar estimulación eléctrica en áreas profundas del cerebro, como el tálamo, el núcleo subtalámico y el globo pálido, con el fin de tratar trastornos neurológicos como el Parkinson, el temblor esencial y la distonía. Aunque su función principal es la estimulación, algunos sistemas de DBS también tienen la capacidad de registrar la actividad neuronal en estas áreas profundas. Esto se logra mediante la implantación de electrodos en el cerebro a través de un procedimiento quirúrgico, que permite no solo la estimulación terapéutica sino también el registro de actividad neuronal. Estos registros pueden ayudar a investigar patrones de actividad cerebral y ajustar la estimulación terapéutica de manera más precisa. Además de su uso terapéutico para trastornos del movimiento, la capacidad de registrar señales neuronales mediante DBS contribuye a mejorar las estrategias de estimulación personalizada y fomenta el desarrollo de nuevas aplicaciones terapéuticas.
 
-## Interfaces Cerebrales Invasivas
-
-Además de los electrodos, los BCI requieren interfaces que permitan la comunicación entre el cerebro y los dispositivos externos. Las **gorras EEG** son una de las interfaces más utilizadas, ya que permiten la colocación rápida y fácil de electrodos de superficie en el cuero cabelludo. Estas gorras son versátiles y adecuadas para una variedad de aplicaciones, desde la investigación básica hasta el control de interfaces cerebro-computadora en tiempo real.
-
-Por otro lado, los **implantes cerebrales** son interfaces más invasivas que se utilizan en aplicaciones especializadas, como el control de prótesis neurales o la restauración de la función motora en personas con lesiones medulares. Estos implantes se colocan directamente en el cerebro y están diseñados para registrar señales neuronales con alta precisión y transmitirlas a dispositivos externos. Los sistemas de BCI invasivos, aunque más complejos y con mayores riesgos asociados a la cirugía, ofrecen una resolución espacial y temporal superior, lo que los hace ideales para aplicaciones que requieren precisión y alta fidelidad en la decodificación de señales neuronales. La elección del tipo de interfaz y electrodos invasivos depende del objetivo específico, balanceando entre la necesidad de precisión y los riesgos asociados a los procedimientos invasivos.
-
-### Sistemas de BCI intracortical
-
-- **Señal obtenida**: Utilizan electrodos intracorticales para registrar potenciales de acción y campos locales.
-- **Cómo lo hacen**: Se implantan arrays de microelectrodos (por ejemplo, Utah array) en la corteza motora o sensorial. Captan señales neuronales que luego se decodifican para controlar dispositivos externos.
-- **Utilización**: Estos sistemas se utilizan para restaurar funciones motoras en pacientes con parálisis, permitiéndoles controlar prótesis robóticas, cursos en pantallas de computadora y otros dispositivos mediante el pensamiento.
-
-### Sistemas de BCI basados en ECoG
-
-- **Señal obtenida**: Registran potenciales de campo locales desde la superficie de la corteza cerebral.
-- **Cómo lo hacen**: Electrodos ECoG se colocan sobre la corteza cerebral, y las señales captadas se procesan para extraer comandos de control.
-- **Utilización**: Estas interfaces se usan para aplicaciones similares a las BCIs intracorticales, pero con menos riesgo quirúrgico. Pueden ser útiles para control de dispositivos de asistencia, comunicación y rehabilitación neurocognitiva.
-
-### Sistemas de BCI con electrodos profundos
-
-- **Señal obtenida**: Registran actividad de neuronas profundas y proporcionan estimulación terapéutica.
-- **Cómo lo hacen**: Electrodos implantados en estructuras profundas del cerebro registran y/o estimulan para modular la actividad cerebral.
-- **Utilización**: Además de su uso terapéutico en trastornos del movimiento, la capacidad de registrar actividad neuronal puede contribuir a mejorar las estrategias de estimulación personalizada y el desarrollo de nuevas aplicaciones terapéuticas.
-
-## Conclusión
 
 Cada tipo de interfaz y electrodo en los sistemas BCI, tanto no invasivos como invasivos, tiene ventajas y desventajas en términos de la señal obtenida, resolución espacial y temporal, costo y conveniencia. La elección del método depende del objetivo específico del estudio o aplicación, balanceando entre la necesidad de precisión y los riesgos asociados a los procedimientos invasivos.
