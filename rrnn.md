@@ -50,7 +50,7 @@ $$ h^{(l)} = f^{(l)}(W^{(l)}h^{(l-1)} + b^{(l)}) $$
 
 $$ y = f^{(L)}(W^{(L)}h^{(L-1)} + b^{(L)}) $$
 
-Donde $h^{(l)}$ es la salida de la capa $l$, $W^{(l)}$ es la matriz de pesos de la capa $l$, $b^{(l)}$es el sesgo de la capa $l$, y $f^{(l)}$ es la función de activación de la capa \(l\). El proceso de backpropagation en redes neuronales profundas implica calcular los gradientes de la función de pérdida con respecto a los pesos de cada capa y actualizar los pesos utilizando un algoritmo de optimización como el descenso de gradiente estocástico.
+Donde $h^{(l)}$ es la salida de la capa $l$, $W^{(l)}$ es la matriz de pesos de la capa $l$, $b^{(l)}$ es el sesgo de la capa $l$, y $f^{(l)}$ es la función de activación de la capa \(l\). El proceso de backpropagation en redes neuronales profundas implica calcular los gradientes de la función de pérdida con respecto a los pesos de cada capa y actualizar los pesos utilizando un algoritmo de optimización como el descenso de gradiente estocástico.
 
 Las redes neuronales profundas han demostrado un rendimiento sobresaliente en una variedad de tareas de inteligencia artificial, incluido el reconocimiento de imágenes, el procesamiento del lenguaje natural, la traducción automática y el control de juegos. Su capacidad para aprender representaciones jerárquicas de datos ha sido fundamental para su éxito en estas aplicaciones, ya que les permite capturar características y patrones complejos en conjuntos de datos grandes y no estructurados.
 
