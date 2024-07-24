@@ -50,7 +50,7 @@ $$ h^{(l)} = f^{(l)}(W^{(l)}h^{(l-1)} + b^{(l)}) $$
 
 $$ y = f^{(L)}(W^{(L)}h^{(L-1)} + b^{(L)}) $$
 
-Donde $h^{(l)}$ es la salida de la capa $l$, $W^{(l)}$ es la matriz de pesos de la capa $l$, $b^{(l)}$ es el sesgo de la capa $l$, y $f^{(l)}$ es la función de activación de la capa \(l\). El proceso de backpropagation en redes neuronales profundas implica calcular los gradientes de la función de pérdida con respecto a los pesos de cada capa y actualizar los pesos utilizando un algoritmo de optimización como el descenso de gradiente estocástico.
+Donde $h^{(l)}$ es la salida de la capa $l$,  $W^{(l)}$ es la matriz de pesos de la capa $l$, $b^{(l)}$ es el sesgo de la capa $l$, y $f^{(l)}$ es la función de activación de la capa \(l\). El proceso de backpropagation en redes neuronales profundas implica calcular los gradientes de la función de pérdida con respecto a los pesos de cada capa y actualizar los pesos utilizando un algoritmo de optimización como el descenso de gradiente estocástico.
 
 Las redes neuronales profundas han demostrado un rendimiento sobresaliente en una variedad de tareas de inteligencia artificial, incluido el reconocimiento de imágenes, el procesamiento del lenguaje natural, la traducción automática y el control de juegos. Su capacidad para aprender representaciones jerárquicas de datos ha sido fundamental para su éxito en estas aplicaciones, ya que les permite capturar características y patrones complejos en conjuntos de datos grandes y no estructurados.
 
@@ -104,7 +104,7 @@ Las RNNs son redes neuronales que contienen ciclos en su arquitectura, permitien
 
 $$ h_{t} = f(W_{hh}h_{t-1} + W_{xh}x_{t}) $$
 
-Donde $h_{t} $ es el estado oculto en el tiempo $t$, $ x_{t}$ es la entrada en el tiempo $t$, $W_{hh}$ y $W_{xh}$ son matrices de pesos y $f$ es una función de activación.
+Donde $h_{t}$ es el estado oculto en el tiempo $t$, $x_{t}$ es la entrada en el tiempo $t$, $W_{hh}$ y $W_{xh}$ son matrices de pesos y $f$ es una función de activación.
 
 **Ejemplo de Uso**: Predicción de series temporales, reconocimiento de voz.
 
@@ -123,7 +123,7 @@ h_{t} &= o_{t} \odot \tanh(c_{t})
 \end{aligned}
 $$
 
-Donde $i_{t}$ es la puerta de entrada, $f_{t} $la puerta de olvido, $ o_{t}$la puerta de salida, $ g_{t}$ la puerta de celda y $c_{t}$ es la celda de memoria en el tiempo $t $.
+Donde $i_{t}$ es la puerta de entrada, $f_{t}$ la puerta de olvido, $o_{t}$ la puerta de salida, $g_{t}$ la puerta de celda y $c_{t}$ es la celda de memoria en el tiempo $t $.
 
 **Ejemplo de Uso**: Traducción automática, generación de texto.
 
@@ -143,7 +143,7 @@ $$
 
 
 
-Donde $z_{t}$ es la puerta de actualización, $r_{t}$ la puerta de reinicio y $\tilde{h}_{t}$es el estado candidato en el tiempo $t$
+Donde $z_{t}$ es la puerta de actualización, $r_{t}$ la puerta de reinicio y $\tilde{h}_{t}$ es el estado candidato en el tiempo $t$
 
 #### Reservoir Computing (RC)
 
@@ -167,7 +167,7 @@ $$
 
    Donde:
    - $h_t$ es el estado oculto en el tiempo $t$
-   - $x_t $es el vector de entrada en el tiempo $t$.
+   - $x_t$ es el vector de entrada en el tiempo $t$.
    - $W_{in}$  es la matriz de pesos que conecta la entrada con el estado oculto.
    - $W_{res}$ es la matriz de pesos que representa las conexiones recurrentes en el reservorio.
    - $f$ es una función de activación no lineal aplicada elemento por elemento.
