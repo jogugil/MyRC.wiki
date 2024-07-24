@@ -79,90 +79,87 @@
 </p>
 
 <ul>
-    <li><strong>Redes de modo por defecto (Default Mode Network, DMN):</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> Fp1, Fp2, Fz, F3, F4, F7, F8, FCz, FC3, FC4, FC5, FC6.</li>
-            <li><strong>Descripción:</strong> Actividad predominante en áreas frontales y centrales, asociadas con procesos de autorreferencia, introspección y procesamiento de la memoria autobiográfica.</li>
-        </ul>
-    </li>
+<li><strong>Redes de modo por defecto (Default Mode Network, DMN):</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> Fp1, Fp2, Fz, F3, F4, F7, F8, FCz, FC3, FC4, FC5, FC6.</li>
+<li><strong>Descripción:</strong> Actividad predominante en áreas frontales y centrales, asociadas con procesos de autorreferencia, introspección y procesamiento de la memoria autobiográfica.</li>
+</ul>
+</li>
 
-    <li><strong>Redes de atención y control ejecutivo:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> F1, F2, F5, F6, Fz, FC1, FC2, FC5, FC6, Cz, C3, C4.</li>
-            <li><strong>Descripción:</strong> Actividad relacionada con la atención sostenida, la planificación y la inhibición de respuestas automáticas.</li>
-        </ul>
-    </li>
+<li><strong>Redes de atención y control ejecutivo:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> F1, F2, F5, F6, Fz, FC1, FC2, FC5, FC6, Cz, C3, C4.</li>
+<li><strong>Descripción:</strong> Actividad relacionada con la atención sostenida, la planificación y la inhibición de respuestas automáticas.</li>
+</ul>
+</li>
 
-    <li><strong>Redes sensoriomotoras:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> C3, C4, Cz, CP3, CP4, CPz.</li>
-            <li><strong>Descripción:</strong> Actividad en áreas relacionadas con la percepción y el control motor.</li>
-        </ul>
-    </li>
+<li><strong>Redes sensoriomotoras:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> C3, C4, Cz, CP3, CP4, CPz.</li>
+<li><strong>Descripción:</strong> Actividad en áreas relacionadas con la percepción y el control motor.</li>
+</ul>
+</li>
 
-    <li><strong>Redes visuales:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> Oz, O1, O2, POz, PO3, PO4.</li>
-            <li><strong>Descripción:</strong> Actividad asociada con el procesamiento visual y la percepción espacial.</li>
-        </ul>
-    </li>
+<li><strong>Redes visuales:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> Oz, O1, O2, POz, PO3, PO4.</li>
+<li><strong>Descripción:</strong> Actividad asociada con el procesamiento visual y la percepción espacial.</li>
+</ul>
+</li>
 
-    <li><strong>Redes auditivas:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> T7, T8, TP7, TP8.</li>
-            <li><strong>Descripción:</strong> Actividad en áreas auditivas relacionadas con el procesamiento del sonido y la comunicación.</li>
-        </ul>
-    </li>
+<li><strong>Redes auditivas:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> T7, T8, TP7, TP8.</li>
+<li><strong>Descripción:</strong> Actividad en áreas auditivas relacionadas con el procesamiento del sonido y la comunicación.</li>
+</ul>
+</li>
 
-    <li><strong>Redes parieto-occipitales:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> Pz, P1, P2, P3, P4, P5, P6, P7, P8, POz, PO3, PO4.</li>
-            <li><strong>Descripción:</strong> Actividad en áreas parieto-occipitales relacionadas con la integración sensorial y la percepción espacial.</li>
-        </ul>
-    </li>
+<li><strong>Redes parieto-occipitales:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> Pz, P1, P2, P3, P4, P5, P6, P7, P8, POz, PO3, PO4.</li>
+<li><strong>Descripción:</strong> Actividad en áreas parieto-occipitales relacionadas con la integración sensorial y la percepción espacial.</li>
+</ul>
+</li>
 </ul>
 <ul>
-    <li><strong>Redes de modo por defecto (Default Mode Network, DMN):</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> Fp1, Fp2, Fz, F3, F4, F7, F8, FCz, FC3, FC4, FC5, FC6.</li>
-            <li><strong>Descripción:</strong> Actividad predominante en áreas frontales y centrales, asociadas con procesos de autorreferencia, introspección y procesamiento de la memoria autobiográfica.</li>
-        </ul>
-    </li>
+<li><strong>Redes de modo por defecto (Default Mode Network, DMN):</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> Fp1, Fp2, Fz, F3, F4, F7, F8, FCz, FC3, FC4, FC5, FC6.</li>
+<li><strong>Descripción:</strong> Actividad predominante en áreas frontales y centrales, asociadas con procesos de autorreferencia, introspección y procesamiento de la memoria autobiográfica.</li>
+</ul>
+</li>
+<li><strong>Redes de atención y control ejecutivo:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> F1, F2, F5, F6, Fz, FC1, FC2, FC5, FC6, Cz, C3, C4.</li>
+<li><strong>Descripción:</strong> Actividad relacionada con la atención sostenida, la planificación y la inhibición de respuestas automáticas.</li>
+</ul>
+</li>
+<li><strong>Redes sensoriomotoras:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> C3, C4, Cz, CP3, CP4, CPz.</li>
+<li><strong>Descripción:</strong> Actividad en áreas relacionadas con la percepción y el control motor.</li>
+</ul>
+</li>
+<li><strong>Redes visuales:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> Oz, O1, O2, POz, PO3, PO4.</li>
+<li><strong>Descripción:</strong> Actividad asociada con el procesamiento visual y la percepción espacial.</li>
+</ul>
+</li>
 
-    <li><strong>Redes de atención y control ejecutivo:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> F1, F2, F5, F6, Fz, FC1, FC2, FC5, FC6, Cz, C3, C4.</li>
-            <li><strong>Descripción:</strong> Actividad relacionada con la atención sostenida, la planificación y la inhibición de respuestas automáticas.</li>
-        </ul>
-    </li>
+<li><strong>Redes auditivas:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> T7, T8, TP7, TP8.</li>
+<li><strong>Descripción:</strong> Actividad en áreas auditivas relacionadas con el procesamiento del sonido y la comunicación.</li>
+</ul>
+</li>
 
-    <li><strong>Redes sensoriomotoras:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> C3, C4, Cz, CP3, CP4, CPz.</li>
-            <li><strong>Descripción:</strong> Actividad en áreas relacionadas con la percepción y el control motor.</li>
-        </ul>
-    </li>
-
-    <li><strong>Redes visuales:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> Oz, O1, O2, POz, PO3, PO4.</li>
-            <li><strong>Descripción:</strong> Actividad asociada con el procesamiento visual y la percepción espacial.</li>
-        </ul>
-    </li>
-
-    <li><strong>Redes auditivas:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> T7, T8, TP7, TP8.</li>
-            <li><strong>Descripción:</strong> Actividad en áreas auditivas relacionadas con el procesamiento del sonido y la comunicación.</li>
-        </ul>
-    </li>
-
-    <li><strong>Redes parieto-occipitales:</strong>
-        <ul>
-            <li><strong>Electrodos asociados:</strong> Pz, P1, P2, P3, P4, P5, P6, P7, P8, POz, PO3, PO4.</li>
-            <li><strong>Descripción:</strong> Actividad en áreas parieto-occipitales relacionadas con la integración sensorial y la percepción espacial.</li>
-        </ul>
-    </li>
+<li><strong>Redes parieto-occipitales:</strong>
+<ul>
+<li><strong>Electrodos asociados:</strong> Pz, P1, P2, P3, P4, P5, P6, P7, P8, POz, PO3, PO4.</li>
+<li><strong>Descripción:</strong> Actividad en áreas parieto-occipitales relacionadas con la integración sensorial y la percepción espacial.</li>
+</ul>
+</li>
 </ul>
 
 
