@@ -5,7 +5,7 @@
 </p>
 <hr class="custom-hr">
 
-## Interfaces Cerebrales No Invasivas mediante sensorización
+## Interfaces cerebrales no invasivas mediante sensorización
 
 ### La electroencefalografías
 
@@ -39,21 +39,21 @@ Los **interfaces Cerebro-Computadora (BCI)** representan una tecnología innovad
 - **Localización**: Los potenciales evocados son respuestas eléctricas generadas por el sistema nervioso central en respuesta a estímulos específicos, como visuales, auditivos o somatosensoriales. Los electrodos se colocan típicamente en el cuero cabelludo y otras partes según el estímulo a medir.
 - **Tipo de Onda y función**: Se utilizan en diagnósticos clínicos para evaluar la función sensorial y cognitiva del cerebro, como en la evaluación de la visión, audición, y en la investigación de los procesos cognitivos. Son esenciales en neurología para la detección y seguimiento de enfermedades neurológicas y para estudiar la plasticidad cerebral y la conectividad funcional. Existen diferentes tipos según la naturaleza del evento de estudio: **potenciales Visuales Evocados (VEP)** se produce ante estímulos visuales, útiles en la evaluación de la función visual y los trastornos de la visión; **Potenciales Auditivos Evocados (AEP)** estímulos auditivos, utilizadas para evaluar la audición y el procesamiento auditivo; y **Potenciales Somatosensoriales Evocados (SEP)** estímulos táctiles o eléctricos, utilizados en la evaluación del sistema somatosensorial y en el diagnóstico de desórdenes neurológicos.
 
-## Interfaces Cerebrales No Invasivas Basadas en Imagenología
+## Interfaces cerebrales no invasivas basadas en imagenología
 
 Estas interfaces utilizan técnicas de imagen avanzada para medir la actividad cerebral de manera no invasiva. A diferencia de los métodos basados en electrodos, estas tecnologías proporcionan información indirecta sobre la actividad neuronal al observar cambios en el flujo sanguíneo o el metabolismo cerebral.
 
-### Resonancia Magnética Funcional (fMRI)
+### Resonancia magnética funcional (fMRI)
 
 - **Señal obtenida**: La fMRI mide los cambios en el flujo sanguíneo y la oxigenación en el cerebro, reflejando la actividad neuronal indirectamente.
 - **Explicación**: Ofrece una excelente resolución espacial, lo que permite mapear áreas activas del cerebro con gran precisión. Es ampliamente usada en investigación cerebral y en estudios de localización de funciones cognitivas. Sin embargo, la resolución temporal es limitada y el equipo es costoso y voluminoso.
 
-### Tomografía por Emisión de Positrones (PET)
+### Tomografía por emisión de positrones (PET)
 
 - **Señal obtenida**: La PET mide la actividad metabólica del cerebro usando radioisótopos. Se inyecta un trazador radiactivo que emite positrones detectados por el escáner.
 - **Explicación**: Es útil para investigar procesos metabólicos y la actividad cerebral en enfermedades neurodegenerativas. Ofrece una buena resolución espacial, pero la resolución temporal es baja y el uso de radiación limita su frecuencia de uso.
 
-## Electrodos e Interfaces Cerebrales Invasivos
+## Electrodos e interfaces cerebrales invasivos
 
 Por otro lado, los **electrodos invasivos** se implantan directamente en el cerebro y ofrecen una mayor resolución espacial y una mejor calidad de señal. Estos electrodos son utilizados en aplicaciones más especializadas, como la investigación neurocientífica avanzada y el control de prótesis neurales. Aunque proporcionan una mayor precisión, el procedimiento invasivo para implantarlos conlleva riesgos y limitaciones éticas, lo que restringe su uso en aplicaciones clínicas y cotidianas. Los principales tipos de electrodos invasivos incluyen:
 
