@@ -156,5 +156,8 @@
 
 [73] Marcel F Hinss, Emilie S Jahanpour, Bertille Somon, Lou Pluchon, Frédéric Dehais, and Raphaëlle N Roy. Open multi-session and multi-task eeg cognitive dataset for passive brain-computer interface applications. Scientific Data, 10(1):85, 2023.<!-- [[#ref73]] -->
 
+[74]  Patricia Smith Churchland. Neurophilosophy: Toward a unified science of the mind-brain.
+MIT press, 1989<!-- [[#ref74]] -->
+
 <!-- Enlace para volver a la introducción -->
 [Volver a la introducción](https://github.com/jogugil/MyRC/wiki/Introducción)
