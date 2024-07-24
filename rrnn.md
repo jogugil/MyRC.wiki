@@ -178,6 +178,7 @@ $$
    **Aplicaciones**:
    - Predicción de series temporales.
    - Modelado dinámico.
+ 
 
 2. **Liquid State Machine (LSM)**
 
@@ -214,41 +215,27 @@ El Liquid State Machine se utiliza en diversas aplicaciones, incluyendo:
 - Procesamiento de señales biológicas: El LSM puede utilizarse para analizar y procesar señales biológicas complejas, como las provenientes del cerebro o de otros sistemas biológicos.
 - Reconocimiento de patrones complejos: Debido a su capacidad para capturar y procesar información de manera dinámica, el LSM es útil en aplicaciones de reconocimiento de patrones donde se requiere la detección de relaciones complejas entre diferentes variables.
 
-- **Extreme Learning Machine (ELM) [harikumar2023extreme, zhou2021recognition, ma2020driving]**:
+3. **Extreme Learning Machine (ELM) [harikumar2023extreme, zhou2021recognition, ma2020driving]**:
 
-
- 
 <p align="center">
      <img src="https://github.com/jogugil/MyRC/assets/15160072/43defbdd-80f1-4a68-839d-dad7656788d3" alt="Extreme Learning Machine Base" >
      <br><fcaption>Figura 5: Extreme Learning Machine Base</fcaption>
 </p>
 
-- Inspirado en la neurociencia: El LSM se basa en los principios biológicos del cerebro, especialmente en la dinámica de las redes neuronales.
-- Gran número de neuronas en el reservorio: El LSM cuenta con un reservorio compuesto por un gran número de neuronas interconectadas, lo que permite capturar una amplia gama de dinámicas.
-- Enfoque en la dinámica colectiva: El énfasis del LSM está en la dinámica colectiva del reservorio de neuronas, en lugar de centrarse en el comportamiento individual de cada neurona.
-
-### Aplicaciones:
-
-El Liquid State Machine se utiliza en diversas aplicaciones, incluyendo:
-
-- Procesamiento de señales biológicas: El LSM puede utilizarse para analizar y procesar señales biológicas complejas, como las provenientes del cerebro o de otros sistemas biológicos.
-- Reconocimiento de patrones complejos: Debido a su capacidad para capturar y procesar información de manera dinámica, el LSM es útil en aplicaciones de reconocimiento de patrones donde se requiere la detección de relaciones complejas entre diferentes variables.
-
-3. **Extreme Learning Machine (ELM) [harikumar2023extreme, zhou2021recognition, ma2020driving]**:
-
 Extreme Learning Machine (ELM) presenta las siguientes características distintivas:
 
-- Conexiones entre entrada y oculta establecidas de forma aleatoria: En ELM, las conexiones entre la capa de entrada y la capa oculta se establecen de manera aleatoria y no se modifican durante el entrenamiento.
-- Solo se entrena la capa de salida: La capa de salida de ELM es la única parte del modelo que se entrena mediante métodos de optimización, mientras que las conexiones hacia la capa oculta permanecen fijas.
+- Conexiones entre entrada y oculta establecidas de forma aleatoria: En ELM, las conexiones entre la capa de entrada y la capa oculta se establecen de -- Solo se entrena la capa de salida: La capa de salida de ELM es la única parte del modelo que se entrena mediante métodos de optimización, mientras que las conexiones hacia la capa oculta permanecen fijas.
+ 
 
-### Aplicaciones:
+**Aplicaciones:**
 
 Las aplicaciones principales de Extreme Learning Machine incluyen:
 
 - Clasificación: ELM se utiliza comúnmente en problemas de clasificación, donde se necesita asignar una etiqueta o categoría a un conjunto de datos.
 - Regresión: También se aplica en problemas de regresión, donde el objetivo es predecir un valor numérico continuo a partir de variables de entrada.
-
-Los diferentes tipos de Reservoir Computing representan una evolución significativa en el campo del aprendizaje automático y el procesamiento de señales, proporcionando soluciones eficaces para problemas complejos que involucran datos secuenciales. Su continua investigación y desarrollo prometen avances aún más emocionantes en el futuro.
+ 
+ 
+Los diferentes tipos de Reservoir Computing representan una evolución significativa en el campo del aprendizaje automático y el procesamiento de señales, proporcionando soluciones eficaces para problemas complejos que involucran datos secuenciales. Su continua investigación y desarrollo prometen avances aún más emocionantes en el futuro. 
 
 ## Consideraciones de las Redes Neuronales Recurrentes
 
