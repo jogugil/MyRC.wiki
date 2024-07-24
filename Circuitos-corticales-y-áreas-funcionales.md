@@ -57,30 +57,24 @@
        <br><figcaption>Figura 2: Representación esquemática de los niveles de estructura en el sistema nervioso <a href="https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref74">[74]</a> </figcaption>.
 </div>
 
-<h2>Interacción entre Señales EEG, Circuitos corticales y Regiones de la CC</h2>
+##Interacción entre señales EEG, circuitos corticales y regiones de la  corteza cerebral
 
-<p>
-    La relación entre los circuitos corticales y las señales EEG es intrínseca. Los patrones de ondas EEG reflejan la actividad sincronizada de redes neuronales específicas dentro de los circuitos corticales. Por ejemplo, las ondas alfa, que surgen de la actividad en la corteza occipital, indican un estado de relajación y procesamiento visual básico. En contraste, las ondas beta, que predominan en las regiones frontales, son indicativas de una mayor actividad cognitiva y procesamiento de información.
+<p>La relación entre los circuitos corticales y las señales EEG es intrínseca. Los patrones de ondas EEG reflejan la actividad sincronizada de redes neuronales específicas dentro de los circuitos corticales. Por ejemplo, las ondas alfa, que surgen de la actividad en la corteza occipital, indican un estado de relajación y procesamiento visual básico. En contraste, las ondas beta, que predominan en las regiones frontales, son indicativas de una mayor actividad cognitiva y procesamiento de información.
 </p>
 
-<p>
-    El análisis de señales EEG permite una comprensión más profunda de cómo los circuitos corticales generan patrones específicos de actividad eléctrica. Esto es crucial para diversas aplicaciones, desde la investigación básica en neurociencia hasta el desarrollo de interfaces cerebro-computadora y el diagnóstico clínico de trastornos neurológicos. La capacidad de analizar y interpretar las señales EEG en términos de la actividad de circuitos corticales subyacentes proporciona una herramienta poderosa para avanzar en nuestro entendimiento del cerebro humano.
+<p>El análisis de señales EEG permite una comprensión más profunda de cómo los circuitos corticales generan patrones específicos de actividad eléctrica. Esto es crucial para diversas aplicaciones, desde la investigación básica en neurociencia hasta el desarrollo de interfaces cerebro-computadora y el diagnóstico clínico de trastornos neurológicos. La capacidad de analizar y interpretar las señales EEG en términos de la actividad de circuitos corticales subyacentes proporciona una herramienta poderosa para avanzar en nuestro entendimiento del cerebro humano.
 </p>
 
-<p>
-    En este trabajo se pretende analizar las señales EEG en reposo de jóvenes adultos y adultos mayores, con el objetivo de explorar las diferencias entre ambos grupos demográficos. Este análisis puede arrojar luz sobre cómo cambia la actividad cerebral con la edad y su relación con la cognición. El estado de reposo, caracterizado por una baja actividad cognitiva, proporciona una oportunidad para explorar la actividad cerebral basal y su relación con la cognición en diferentes grupos de edad. Este estudio más profundo y de investigación científica se dejaría como trabajo futuro ligado al presente trabajo.
+<p>En este trabajo se pretende analizar las señales EEG en reposo de jóvenes adultos y adultos mayores, con el objetivo de explorar las diferencias entre ambos grupos demográficos. Este análisis puede arrojar luz sobre cómo cambia la actividad cerebral con la edad y su relación con la cognición. El estado de reposo, caracterizado por una baja actividad cognitiva, proporciona una oportunidad para explorar la actividad cerebral basal y su relación con la cognición en diferentes grupos de edad. Este estudio más profundo y de investigación científica se dejaría como trabajo futuro ligado al presente trabajo.
 </p>
 
-<p>
-    Es importante destacar que las señales EEG de jóvenes adultos y adultos mayores pueden diferir en términos de amplitud, frecuencia y otros parámetros. Por ejemplo, se espera que las señales EEG de adultos mayores muestren una disminución en la amplitud de las ondas cerebrales alfa en comparación con las de los jóvenes adultos. Además, pueden observarse diferencias en la sincronización y la coherencia de las ondas cerebrales entre los dos grupos.
+<p>Es importante destacar que las señales EEG de jóvenes adultos y adultos mayores pueden diferir en términos de amplitud, frecuencia y otros parámetros. Por ejemplo, se espera que las señales EEG de adultos mayores muestren una disminución en la amplitud de las ondas cerebrales alfa en comparación con las de los jóvenes adultos. Además, pueden observarse diferencias en la sincronización y la coherencia de las ondas cerebrales entre los dos grupos.
 </p>
 
-<p>
-    Teniendo en cuenta el problema a tratar en este proyecto podemos incluir diferentes aspectos relacionados con las zonas donde los electrodos/canales de nuestros datos han tomado el valor de la actividad neuronal y su posible asociación a un estado neuronal.
+<p>Teniendo en cuenta el problema a tratar en este proyecto podemos incluir diferentes aspectos relacionados con las zonas donde los electrodos/canales de nuestros datos han tomado el valor de la actividad neuronal y su posible asociación a un estado neuronal.
 </p>
 
-<p>
-    Los estados neuronales en reposo pueden ser caracterizados por diferentes patrones de actividad eléctrica en diversas regiones del cerebro. A continuación se exponen una breve relación de posibles estados neuronales en reposo y las regiones del cerebro donde podrían ser captados por electrodos específicos del sistema 10-20 de EEG:
+<p>Los estados neuronales en reposo pueden ser caracterizados por diferentes patrones de actividad eléctrica en diversas regiones del cerebro. A continuación se exponen una breve relación de posibles estados neuronales en reposo y las regiones del cerebro donde podrían ser captados por electrodos específicos del sistema 10-20 de EEG:
 </p>
 
 <ul>
@@ -127,9 +121,7 @@
     </li>
 </ul>
 
-<p>
-    Adicionalmente podemos tener en cuenta las regiones cerebrales y su funciones asociadas, relacionándolos con los electrodos presentes en dichas regiones:
-</p>
+<p>Adicionalmente podemos tener en cuenta las regiones cerebrales y su funciones asociadas, relacionándolos con los electrodos presentes en dichas regiones:</p>
 
 <ul>
     <li><strong>Descripción de Actividad Cerebral por Regiones y Electrodos Asociados</strong></li>
@@ -159,35 +151,32 @@
     </li>
 </ul>
 
-<p>
-    Estos puntos integran las diferentes consideraciones sobre las ondas EEG con los estados mentales y las regiones de la corteza cerebral, resaltando la importancia de la localización de los electrodos en la investigación de la actividad cerebral y los procesos cognitivos.
+<p>Estos puntos integran las diferentes consideraciones sobre las ondas EEG con los estados mentales y las regiones de la corteza cerebral, resaltando la importancia de la localización de los electrodos en la investigación de la actividad cerebral y los procesos cognitivos.
 </p>
 
-<p>
-    Es importante tener en cuenta que los estados neuronales en reposo pueden implicar una red compleja de interacciones entre múltiples regiones del cerebro. Los electrodos específicos registran la actividad eléctrica en áreas cercanas a su ubicación en el cuero cabelludo, permitiendo así identificar patrones característicos asociados con diferentes estados cognitivos y emocionales.
+<p>Es importante tener en cuenta que los estados neuronales en reposo pueden implicar una red compleja de interacciones entre múltiples regiones del cerebro. Los electrodos específicos registran la actividad eléctrica en áreas cercanas a su ubicación en el cuero cabelludo, permitiendo así identificar patrones característicos asociados con diferentes estados cognitivos y emocionales.
 </p>
 
 <blockquote>
-    <p>Una de las hipótesis de partida que barajamos, es la posible diferenciación en el EEG entre jóvenes y mayores debido al agotamiento o envejecimiento de funciones neuronales. Generalmente, los jóvenes son más activos, lo que implica una actividad neuronal más persistente. Presentando un ritmo de actividad neuronal más distintiva entre ellos.</p>
+<p>Una de las hipótesis de partida que barajamos, es la posible diferenciación en el EEG entre jóvenes y mayores debido al agotamiento o envejecimiento de funciones neuronales. Generalmente, los jóvenes son más activos, lo que implica una actividad neuronal más persistente. Presentando un ritmo de actividad neuronal más distintiva entre ellos.</p>
 
-    <p>Nuestra hipótesis se basa en que los patrones EEG pueden cambiar con la edad. Los sujetos mayores pueden tener patrones más homogéneos debido a la atenuación de ciertas actividades cerebrales con el envejecimiento. Por otro lado, los sujetos jóvenes pueden mostrar mayor variabilidad en sus actividades cerebrales debido a diferencias en estilos de vida, niveles de actividad y otros factores no tan presentes en sujetos mayores, como diferencias en ritmos circadianos y niveles de estrés. Las pequeñas diferencias entre los sujetos mayores podrían deberse a diversos factores como diferentes grados de envejecimiento cerebral, posibles condiciones neurológicas, variabilidad en las respuestas cognitivas, y calidad de vida. Factores adicionales pueden incluir situaciones de estrés y enfermedades específicas que afectan a cada sujeto de manera diferente.</p>
+<p>Nuestra hipótesis se basa en que los patrones EEG pueden cambiar con la edad. Los sujetos mayores pueden tener patrones más homogéneos debido a la atenuación de ciertas actividades cerebrales con el envejecimiento. Por otro lado, los sujetos jóvenes pueden mostrar mayor variabilidad en sus actividades cerebrales debido a diferencias en estilos de vida, niveles de actividad y otros factores no tan presentes en sujetos mayores, como diferencias en ritmos circadianos y niveles de estrés. Las pequeñas diferencias entre los sujetos mayores podrían deberse a diversos factores como diferentes grados de envejecimiento cerebral, posibles condiciones neurológicas, variabilidad en las respuestas cognitivas, y calidad de vida. Factores adicionales pueden incluir situaciones de estrés y enfermedades específicas que afectan a cada sujeto de manera diferente.</p>
 
-    <p>En este sentido, deseamos determinar si el RC (Reservoir Computing) puede capturar características específicas de las señales EEG que reflejen estas diferencias de homogeneidad y variabilidad. Esto indicaría que el RC es efectivo en capturar características relevantes de las señales EEG para la clasificación. Además, confirmaríamos esta variabilidad y envejecimiento neuronal que se transforma en una atenuación de los patrones de actividad en los circuitos corticales.</p>
+<p>En este sentido, deseamos determinar si el RC (Reservoir Computing) puede capturar características específicas de las señales EEG que reflejen estas diferencias de homogeneidad y variabilidad. Esto indicaría que el RC es efectivo en capturar características relevantes de las señales EEG para la clasificación. Además, confirmaríamos esta variabilidad y envejecimiento neuronal que se transforma en una atenuación de los patrones de actividad en los circuitos corticales.</p>
 
-    <p>Para lograrlo, analizamos las representaciones internas del RC después de procesar las señales EEG de cada sujeto. Utilizamos métricas de similitud, como la similitud del coseno, para evaluar cómo de similares o diferentes son estas representaciones entre los jóvenes y los mayores. Al observar que los jóvenes tienen menos similitud entre ellos comparado con los mayores, podemos inferir que las actividades cerebrales de los jóvenes son más diversas. Este resultado es consistente con la idea de que los jóvenes tienen estilos de vida y patrones de actividad más variados.</p>
+<p>Para lograrlo, analizamos las representaciones internas del RC después de procesar las señales EEG de cada sujeto. Utilizamos métricas de similitud, como la similitud del coseno, para evaluar cómo de similares o diferentes son estas representaciones entre los jóvenes y los mayores. Al observar que los jóvenes tienen menos similitud entre ellos comparado con los mayores, podemos inferir que las actividades cerebrales de los jóvenes son más diversas. Este resultado es consistente con la idea de que los jóvenes tienen estilos de vida y patrones de actividad más variados.</p>
 
-    <p>Por otro lado, una mayor similitud entre los sujetos mayores sugiere una mayor homogeneidad en sus patrones EEG, lo cual podría estar relacionado con una menor variabilidad en sus actividades diarias y un envejecimiento neuronal más uniforme. Si el RC capta efectivamente estas diferencias, su uso podría extenderse a aplicaciones clínicas, como la identificación temprana de patrones anormales asociados con el envejecimiento o condiciones neurológicas específicas.</p>
+<p>Por otro lado, una mayor similitud entre los sujetos mayores sugiere una mayor homogeneidad en sus patrones EEG, lo cual podría estar relacionado con una menor variabilidad en sus actividades diarias y un envejecimiento neuronal más uniforme. Si el RC capta efectivamente estas diferencias, su uso podría extenderse a aplicaciones clínicas, como la identificación temprana de patrones anormales asociados con el envejecimiento o condiciones neurológicas específicas.</p>
 
-    <p>Este enfoque no solo tiene implicaciones teóricas sino también prácticas, ya que una mejor comprensión de cómo varían los patrones EEG con la edad puede mejorar los métodos de diagnóstico y seguimiento de enfermedades neurodegenerativas. En resumen, el RC podría convertirse en una herramienta poderosa para la neurociencia y la medicina, al proporcionar insights valiosos sobre la relación entre la edad y la actividad cerebral.</p>
+<p>Este enfoque no solo tiene implicaciones teóricas sino también prácticas, ya que una mejor comprensión de cómo varían los patrones EEG con la edad puede mejorar los métodos de diagnóstico y seguimiento de enfermedades neurodegenerativas. En resumen, el RC podría convertirse en una herramienta poderosa para la neurociencia y la medicina, al proporcionar insights valiosos sobre la relación entre la edad y la actividad cerebral.</p>
 </blockquote>
 
-<h2>Selección de Electrodos y Patrones de EEG para Distinguir entre Jóvenes Adultos y Adultos Mayores</h2>
+##Selección de electrodos y patrones de EEG para distinguir entre jóvenes adultos y adultos mayores
 
-<p>
-    Para distinguir entre jóvenes adultos y adultos mayores utilizando lecturas de EEG en reposo, es importante seleccionar electrodos que capturen las actividades cerebrales más relevantes. En reposo, el cerebro exhibe ciertos ritmos y patrones de actividad que pueden variar con la edad. Aquí hay algunos electrodos y las regiones cerebrales que podrían ser particularmente útiles para esta tarea:
+<p>Para distinguir entre jóvenes adultos y adultos mayores utilizando lecturas de EEG en reposo, es importante seleccionar electrodos que capturen las actividades cerebrales más relevantes. En reposo, el cerebro exhibe ciertos ritmos y patrones de actividad que pueden variar con la edad. Aquí hay algunos electrodos y las regiones cerebrales que podrían ser particularmente útiles para esta tarea:
 </p>
 
-<h3>Regiones y Electrodos Clave</h3>
+###Regiones y Electrodos Clave
 
 <ul>
     <li><strong>Región Frontal</strong> (Fp1, Fp2, F3, F4, F7, F8, Fz, AFz): Las áreas frontales están asociadas con funciones ejecutivas, atención y memoria de trabajo. Con la edad, estas funciones pueden cambiar, lo que puede reflejarse en las señales EEG.</li>
@@ -209,8 +198,7 @@
 
 <h3>Estrategia de Selección de Electrodos</h3>
 
-<p>
-    Considerando lo anterior, aquí hay una lista de electrodos que podrían ser útiles para distinguir entre jóvenes adultos y adultos mayores:
+<p>Considerando lo anterior, aquí hay una lista de electrodos que podrían ser útiles para distinguir entre jóvenes adultos y adultos mayores:
 </p>
 
 <ul>
@@ -220,14 +208,12 @@
     <li><strong>Occipitales:</strong> O1, O2, Oz</li>
 </ul>
 
-<p>
-    Estos electrodos cubrirán las regiones clave donde es probable que se encuentren diferencias significativas en las actividades cerebrales entre los dos grupos de edad.
+<p>Estos electrodos cubrirán las regiones clave donde es probable que se encuentren diferencias significativas en las actividades cerebrales entre los dos grupos de edad.
 </p>
 
-<h3>Algunas consideraciones adicionales sobre las señales EEG</h3>
+###Algunas consideraciones adicionales sobre las señales EEG
 
-<p>
-    El análisis de las señales EEG permite identificar distintos tipos de ondas cerebrales, cada una asociada con diferentes estados mentales y actividades. Estas ondas se clasifican según sus frecuencias y características específicas, proporcionando información valiosa sobre la actividad cerebral:
+<p>El análisis de las señales EEG permite identificar distintos tipos de ondas cerebrales, cada una asociada con diferentes estados mentales y actividades. Estas ondas se clasifican según sus frecuencias y características específicas, proporcionando información valiosa sobre la actividad cerebral:
 </p>
 
 <ul>
@@ -238,6 +224,5 @@
     <li><strong>Ondas Hi-Beta o Beta rápida (20-32 Hz):</strong> Asociadas con la actividad cognitiva (resolver problemas, estudiar), pero también con preocupaciones, ansiedad y obsesiones.</li>
 </ul>
 
-<p>
-    Las ondas cerebrales y su distribución específica de energía pueden ser registradas mediante electrodos colocados en regiones específicas del cuero cabelludo, según el sistema 10-20 de EEG vistos en la sección anterior.
+<p>Las ondas cerebrales y su distribución específica de energía pueden ser registradas mediante electrodos colocados en regiones específicas del cuero cabelludo, según el sistema 10-20 de EEG vistos en la sección anterior.
 </p>
