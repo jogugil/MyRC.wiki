@@ -10,14 +10,11 @@
 La electroencefalografía, desarrollada por Hans Berger en 1929, es una técnica que monitorea la actividad eléctrica del sistema nervioso central en tiempo real mediante electrodos ubicados en el cuero cabelludo. Estos electrodos registran las diferencias de potencial generadas por las células piramidales de la corteza cerebral, que actúan como pequeños dipolos eléctricos cuya polaridad varía según el tipo de impulso recibido, ya sea inhibitorio o excitatorio. El EEG amplifica y analiza estas diferencias de potencial, permitiendo estudiar la topografía, polaridad y variaciones espaciales y temporales de los campos eléctricos cerebrales.
 
 Los **interfaces Cerebro-Computadora (BCI)** representan una tecnología innovadora que permite la comunicación directa entre el cerebro humano y dispositivos externos, como computadoras o prótesis. Estas interfaces son fundamentales en campos como la neurociencia, la rehabilitación y la ingeniería biomédica, y su desarrollo continuo está ampliando las posibilidades de interacción entre el cerebro y la tecnología. Existen diferentes tipos de electrodos según su colocación: Los electrodos pueden ser colocados en el cuero cabelludo (EEG estándar); en la superficie cortical (EEG cortical); o dentro del cerebro (EEG de profundidad).
-![image]()
-
  
 <p align="center">
- 
      <img src="https://github.com/user-attachments/assets/e5a916ab-49e4-4017-ad9d-4fd39b70547c" alt="Interfaces Cerebro-Computadora"  >
      <br><fcaption>Figura 1: Interfaces Cerebro-Computadora </fcaption>
-    </a>
+ 
 </p>
 ### Electrodos de superficie
 
