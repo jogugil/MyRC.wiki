@@ -1,3 +1,11 @@
+<!-- Enlace de vuelta al índice con una imagen, alineado a la derecha -->
+<p align="right">
+    <a href="https://github.com/jogugil/MyRC/wiki">
+        <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
+
 <p>El estudio del cerebro humano representa un desafío formidable, siendo uno de los sistemas más complejos conocidos por la humanidad. A lo largo del tiempo, la neuroimagen y la electrofisiología han sido herramientas vitales para desentrañar los misterios de la actividad cerebral. En sus inicios, estas disciplinas se centraban en la identificación de regiones específicas asociadas a ciertas tareas o patrones locales de actividad. Sin embargo, la comprensión actual del cerebro ha evolucionado hacia la percepción de la actividad cerebral como un fenómeno temporal y espacialmente extendido. Hoy en día, se reconoce al cerebro como una intrincada red de regiones interconectadas, cuya actividad fluctuante y coordinada da lugar a una amplia gama de funciones cognitivas y conductuales (<a href="https://github.com/jogugil/MyRC/wiki/Neurociencia">ver redes neuronales y áreas funcionales</a>).</p>
 
 <p>El cerebro humano presenta una arquitectura neuronal altamente compleja, compuesta por una variedad de tipos de neuronas y redes interconectadas que dan lugar a una rica diversidad de circuitos corticales. Los circuitos corticales representan la base funcional de esta organización, constituidos por redes de neuronas interconectadas que procesan información a través de conexiones sinápticas específicas. Estas conexiones permiten la comunicación eficiente entre diferentes áreas corticales: frontal, parietal, temporal y occipital, cada uno con funciones especializadas. El lóbulo frontal, por ejemplo, es crucial para funciones ejecutivas, toma de decisiones y control motor, mientras que el lóbulo parietal está implicado en la percepción sensorial y la integración espacial. El lóbulo temporal es esencial para el procesamiento auditivo y la memoria, y el lóbulo occipital se encarga principalmente del procesamiento visual.</p>
