@@ -87,9 +87,9 @@ Cada tipo de interfaz y electrodo en los sistemas BCI, tanto no invasivos como i
         <img src="https://github.com/user-attachments/assets/f66cd3d2-77f2-48ab-88ea-23976499407b" alt="Posición electrodos desde diferentes perspectivas" style="width:50%;">
         <br><figcaption>Figura 1: Posición electrodos desde diferentes perspectivas</figcaption>
 </div>
-
+<div align='center'>
 <table>
-        <caption>Lista de todos los electrodos EEG Sistema Internacional 10-20 y sus posiciones, además de algunos electrodos adicionales.</caption>
+        <caption> Tabla 1: Lista de todos los electrodos EEG Sistema Internacional 10-20 y sus posiciones, además de algunos electrodos adicionales.</caption>
         <thead>
             <tr>
                 <th>Electrodo</th>
@@ -333,13 +333,13 @@ Cada tipo de interfaz y electrodo en los sistemas BCI, tanto no invasivos como i
             </tr>
         </tbody>
 </table>
-
+</div>
 <div align='center'>
         <img src="https://github.com/user-attachments/assets/90773eb6-946a-4e40-9e5a-15fe6bc860d9" alt="Posicionamiento electrodos Sistema Internacional 10-20" style="width:50%;">
         <br><figcaption>Figura 2: Posicionamiento electrodos Sistema Internacional 10-20</figcaption>
 </div>
 
-<div align='center>
+<div align='center'>
         <img src="https://github.com/user-attachments/assets/b029d8e7-4179-40e8-933f-e0702d221818" alt="Posicionamiento electrodos Sistema Internacional 10-10" style="width:50%;">
         <br><figcaption>Figura 3: Posicionamiento electrodos Sistema Internacional 10-10</figcaption>
 </div>
