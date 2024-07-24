@@ -2,7 +2,7 @@
 
 <p>El cerebro humano presenta una arquitectura neuronal altamente compleja, compuesta por una variedad de tipos de neuronas y redes interconectadas que dan lugar a una rica diversidad de circuitos corticales. Los circuitos corticales representan la base funcional de esta organización, constituidos por redes de neuronas interconectadas que procesan información a través de conexiones sinápticas específicas. Estas conexiones permiten la comunicación eficiente entre diferentes áreas corticales: frontal, parietal, temporal y occipital, cada uno con funciones especializadas. El lóbulo frontal, por ejemplo, es crucial para funciones ejecutivas, toma de decisiones y control motor, mientras que el lóbulo parietal está implicado en la percepción sensorial y la integración espacial. El lóbulo temporal es esencial para el procesamiento auditivo y la memoria, y el lóbulo occipital se encarga principalmente del procesamiento visual.</p>
 
-    <table>
+<table>
         <caption>Funciones cerebrales relacionadas con los lóbulos cerebrales.</caption>
         <thead>
             <tr>
@@ -32,9 +32,9 @@
                 <td>Memoria, significado e interpretación, y procesamiento de los estímulos auditivos.</td>
             </tr>
         </tbody>
-    </table>
+</table>
 
-    <p>Estas áreas comparten una composición celular básica de neuronas excitatorias e inhibidoras, cuyas conexiones forman circuitos que procesan información y cuya disfunción subyace a trastornos neurológicos y psiquiátricos como convulsiones, demencia y esquizofrenia.</p>
+<p>Estas áreas comparten una composición celular básica de neuronas excitatorias e inhibidoras, cuyas conexiones forman circuitos que procesan información y cuya disfunción subyace a trastornos neurológicos y psiquiátricos como convulsiones, demencia y esquizofrenia.</p>
 
     <figure>
         <img src="regiones_lobulos_cortical.png" alt="Áreas de regiones corticales" style="width:40%;">
