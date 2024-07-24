@@ -47,7 +47,7 @@
 
 <p align="center">
      <img src="https://github.com/user-attachments/assets/6071576d-80dc-47b3-b699-f959816079a4" alt="Áreas de regiones corticales" style="width:40%;">
-     <br><figcaption>Figura 1: Áreas de regiones corticales</figcaption>
+     <br><figcaption>Figura 1: Áreas de regiones corticales <a href="https://culturacientifica.com/2017/09/05/sistemas-nerviosos-las-areas-asociativas/">[link]</a></figcaption>
 </p>
 
 <p>Estos circuitos, distribuidos a lo largo de diferentes regiones cerebrales, desempeñan roles específicos en el procesamiento de información y la generación de patrones de actividad neuronal. Además, la arquitectura neuronal del cerebro exhibe una organización meticulosa en múltiples niveles, desde las conexiones sinápticas a nivel microscópico hasta las interacciones entre regiones corticales a nivel macroscópico. Esta intrincada red de neuronas y conexiones desempeña un papel fundamental en la generación y transmisión de señales eléctricas, las cuales pueden ser registradas mediante técnicas como la electroencefalografía (EEG). Esta comprensión profunda sienta las bases para explorar las técnicas de procesado de señales temporales presentes en los EEG, con el fin de capturar patrones complejos de actividad neuronal y, con ello, conocer aspectos de la cognición del sujeto, como sus emociones, estados neuronales, movimientos o percepciones visuales y/o auditivas.</p>
