@@ -71,3 +71,275 @@ La estimulación cerebral profunda (DBS) se utiliza principalmente para proporci
 
 
 Cada tipo de interfaz y electrodo en los sistemas BCI, tanto no invasivos como invasivos, tiene ventajas y desventajas en términos de la señal obtenida, resolución espacial y temporal, costo y conveniencia. La elección del método depende del objetivo específico del estudio o aplicación, balanceando entre la necesidad de precisión y los riesgos asociados a los procedimientos invasivos.
+
+
+##Colocación de electrodos
+
+<p>La colocación de los electrodos para el EEG sigue el sistema internacional que los etiqueta según las áreas de la corteza cerebral mencionadas a continuación. Las etiquetas se refieren al lóbulo o área del cerebro que está siendo registrada por cada sensor.</p>
+
+<ul>
+        <li>Las principales áreas son frontopolar (Fp), frontal (F), central (C), temporal (T), parietal (P) y occipital (O).</li>
+        <li>En cuanto a su ubicación lateralizada, los números impares (1, 3, 5, 7) se refieren a los electrodos colocados en el hemisferio izquierdo, mientras que los números pares (2, 4, 6, 8) se refieren a los del hemisferio derecho.</li>
+        <li>Los electrodos que están sobre la línea media (línea cero) están etiquetados con la letra "z". En la <strong>Tabla 1</strong> se muestran todas las coordenadas de los electrodos EEG y los electrodos adicionales.</li>
+    </ul>
+
+<div aling='center'>
+        <img src="https://github.com/user-attachments/assets/f66cd3d2-77f2-48ab-88ea-23976499407b" alt="Posición electrodos desde diferentes perspectivas" style="width:50%;">
+        <br><figcaption>Figura 1: Posición electrodos desde diferentes perspectivas</figcaption>
+</div>
+
+<table>
+        <caption>Lista de todos los electrodos EEG Sistema Internacional 10-20 y sus posiciones, además de algunos electrodos adicionales.</caption>
+        <thead>
+            <tr>
+                <th>Electrodo</th>
+                <th>Nombre completo/descripción</th>
+                <th>X</th>
+                <th>Y</th>
+                <th>Z</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Fp1</td>
+                <td>Frontopolar 1</td>
+                <td>-26.81</td>
+                <td>84.06</td>
+                <td>-10.56</td>
+            </tr>
+            <tr>
+                <td>Fp2</td>
+                <td>Frontopolar 2</td>
+                <td>29.41</td>
+                <td>83.74</td>
+                <td>-10.04</td>
+            </tr>
+            <tr>
+                <td>F7</td>
+                <td>Frontal 7</td>
+                <td>-66.99</td>
+                <td>41.69</td>
+                <td>-15.96</td>
+            </tr>
+            <tr>
+                <td>F3</td>
+                <td>Frontal 3</td>
+                <td>-48.05</td>
+                <td>51.87</td>
+                <td>39.87</td>
+            </tr>
+            <tr>
+                <td>Fz</td>
+                <td>Frontal cero</td>
+                <td>0.90</td>
+                <td>57.01</td>
+                <td>66.36</td>
+            </tr>
+            <tr>
+                <td>F4</td>
+                <td>Frontal 4</td>
+                <td>50.38</td>
+                <td>51.84</td>
+                <td>41.33</td>
+            </tr>
+            <tr>
+                <td>F8</td>
+                <td>Frontal 8</td>
+                <td>68.71</td>
+                <td>41.16</td>
+                <td>-15.31</td>
+            </tr>
+            <tr>
+                <td>FC3</td>
+                <td>Frontocentral 3</td>
+                <td>-58.83</td>
+                <td>21.02</td>
+                <td>54.82</td>
+            </tr>
+            <tr>
+                <td>FCz</td>
+                <td>Frontocentral cero</td>
+                <td>0.57</td>
+                <td>24.63</td>
+                <td>87.63</td>
+            </tr>
+            <tr>
+                <td>FC4</td>
+                <td>Frontocentral 4</td>
+                <td>60.29</td>
+                <td>21.16</td>
+                <td>55.58</td>
+            </tr>
+            <tr>
+                <td>T7</td>
+                <td>Temporal 7</td>
+                <td>-83.36</td>
+                <td>-16.52</td>
+                <td>-12.65</td>
+            </tr>
+            <tr>
+                <td>C3</td>
+                <td>Central 3</td>
+                <td>-65.57</td>
+                <td>-13.25</td>
+                <td>64.98</td>
+            </tr>
+            <tr>
+                <td>Cz</td>
+                <td>Central cero</td>
+                <td>0.23</td>
+                <td>-11.28</td>
+                <td>99.81</td>
+            </tr>
+            <tr>
+                <td>C4</td>
+                <td>Central 4</td>
+                <td>66.50</td>
+                <td>-12.80</td>
+                <td>65.11</td>
+            </tr>
+            <tr>
+                <td>T8</td>
+                <td>Temporal 8</td>
+                <td>84.44</td>
+                <td>-16.65</td>
+                <td>-11.79</td>
+            </tr>
+            <tr>
+                <td>CP3</td>
+                <td>Centroparietal 3</td>
+                <td>-65.51</td>
+                <td>-48.48</td>
+                <td>68.57</td>
+            </tr>
+            <tr>
+                <td>CPz</td>
+                <td>Centroparietal cero</td>
+                <td>-0.42</td>
+                <td>-48.77</td>
+                <td>98.37</td>
+            </tr>
+            <tr>
+                <td>CP4</td>
+                <td>Centroparietal 4</td>
+                <td>65.03</td>
+                <td>-48.35</td>
+                <td>68.57</td>
+            </tr>
+            <tr>
+                <td>P7/T5</td>
+                <td>Temporal 5</td>
+                <td>-71.46</td>
+                <td>-75.17</td>
+                <td>-3.70</td>
+            </tr>
+            <tr>
+                <td>P3</td>
+                <td>Parietal 3</td>
+                <td>-55.07</td>
+                <td>-80.11</td>
+                <td>59.44</td>
+            </tr>
+            <tr>
+                <td>Pz</td>
+                <td>Parietal cero</td>
+                <td>-0.87</td>
+                <td>-82.23</td>
+                <td>82.43</td>
+            </tr>
+            <tr>
+                <td>P4</td>
+                <td>Parietal 4</td>
+                <td>53.51</td>
+                <td>-80.13</td>
+                <td>59.40</td>
+            </tr>
+            <tr>
+                <td>P8/T6</td>
+                <td>Temporal 6</td>
+                <td>71.10</td>
+                <td>-75.17</td>
+                <td>-3.69</td>
+            </tr>
+            <tr>
+                <td>O1</td>
+                <td>Occipital 1</td>
+                <td>-28.98</td>
+                <td>-114.52</td>
+                <td>9.67</td>
+            </tr>
+            <tr>
+                <td>Oz</td>
+                <td>Occipital cero</td>
+                <td>-1.41</td>
+                <td>-117.79</td>
+                <td>15.84</td>
+            </tr>
+            <tr>
+                <td>O2</td>
+                <td>Occipital 2</td>
+                <td>26.89</td>
+                <td>-114.68</td>
+                <td>9.45</td>
+            </tr>
+            <tr>
+                <td>VPVA</td>
+                <td>Vertical positivo vertical arriba</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>VNVB</td>
+                <td>Vertical negativo vertical abajo</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>HOHL</td>
+                <td>Horizontal izquierda</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>HNHR</td>
+                <td>Horizontal derecha</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Erbs</td>
+                <td>ECG medido en la clavícula</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>OrbOcc</td>
+                <td>Orbicularis Oculi (entre VNVB y HOHL)</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>MASS</td>
+                <td>Masetero</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+</table>
+
+<div aling='center'>
+        <img src="https://github.com/user-attachments/assets/90773eb6-946a-4e40-9e5a-15fe6bc860d9" alt="Posicionamiento electrodos Sistema Internacional 10-20" style="width:50%;">
+        <br><figcaption>Figura 2: Posicionamiento electrodos Sistema Internacional 10-20</figcaption>
+</div>
+
+<div aling='center>
+        <img src="https://github.com/user-attachments/assets/b029d8e7-4179-40e8-933f-e0702d221818" alt="Posicionamiento electrodos Sistema Internacional 10-10" style="width:50%;">
+        <br><figcaption>Figura 3: Posicionamiento electrodos Sistema Internacional 10-10</figcaption>
+</div>
