@@ -157,7 +157,7 @@ Sin embargo, las RNN tradicionales sufren de problemas de entrenamiento, como el
 
 ##### Tipos y Arquitecturas de Reservoir Computing
 
-1. **Echo State Network (ESN)**[[71]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref71),[[72]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref72),[[73]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref73):
+1. **Echo State Network (ESN)**[[71]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref71),[[72]]:(https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref72),[[73]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref73):
 
    La ecuación de actualización de una Echo State Network (ESN) se define como:
 
@@ -181,7 +181,7 @@ $$
    - Modelado dinámico.
  
 
-2. **Liquid State Machine (LSM) [[66]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref66),[[67]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref67)**
+2. **Liquid State Machine (LSM)** [[66]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref66),[[67]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref67):
 
    Las Liquid State Machines son otra arquitectura dentro del Reservoir Computing que se inspira en el comportamiento dinámico de los circuitos neuronales biológicos. La idea es usar un reservorio de neuronas con conexiones recurrentes que actúan como un "líquido" capaz de transformar las entradas en una representación dinámica útil para la tarea de salida.
 
