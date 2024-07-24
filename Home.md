@@ -55,5 +55,7 @@
 11. [Conclusión y Discusiòn](Conclusión-y-disusión)
 12. [Bibliografía](Bibliografía)
 
+
 A. [Estudio Correlación EEG vs Proceamiento EEG mediante RC-ESN](Correlación-vs-reservoir-computing)
+
 B. [Estudio edad cerebral vs física](Edad-cerebral)
