@@ -180,7 +180,7 @@ $$
    - Modelado dinámico.
  
 
-* 2. **Liquid State Machine (LSM)**
+* 2. **Liquid State Machine (LSM) [[66]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref66),[[67]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref67)**
 
    Las Liquid State Machines son otra arquitectura dentro del Reservoir Computing que se inspira en el comportamiento dinámico de los circuitos neuronales biológicos. La idea es usar un reservorio de neuronas con conexiones recurrentes que actúan como un "líquido" capaz de transformar las entradas en una representación dinámica útil para la tarea de salida.
 
@@ -215,7 +215,7 @@ El Liquid State Machine se utiliza en diversas aplicaciones, incluyendo:
 - Procesamiento de señales biológicas: El LSM puede utilizarse para analizar y procesar señales biológicas complejas, como las provenientes del cerebro o de otros sistemas biológicos.
 - Reconocimiento de patrones complejos: Debido a su capacidad para capturar y procesar información de manera dinámica, el LSM es útil en aplicaciones de reconocimiento de patrones donde se requiere la detección de relaciones complejas entre diferentes variables.
 
-* 3. **Extreme Learning Machine (ELM) [[66]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref66),[[67]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref67):
+3. **Extreme Learning Machine (ELM) [[68]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref68),[[69]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref69),[[70]](https://github.com/jogugil/MyRC/wiki/Bibliograf%C3%ADa#ref70):
 
 <p align="center">
      <img src="https://github.com/jogugil/MyRC/assets/15160072/43defbdd-80f1-4a68-839d-dad7656788d3" alt="Extreme Learning Machine Base" >
