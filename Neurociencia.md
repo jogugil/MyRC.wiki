@@ -216,7 +216,14 @@ Las conexiones neuronales dentro de las capas corticales y entre diferentes áre
    - Áreas visuales asociativas: Interpretación y reconocimiento de objetos visuales complejos.
 
 Estas áreas corticales dentro de cada lóbulo están interconectadas a través de una intrincada red de conexiones neuronales, permitiendo la integración de información sensorial y la realización de funciones cognitivas superiores como la memoria, el aprendizaje y la atención. La compleja organización y conectividad de la corteza cerebral aseguran un funcionamiento integrado y coordinado del cerebro en su conjunto, facilitando la adaptación a diferentes estímulos y entornos.
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/db9d2b8d-ab0a-4141-b056-1d6aca47ad70)
+![imagen]()
+
+
+<p align="center">
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/db9d2b8d-ab0a-4141-b056-1d6aca47ad70" alt="Anatomía base" >
+     <br><fcaption>Figura 2: Anatomía neuronal básica</fcaption>
+</p>
+
 **Mecanismos subyacentes a la actividad cortical, desde una perspectiva funcional**
 
 La actividad cortical es el resultado de complejas interacciones entre neuronas excitatorias e inhibitorias, así como de la modulación de neurotransmisores y neuromoduladores. La actividad neuronal en la corteza cerebral es altamente dinámica y está regulada por una variedad de factores intrínsecos y extrínsecos. Por ejemplo, la actividad sináptica excitatoria, mediada principalmente por neurotransmisores como el glutamato, desencadena potenciales de acción en neuronas postsinápticas, propagando la señal a lo largo de las redes neuronales. Al mismo tiempo, la actividad inhibitoria, mediada por neurotransmisores como el GABA, juega un papel crucial en la regulación de la excitabilidad neuronal y el control de la plasticidad sináptica. Además, la actividad cortical está modulada por sistemas neuromoduladores como la dopamina, la serotonina y la noradrenalina, que pueden modular la excitabilidad neuronal y la plasticidad sináptica a nivel global.
