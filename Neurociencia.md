@@ -20,7 +20,7 @@ El cerebro humano es altamente adaptable y plástico, capaz de reorganizarse y r
 
 El cerebro está compuesto por diversas estructuras que trabajan de manera integrada para permitir la realización de una amplia variedad de funciones. Estas estructuras incluyen los hemisferios cerebrales, el cerebelo y el tronco encefálico. Cada uno de estos componentes desempeña roles específicos que son cruciales para el funcionamiento general del sistema nervioso central (SNC).
 
-![Anatomía Base](../figs/brain_anatomia_base.png)
+![Anatomía Base]((https://github.com/user-attachments/assets/0b89fa9d-cdd6-4a03-929b-ecf9de85a107)
 _Figura 1: Anatomía Base_
 
 - **Hemisferios Cerebrales**: Divididos en izquierdo y derecho, los hemisferios cerebrales son responsables de la mayoría de las funciones cognitivas superiores, incluyendo el lenguaje, el razonamiento y la planificación. Están conectados por el cuerpo calloso, una estructura de fibras nerviosas que permite la comunicación entre ambos hemisferios.
