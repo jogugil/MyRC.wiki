@@ -82,8 +82,12 @@ Además, este conocimiento es fundamental para el diagnóstico y tratamiento de 
 En el córtex cerebral del sistema nervioso central, la neurona emerge como la unidad esencial para la comunicación neuronal. Esta célula especializada en la transmisión de señales se compone de tres componentes principales: el cuerpo celular, las dendritas y el axón. El cuerpo celular alberga el núcleo y los orgánulos necesarios para su actividad, mientras que las dendritas, ramificaciones receptivas, captan señales de otras neuronas y las dirigen hacia el cuerpo celular. Por otro lado, el axón, una prolongación larga y delgada, conduce los impulsos eléctricos generados en el cuerpo celular hacia otras neuronas o células dentro del sistema nervioso.
 
 La neurona, también reconocida como célula nerviosa, desempeña un papel indispensable en la arquitectura y el funcionamiento del sistema nervioso. Su labor principal consiste en transmitir impulsos electroquímicos a lo largo del cuerpo, coordinando y regulando diversas funciones corporales. Para comprender a fondo su importancia, resulta crucial examinar tanto su estructura como sus variados tipos de células.
+ 
+<p align="center">
+     <img src="https://github.com/user-attachments/assets/ed12d725-150d-45bf-a86a-ff856dbff85b" alt="Anatomía básica neuronal" >
+     <br><fcaption>Figura 2: Anatomía básica neuronal</fcaption>
+</p>
 
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/ed12d725-150d-45bf-a86a-ff856dbff85b)
 ## Partes Fundamentales de la Neurona
 
 ### 1. Cuerpo Celular (Soma)
@@ -129,7 +133,11 @@ Los diferentes tipos de neuronas que existen en el sistema nervioso central (SNC
 
 3. **Neuronas Unipolares y Pseudounipolares**: Estas neuronas tienen un solo proceso que se bifurca en dos ramas: una que se dirige hacia el sistema nervioso central y otra hacia la periferia del cuerpo. Son las neuronas sensitivas más abundantes y se encargan de conducir diferentes tipos de sensaciones.
 
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/71978084-b821-4acb-99c3-ede01b2a572e)
+<p align="center">
+     <img src="https://github.com/user-attachments/assets/71978084-b821-4acb-99c3-ede01b2a572e" alt="Tipos de neurona" >
+     <br><fcaption>Figura 3: Tipos de neurona</fcaption>
+</p>
+
 Existen **otras diversas formas de clasificar las neuronas**, y se pueden categorizar según varios criterios:
 
 **A. Según la transmisión del impulso nervioso:**
@@ -168,7 +176,13 @@ Existen **otras diversas formas de clasificar las neuronas**, y se pueden catego
 5. **Anaxónicas:** Sin axón definido, con múltiples dendritas.
 
 Hay que tener en cuenta que las neuronas no actúan de forma aislada, sino que se interconectan para formar **redes complejas** conocidas como **circuitos neuronales**. Estos circuitos son fundamentales para el procesamiento de la información en el sistema nervioso y están especializados en llevar a cabo una amplia variedad de funciones, desde el control del movimiento hasta la percepción sensorial, la memoria y la cognición.
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/3e0d8669-6f52-4261-8542-f8dfc643d2ee)
+ 
+<p align="center">
+     <img src="https://github.com/user-attachments/assets/3e0d8669-6f52-4261-8542-f8dfc643d2ee" alt="Circuitos neuronales" >
+     <br><fcaption>Figura 4: Circuitos neuronales</fcaption>
+</p>
+
+
 Cada circuito neuronal está diseñado para realizar una función específica, y su organización refleja las demandas funcionales del sistema nervioso. Por ejemplo, en el sistema visual, las neuronas en la corteza visual primaria están organizadas de manera altamente estructurada en mapas topográficos. Estos mapas reflejan la disposición del mundo visual y permiten la percepción visual precisa y la interpretación de estímulos visuales complejos.
 
 La formación y el refinamiento de estos circuitos neuronales dependen de una serie de factores, incluida la actividad neuronal, la plasticidad sináptica y las señales moleculares durante el desarrollo embrionario y postnatal. A lo largo de la vida, los circuitos neuronales pueden adaptarse y reorganizarse en respuesta a cambios en el entorno o a experiencias individuales, un fenómeno conocido como plasticidad neuronal.
@@ -177,7 +191,12 @@ Existen diferentes **tipos de circuitos neuronales:**
 1. **Circuitos reberberantes:** Son circuitos en los que una neurona estimula a otra, que a su vez retroalimenta a la primera, creando un bucle de retroalimentación.
 2. **Circuitos convergentes:** Múltiples neuronas convergen en una sola neurona, lo que permite integrar información de diferentes fuentes.
 3. **Circuitos divergentes:** Una neurona envía señales a múltiples neuronas, lo que permite la distribución de información a múltiples destinos.
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/d6a30edb-52a1-4393-b7ab-119e678966b1)
+
+<p align="center">
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/d6a30edb-52a1-4393-b7ab-119e678966b1" alt="Circuitos neuronales" >
+     <br><fcaption>Figura 5: Circuitos neuronales</fcaption>
+</p>
+
 Además de su función específica, los circuitos neuronales también pueden interactuar entre sí para llevar a cabo tareas complejas y coordinar funciones cognitivas superiores. Por ejemplo, en la memoria y el aprendizaje, múltiples circuitos neuronales pueden trabajar en conjunto para almacenar, recuperar y procesar información de manera eficiente.
 
 **La Corteza Cerebral y la Neurona**
@@ -187,7 +206,12 @@ Antes de adentrarnos en la relación entre las neuronas, los circuitos neuronale
 La corteza cerebral es la capa más externa y altamente desarrollada del cerebro, actuando como el centro de procesamiento de información más avanzado en el sistema nervioso central. Se encuentra rodeando los hemisferios cerebrales y es esencial para una variedad de funciones cognitivas, sensoriales y motoras. Esta región cortical es donde ocurre la mayor parte del procesamiento cognitivo complejo, como la percepción sensorial, el pensamiento abstracto, la planificación motora y la toma de decisiones. Además, la corteza cerebral juega un papel crucial en la integración de información proveniente de otras partes del cerebro y del cuerpo, permitiendo respuestas adaptativas y coordinadas a estímulos internos y externos.
 
 En ella se alberga una variedad de células nerviosas, cada una con características y funciones distintas. Entre estas células, destacan las células piramidales, que se caracterizan por su forma triangular y tienen una amplia distribución en la corteza. Estas células desempeñan un papel crucial en la transmisión de señales dentro de la corteza y en la comunicación con otras regiones del cerebro. Las células estrelladas, por otro lado, son más pequeñas y tienen múltiples ramificaciones dendríticas, contribuyendo principalmente a la integración local de señales neuronales. Las células fusiformes, por su parte, se distinguen por su forma alargada y su papel en la transmisión de señales a través de las capas corticales más profundas. Esta diversidad celular permite una variedad de funciones especializadas dentro de la corteza cerebral y es fundamental para su funcionamiento integral.
-![imagen](https://github.com/jogugil/MyRC/assets/15160072/acfff784-3b8c-4bec-b337-58ffad6204a9)
+ 
+<p align="center">
+     <img src="https://github.com/jogugil/MyRC/assets/15160072/acfff784-3b8c-4bec-b337-58ffad6204a9" alt="Corteza cerebral" >
+     <br><fcaption>Figura 6: Corteza cerebral</fcaption>
+</p>
+
 Las células neuronales en la corteza cerebral desempeñan un papel central en la generación y modulación de patrones de actividad neuronal que subyacen a funciones cognitivas y conductuales complejas. Participan en la formación y consolidación de conexiones sinápticas, permitiendo la adaptación del cerebro a nuevas experiencias y aprendizajes. Además, estas células son fundamentales para los procesos de plasticidad neuronal, que incluyen la capacidad del cerebro para reorganizarse estructural y funcionalmente en respuesta a cambios ambientales, lesiones o demandas cognitivas. La plasticidad neuronal facilitada por estas células neuronales permite la recuperación funcional después de lesiones cerebrales, así como la optimización de las habilidades cognitivas a lo largo del tiempo mediante el aprendizaje y la experiencia.
 
 La corteza cerebral exhibe una organización laminar altamente especializada, compuesta por múltiples capas con funciones distintas. Estas capas varían en densidad celular, conectividad neuronal y tipo de actividad funcional. Por ejemplo, la capa molecular, la más superficial, está compuesta principalmente por una red densa de fibras nerviosas orientadas tangencialmente, mientras que la capa granulosa externa contiene un gran número de pequeñas células piramidales y células estrelladas. A medida que nos adentramos en las capas más profundas, como la capa piramidal interna, encontramos células piramidales más grandes y de mayor tamaño, junto con una mayor concentración de fibras organizadas horizontalmente. Esta organización laminar proporciona un sustrato anatómico para la integración de señales neuronales y la realización de procesos cognitivos complejos.
@@ -219,7 +243,7 @@ Estas áreas corticales dentro de cada lóbulo están interconectadas a través 
  
 <p align="center">
      <img src="https://github.com/jogugil/MyRC/assets/15160072/db9d2b8d-ab0a-4141-b056-1d6aca47ad70" alt="Anatomía base" >
-     <br><fcaption>Figura 2: Anatomía neuronal básica</fcaption>
+     <br><fcaption>Figura 7: Anatomía neuronal básica</fcaption>
 </p>
 
 **Mecanismos subyacentes a la actividad cortical, desde una perspectiva funcional**
