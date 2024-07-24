@@ -102,11 +102,11 @@ Por otro lado, las GRU, propuestas por Cho et al. en 2014, simplificaron la arqu
 
 Las RNNs son redes neuronales que contienen ciclos en su arquitectura, permitiendo la retroalimentación de la salida de una capa a la entrada de la misma o de capas anteriores. Su principal ecuación de actualización es:
 
-$$ h_{t} = f(W_{hh}h_{t-1} + W_{xh}x_{t}) $$
+$$h_{t} = f(W_{hh}h_{t-1} + W_{xh}x_{t}) $$
 
 Donde $h_{t}$ es el estado oculto en el tiempo $t$, $x_{t}$ es la entrada en el tiempo $t$, $W_{hh}$ y $W_{xh}$ son matrices de pesos y $f$ es una función de activación.
 
-**Ejemplo de Uso**: Predicción de series temporales, reconocimiento de voz.
+Suelen utilizarse para la predicción de series temporales o el reconocimiento de voz.
 
 #### Long Short-Term Memory (LSTM)
 
@@ -125,7 +125,7 @@ $$
 
 Donde $i_{t}$ es la puerta de entrada, $f_{t}$ la puerta de olvido, $o_{t}$ la puerta de salida, $g_{t}$ la puerta de celda y $c_{t}$ es la celda de memoria en el tiempo $t $.
 
-**Ejemplo de Uso**: Traducción automática, generación de texto.
+Estas redes suelen utilizarse en la traducción automática o la generación de texto.
 
 #### Gated Recurrent Unit (GRU)
 
@@ -141,19 +141,13 @@ r_{t} = \sigma(W_{xr} x_{t} + W_{hr} h_{t-1} + b_{r})
 h_{t} = (1 - z_{t}) \odot h_{t-1} + z_{t} \odot \tilde{h}_{t}
 $$
 
-
-
 Donde $z_{t}$ es la puerta de actualización, $r_{t}$ la puerta de reinicio y $\tilde{h}_{t}$ es el estado candidato en el tiempo $t$
 
 #### Reservoir Computing (RC)
 
 El Reservoir Computing (RC) es una técnica de aprendizaje que se ha desarrollado en el contexto más amplio del aprendizaje profundo y las redes neuronales recurrentes (RNN). Su evolución histórica se puede rastrear desde los primeros trabajos en redes neuronales recurrentes hasta los avances más recientes en el procesamiento de señales neuronales.
 
-##### Orígenes en las Redes Neuronales Recurrentes (RNN)
-
-El concepto de Reservoir Computing se basa en las ideas fundamentales de las redes neuronales recurrentes (RNN), que son modelos de aprendizaje automático capaces de capturar la dinámica temporal en los datos secuenciales. Las RNN tienen conexiones retroalimentadas que les permiten mantener estados internos y procesar secuencias de datos de longitud variable.
-
-Sin embargo, las RNN tradicionales sufren de problemas de entrenamiento, como el desvanecimiento o la explosión del gradiente, que dificultan su aplicación a problemas prácticos. El Reservoir Computing surge como una solución a estos problemas al introducir una arquitectura específica que simplifica el proceso de entrenamiento y aprovecha las propiedades dinámicas de un reservorio de neuronas recurrentes.
+El concepto de Reservoir Computing se basa en las ideas fundamentales de las redes neuronales recurrentes (RNN), que son modelos de aprendizaje automático capaces de capturar la dinámica temporal en los datos secuenciales. Las RNN tienen conexiones retroalimentadas que les permiten mantener estados internos y procesar secuencias de datos de longitud variable. Sin embargo, las RNN tradicionales sufren de problemas de entrenamiento, como el desvanecimiento o la explosión del gradiente, que dificultan su aplicación a problemas prácticos. El Reservoir Computing surge como una solución a estos problemas al introducir una arquitectura específica que simplifica el proceso de entrenamiento y aprovecha las propiedades dinámicas de un reservorio de neuronas recurrentes.
 
 ##### Tipos y Arquitecturas de Reservoir Computing
 
