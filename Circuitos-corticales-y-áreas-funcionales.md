@@ -58,7 +58,7 @@
 </div>
 
 
-##Interacción entre señales EEG, circuitos corticales y regiones de la  corteza cerebral
+<h2>Interacción entre señales EEG, circuitos corticales y regiones de la  corteza cerebral</h2>
 
 <p>La relación entre los circuitos corticales y las señales EEG es intrínseca. Los patrones de ondas EEG reflejan la actividad sincronizada de redes neuronales específicas dentro de los circuitos corticales. Por ejemplo, las ondas alfa, que surgen de la actividad en la corteza occipital, indican un estado de relajación y procesamiento visual básico. En contraste, las ondas beta, que predominan en las regiones frontales, son indicativas de una mayor actividad cognitiva y procesamiento de información.
 </p>
@@ -172,12 +172,11 @@
 <p>Este enfoque no solo tiene implicaciones teóricas sino también prácticas, ya que una mejor comprensión de cómo varían los patrones EEG con la edad puede mejorar los métodos de diagnóstico y seguimiento de enfermedades neurodegenerativas. En resumen, el RC podría convertirse en una herramienta poderosa para la neurociencia y la medicina, al proporcionar insights valiosos sobre la relación entre la edad y la actividad cerebral.</p>
 </blockquote>
 
-##Selección de electrodos y patrones de EEG para distinguir entre jóvenes adultos y adultos mayores
+<h2>Selección de electrodos y patrones de EEG para distinguir entre jóvenes adultos y adultos mayores</h2>
 
 <p>Para distinguir entre jóvenes adultos y adultos mayores utilizando lecturas de EEG en reposo, es importante seleccionar electrodos que capturen las actividades cerebrales más relevantes. En reposo, el cerebro exhibe ciertos ritmos y patrones de actividad que pueden variar con la edad. Aquí hay algunos electrodos y las regiones cerebrales que podrían ser particularmente útiles para esta tarea:
 </p>
 
-###Regiones y Electrodos Clave
 
 <ul>
     <li><strong>Región Frontal</strong> (Fp1, Fp2, F3, F4, F7, F8, Fz, AFz): Las áreas frontales están asociadas con funciones ejecutivas, atención y memoria de trabajo. Con la edad, estas funciones pueden cambiar, lo que puede reflejarse en las señales EEG.</li>
