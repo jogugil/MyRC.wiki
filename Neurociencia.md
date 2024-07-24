@@ -1,9 +1,11 @@
-<p align="center">
-     <a href="https://github.com/jogugil/MyRC/wiki">
-       <!-- Enlace de vuelta al índice con una imagen, alineado a la derecha --> <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" >
+<!-- Enlace de vuelta al índice con una imagen, alineado a la derecha -->
+<p align="right">
+    <a href="https://github.com/jogugil/MyRC/wiki">
+        <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
     </a>
 </p>
 <hr class="custom-hr">
+ 
 
 ## El Cerebro
 <a name="cap:apendice_brain_region"></a>
@@ -20,8 +22,8 @@ El cerebro humano es altamente adaptable y plástico, capaz de reorganizarse y r
 
 El cerebro está compuesto por diversas estructuras que trabajan de manera integrada para permitir la realización de una amplia variedad de funciones. Estas estructuras incluyen los hemisferios cerebrales, el cerebelo y el tronco encefálico. Cada uno de estos componentes desempeña roles específicos que son cruciales para el funcionamiento general del sistema nervioso central (SNC).
 
-<p align="right">
-     <img src="https://github.com/user-attachments/assets/0b89fa9d-cdd6-4a03-929b-ecf9de85a107" alt="Home" width="26" height="26">
+<p align="center">
+     <img src="https://github.com/user-attachments/assets/0b89fa9d-cdd6-4a03-929b-ecf9de85a107" alt="Anatomía base" >
      <br><fcaption>_Figura 1: Anatomía Base_</fcaption>
 </p>
 
