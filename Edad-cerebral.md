@@ -1,3 +1,11 @@
+<!-- Enlace de vuelta al índice con una imagen, alineado a la derecha -->
+<p align="right">
+    <a href="https://github.com/jogugil/MyRC/wiki">
+        <img src="https://github.com/user-attachments/assets/a5a69b1d-cb34-484f-8bbe-5d327e7bd379" alt="Home" width="26" height="26">
+    </a>
+</p>
+<hr class="custom-hr">
+
 La conectividad cerebral es un tema de gran interés en la neurociencia, especialmente en relación con el envejecimiento.Existen difernetes investigaciones que exploran cómo y por qué la conectividad cerebral puede disminuir con la edad. La disminución de la conectividad cerebral con la edad es un fenómeno complejo influenciado por múltiples factores, incluyendo cambios estructurales y funcionales en el cerebro, así como factores externos. Las investigaciones en este campo son esenciales para desarrollar intervenciones que puedan mitigar los efectos del envejecimiento en la conectividad cerebral y, por ende, en la cognición.
 
 1. Reducción de la conectividad funcional:
