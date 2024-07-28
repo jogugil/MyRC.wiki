@@ -5,7 +5,7 @@
 </p>
 <hr class="custom-hr">
 
-La librería `eeg.py` contiene toda la funcionalidad necesaria para el tratamiento, manipulación y preprocesado de las señales EEG. Notar quedicha librería necesita,a a su vez, de un conjunto de librerías base que deben estar instaladas previamente en el sistema. Las más destacadas son:
+La librería `eeg.py` contiene toda la funcionalidad necesaria para el tratamiento, manipulación y preprocesado de las señales EEG. Notar que dicha librería necesita de un conjunto de librerías base que deben estar instaladas previamente en el sistema. Las más destacadas son:
 
 - Librerías `MNE` y `yasa` que son librerías específicas para el preprocesado de señales EEG.
 - Las librerías python  `scipy' y `sklearn` para el tratamiento y manipulación de señales digitales.
