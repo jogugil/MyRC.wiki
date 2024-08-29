@@ -30,3 +30,28 @@ En conjunto, **el uso del modelo RC-ESN no solo permite caracterizar y diferenci
 **El desarrollo del framework abre varias líneas de investigación futuras**. Es necesario estudiar el impacto de la reducción de dimensionalidad en los estados internos para determinar su influencia en la precisión y eficiencia de los modelos. Además, es esencial identificar la representación interna más adecuada para cada problema, los canales de EEG que muestran mayor deterioro cognitivo con la edad, y los modelos de aprendizaje automático que mejor detectan las diferencias entre grupos. Optimizar estos aspectos podría mejorar la efectividad de las técnicas en entornos de rehabilitación cognitiva. Futuras investigaciones deben centrarse en optimizar los modelos, explorar sus aplicaciones en rehabilitación y envejecimiento, evaluar técnicas de reducción de dimensionalidad e identificar los mejores enfoques de aprendizaje automático, áreas prometedoras para avances en neurociencia y computación.
 
 Aunque el uso del modelo RC-ESN tiene ventajas, presenta un aspecto negativo: la variabilidad en los puntos de aleatoriedad, tanto en la inicialización de los pesos internos del RC-ESN como en los modelos de aprendizaje automático utilizados para la clasificación o agrupación de los estados del RC-ESN. Esta variabilidad puede dificultar el logro de los objetivos propuestos. Para mitigar este problema, se pueden aplicar dos alternativas:
+
+## 1. Configuración adecuada de los hiperparámetros:
+
+### a. Densidad de la matriz de pesos internos (Internal Weight Matrix Density). Controla el número de conexiones no nulas dentro del reservorio.
+
+La densidad afecta la estructura de la red interna. Una baja densidad introduce más aleatoriedad en la dinámica del reservorio, mientras que una alta densidad puede crear patrones más predecibles.
+
+### b. Escala de los pesos internos (Spectral Radius): Es el valor máximo del radio espectral (el valor absoluto del mayor autovalor) de la matriz de pesos internos. Controla la estabilidad de las dinámicas del reservorio.
+
+Un radio espectral cercano a 1 mantiene el equilibrio entre dinámicas caóticas y estables. Valores mayores tienden a amplificar la aleatoriedad en las transiciones de estados, afectando la memoria y capacidad de predicción.
+
+### c. Distribución de los pesos internos (Distribution of Internal Weights): Define cómo se distribuyen los valores de los pesos internos, normalmente siguiendo distribuciones como la normal, uniforme, o incluso distribuciones específicas como la binomial.
+
+La elección de la distribución afecta directamente la variabilidad de los pesos. Por ejemplo, una distribución normal centrada en cero genera pesos positivos y negativos balanceados, lo que añade un nivel de simetría y aleatoriedad a la red.
+
+### d. Escala de los pesos de entrada (Input Scaling): Ajusta la magnitud de los pesos de la capa de entrada, escalando el impacto de los inputs en los nodos del reservorio.
+Un escalado mayor puede aumentar la aleatoriedad en las respuestas de los nodos del reservorio, mientras que un escalado menor puede suavizar las dinámicas, haciendo al sistema menos sensible a las entradas.
+
+### e. Bias de los nodos del reservorio: Es un término adicional agregado a los estados de los nodos que puede ser aleatorio o fijo.
+
+Introducir un bias aleatorio a cada nodo del reservorio puede modificar las dinámicas internas, agregando una capa adicional de complejidad y variabilidad en la respuesta de la red.
+
+### f. Distribución y rango de los pesos de entrada: Una distribución aleatoria, como la normal o uniforme, con un rango amplio, aumentará la diversidad de influencias iniciales en los nodos del reservorio.
+
+Estos hiperparámetros deben ser cuidadosamente ajustados para balancear la complejidad y la capacidad de generalización del modelo.
