@@ -55,3 +55,7 @@ Introducir un bias aleatorio a cada nodo del reservorio puede modificar las din�
 ### f. Distribución y rango de los pesos de entrada: Una distribución aleatoria, como la normal o uniforme, con un rango amplio, aumentará la diversidad de influencias iniciales en los nodos del reservorio.
 
 Estos hiperparámetros deben ser cuidadosamente ajustados para balancear la complejidad y la capacidad de generalización del modelo.
+
+## 2. Fijar la semilla de alestoriedad tanto en operaciones como en el uso de tensores. O por contra, se podría realiza un estudio de diferentes ejecuciones buscando la mejor inicialización tanto para lls pesos de la capabinterna como de entrada.
+
+Otra estrategía sería utilizar mecanismos como algoritlos geneticos para lanoptimozación de la inicialización de losnpesos y los valores de los hiperparámetros y así una estructura la la dinámica interna del RC-ESN óptima.
