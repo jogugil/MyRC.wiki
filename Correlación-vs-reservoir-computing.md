@@ -8,7 +8,7 @@
 
 # ¿Qué es una relación Funcional?
 
-Una relación funcional en el contexto de la neurociencia, y más específicamente en estudios con interfaces cerebro-computadora (BCI), se refiere a la manera en que diferentes regiones del cerebro interactúan y se coordinan para realizar funciones específicas. Estas relaciones funcionales se basan en la sincronización o el acoplamiento de la actividad neuronal entre diferentes áreas del cerebro, indicando que estas regiones están trabajando juntas para realizar una tarea o función determinada.
+Una relación funcional en el contexto de la neurociencia, y más específicamente en estudios con interfaces cerebro-computadora (BCI), se refiere a la manera en que diferentes regiones del cerebro interactúan y se coordinan para realizar funciones específicas. Estas relaciones funcionales se basan en la sincronización, coherencia o el acoplamiento de la actividad neuronal entre diferentes áreas del cerebro, indicando que estas regiones están trabajando juntas para realizar una tarea o función determinada.
 
 Una relación funcional se puede determinar mediante diferentes caracteristicas:
 
@@ -18,11 +18,14 @@ Una relación funcional se puede determinar mediante diferentes caracteristicas:
 
 - **Conectividad Funcional**: Este término más amplio abarca todas las formas de interacciones funcionales entre regiones cerebrales. Puede ser evaluado a través de diferentes técnicas de análisis, incluyendo la correlación y la covarianza, así como métodos más complejos como la correlación cruzada, la coherencia espectral, y la descomposición en modos independientes (ICA).
 
-Existen difrentes métodos o métricas para determinar esta elacion funcional:
+Existen diferentes métodos o métricas para determinar esta relacion funcional:
 
 - **Correlación**: Como se mencionó anteriormente, la correlación mide la relación lineal entre dos señales de electrodos. Una alta correlación sugiere que las regiones cerebrales asociadas están sincronizadas.
+
 - **Covarianza**: Aunque más dependiente de la escala de las señales, la covarianza también puede indicar cómo varían conjuntamente las señales de los electrodos.
+
 - **Coherencia**: Analiza la relación entre dos señales en el dominio de la frecuencia, proporcionando información sobre la sincronización en bandas de frecuencia específicas.
+
 - **Análisis de Granger**: Evalúa la causalidad temporal entre dos señales, indicando si la actividad en una región cerebral puede predecir la actividad en otra.
 
 ## Ejemplos de Relaciones Funcionales
@@ -38,29 +41,47 @@ Existen difrentes métodos o métricas para determinar esta elacion funcional:
 Entender las relaciones funcionales es crucial para varios campos:
 
 - **Neurociencia cognitiva**: Para comprender cómo diferentes partes del cerebro colaboran para realizar funciones complejas como la memoria, la percepción y la toma de decisiones.
+
 - **Medicina**: Para identificar disfunciones en la conectividad funcional en condiciones neurológicas y psiquiátricas, como la esquizofrenia, el Alzheimer y los trastornos del espectro autista.
+
 - **BCI**: Para mejorar el diseño de sistemas que interpretan señales cerebrales y permiten el control de dispositivos externos, facilitando la comunicación y el control para personas con discapacidades.
  
 # ¿Estudio de la Correlación vs Covarianza entre Electrodos en un BCI?
 
 La correlación y la covarianza entre electrodos en un BCI (Brain-Computer Interface) son dos medidas estadísticas relacionadas pero distintas que pueden proporcionar información sobre la interconexión y la actividad entre regiones neuronales. Veamos cada una de ellas y qué tipo de información pueden ofrecer:
 
-- **Correlación entre Electrodos**: La correlación mide la relación lineal entre dos señales. Es decir, comprueba la existencia de una conexiones funcional entre las diferentes regiones de estudio. Además, nos indica si existe una sincronización/desincronización entre dichas regiones. Es una medida adimensional que varía entre -1 y 1, donde:
+- **Correlación entre Electrodos**: La correlación mide la relación lineal entre dos señales. Es decir, comprueba la existencia de una conexiones funcional entre las diferentes regiones de estudio. Además, nos indica si existe una sincronización/desincronización entre dichas regiones. Por tanto, la correlación nos está indicando al relaciones estructurales entre las diferentes zonas cerebrales y la existencia de redes neuronales internas. Cada ren neuronal o relación estructural esta asociada a una función neuronal o varias. Es una medida adimensional que varía entre -1 y 1, donde:
 
-  - **1** indica una correlación perfecta positiva (cuando una señal aumenta, la otra también aumenta). Una alta correlación positiva entre dos electrodos sugiere que las regiones cerebrales correspondientes están sincronizadas o tienen una actividad similar. Esto puede indicar una conexión funcional entre estas regiones.
-  - **-1** indica una correlación perfecta negativa (cuando una señal aumenta, la otra disminuye). Una correlación negativa puede sugerir que las dos regiones están funcionando de manera antagónica o desincronizada.
+  - **1** Una correlación perfecta positiva indica que cuando una señal aumenta, la otra también lo hace en la misma proporción. Una alta correlación positiva entre dos electrodos sugiere que las regiones cerebrales correspondientes están sincronizadas o presentan una actividad similar. Esto puede reflejar una conexión estructural subyacente, lo que sugiere que estas regiones participan conjuntamente en una o varias funciones neuronales, facilitando la circulación y ejecución de procesos funcionales en el cerebro. Es importante considerar que esta relación puede ser directa, es decir, ambas regiones se activan simultáneamente en respuesta a un mismo evento. Alternativamente, la relación puede ser causal, en la que la activación de una región desencadena la posterior activación de otra región con la que está conectada.
+
+
+  - **-1** Una correlación perfecta negativa indica que cuando una señal aumenta, la otra disminuye de manera proporcional. En el contexto de la actividad cerebral, una correlación negativa sugiere que las dos regiones involucradas están funcionando de manera antagónica o desincronizada. Esto podría significar varias cosas:
+
+1. **Inhibición mutua**: Una región cerebral podría estar inhibiendo la actividad de la otra. Por ejemplo, si una región está activa, podría estar suprimiendo o regulando la actividad de la otra, lo que refleja una interacción funcional antagonista entre ambas.
+
+2. **Diferentes roles funcionales**: Las dos regiones podrían estar involucradas en funciones opuestas o complementarias. Mientras una región se activa para realizar una función específica, la otra podría desactivarse para permitir el enfoque en la primera tarea, lo que indicaría que no necesitan estar activas simultáneamente.
+
+3. **Desincronización**: La correlación negativa también puede reflejar que las dos regiones no están sincronizadas en sus actividades neuronales. Esto podría ser normal en algunos casos (cuando cada región procesa diferentes tipos de información o participa en tareas separadas), o podría señalar una disfunción si la sincronización es necesaria para una tarea particular.
+
+4. **Control de equilibrio**: En ciertos procesos neuronales, la correlación negativa puede ser una forma de control del equilibrio entre la activación y la inhibición en el cerebro, ayudando a mantener un funcionamiento regulado y evitando una sobrecarga de actividad en ciertas áreas.
+
+
   - **0** indica que no hay una relación lineal entre las señales. Una correlación cercana a cero indica que no hay una relación lineal clara entre las señales de los dos electrodos.
 
 - **Covarianza entre Electrodos**: La covarianza mide cómo varían juntas dos señales. Es una medida de magnitud que puede tomar cualquier valor real y no está normalizada como la correlación. Si existe relación significativa entre las señales de los dos electrodos (**Variación conjunta**) puede darse una covarianza positiva (las señales tienden a aumentar juntas) que  refleja conexiones entre las regiones cerebrales, pero no necesariamente una conexión funcional directa. Mientras que una covarianza negativa indica que una señal tiende a aumentar cuando la otra disminuye. 
-En este estudio debemos tener en cuenta la influencia de la escala de las señales. Señales con mayores magnitudes pueden mostrar una mayor covarianza incluso si la relación no es fuerte. Y por tanto, darnos información erronea, no necesariamente indica una relación lineal fuerte.
+En este estudio debemos tener en cuenta la influencia de la escala de las señales. Señales con mayores magnitudes pueden mostrar una mayor covarianza incluso si la relación no es fuerte. Y por tanto, darnos información errónea, no necesariamente indica una relación lineal fuerte. Esto es importante. La covarianza está influenciada por la magnitud de las señales, lo que puede generar una mayor covarianza si las señales tienen una amplitud elevada, incluso si la relación no es fuerte. Esto puede llevar a interpretaciones equivocadas, ya que una alta covarianza no implica necesariamente una relación lineal fuerte o significativa.
 
-Teniendo en cuenta lo anterior, podeos utilizar la **Correlación** cuando queramos verificar la fuerza y la dirección de la relación lineal entre las señales de dos electrodos, independiente de la escala de las señales. Mientras que usariamos la **Covarianza** para identificar variaciones conjuntas sin normalizar las señales, pero es menos intuitiva para interpretar relaciones directas entre señales de diferente escala.
+Teniendo en cuenta lo anterior, podeos utilizar la **Correlación** cuando queramos verificar la fuerza y la dirección de la relación lineal entre las señales de dos electrodos, independiente de la escala de las señales. Mientras que usaríamos la **Covarianza** para identificar variaciones conjuntas sin normalizar las señales, pero es menos intuitiva para interpretar relaciones directas entre señales de diferente escala.
 
 # ¿Por qué usar un procesamiento de señales EEG mediante Reservoir Computing y no quedarnos sólo con el estudio de Correlación & covarianza?
 
 El estudio de la correlación y, por ende, de la relación funcional entre señales EEG y el procesamiento de señales EEG mediante un modelo de reservoir computing (RC) son dos enfoques distintos que sirven para diferentes propósitos y tienen metodologías diferentes. 
 
-El estudio de correlación y relación funcional se centra en entender las conexiones entre regiones cerebrales, proporcionando una visión de la arquitectura funcional del cerebro. Por otro lado, el procesamiento de señales EEG mediante reservoir computing se orienta a aplicaciones prácticas, usando técnicas avanzadas de aprendizaje automático para interpretar y usar las señales EEG en tareas específicas. Ambas metodologías son complementarias y pueden ser usadas juntas para obtener una comprensión más completa y aplicar esta comprensión de manera efectiva en aplicaciones prácticas.
+El estudio de la correlación y la relación funcional entre regiones cerebrales se centra en entender cómo se conectan y comunican diferentes áreas del cerebro, proporcionando una visión integral de la arquitectura funcional del cerebro. Este enfoque permite identificar patrones de actividad sincrónica o antagónica entre regiones, lo que puede revelar conexiones estructurales y funcionales significativas.
+
+Por otro lado, el procesamiento de señales EEG mediante Reservoir Computing (RC) se orienta hacia aplicaciones prácticas específicas. RC utiliza técnicas avanzadas de aprendizaje automático para interpretar las señales EEG y aplicarlas en tareas concretas, como la predicción de estados cognitivos o el control de interfaces cerebrales.
+
+Ambas metodologías son complementarias. El análisis de correlaciones y relaciones funcionales ofrece una base teórica para entender las conexiones cerebrales, mientras que RC aplica este conocimiento para resolver problemas prácticos y desarrollar aplicaciones innovadoras. Usadas en conjunto, estas metodologías proporcionan una comprensión más completa del funcionamiento cerebral y permiten aplicar esta comprensión de manera efectiva en aplicaciones prácticas.
 
 ## Estudio comparativo
 
