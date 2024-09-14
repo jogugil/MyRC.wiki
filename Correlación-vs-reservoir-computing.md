@@ -57,13 +57,13 @@ La correlación y la covarianza entre electrodos en un BCI (Brain-Computer Inter
 
   - **-1** Una correlación perfecta negativa indica que cuando una señal aumenta, la otra disminuye de manera proporcional. En el contexto de la actividad cerebral, una correlación negativa sugiere que las dos regiones involucradas están funcionando de manera antagónica o desincronizada. Esto podría significar varias cosas:
 
-1. **Inhibición mutua**: Una región cerebral podría estar inhibiendo la actividad de la otra. Por ejemplo, si una región está activa, podría estar suprimiendo o regulando la actividad de la otra, lo que refleja una interacción funcional antagonista entre ambas.
+       * 1. **Inhibición mutua**: Una región cerebral podría estar inhibiendo la actividad de la otra. Por ejemplo, si una región está activa, podría estar suprimiendo o regulando la actividad de la otra, lo que refleja una interacción funcional antagonista entre ambas.
 
-2. **Diferentes roles funcionales**: Las dos regiones podrían estar involucradas en funciones opuestas o complementarias. Mientras una región se activa para realizar una función específica, la otra podría desactivarse para permitir el enfoque en la primera tarea, lo que indicaría que no necesitan estar activas simultáneamente.
+       * 2. **Diferentes roles funcionales**: Las dos regiones podrían estar involucradas en funciones opuestas o complementarias. Mientras una región se activa para realizar una función específica, la otra podría desactivarse para permitir el enfoque en la primera tarea, lo que indicaría que no necesitan estar activas simultáneamente.
 
-3. **Desincronización**: La correlación negativa también puede reflejar que las dos regiones no están sincronizadas en sus actividades neuronales. Esto podría ser normal en algunos casos (cuando cada región procesa diferentes tipos de información o participa en tareas separadas), o podría señalar una disfunción si la sincronización es necesaria para una tarea particular.
+       * 3. **Desincronización**: La correlación negativa también puede reflejar que las dos regiones no están sincronizadas en sus actividades neuronales. Esto podría ser normal en algunos casos (cuando cada región procesa diferentes tipos de información o participa en tareas separadas), o podría señalar una disfunción si la sincronización es necesaria para una tarea particular.
 
-4. **Control de equilibrio**: En ciertos procesos neuronales, la correlación negativa puede ser una forma de control del equilibrio entre la activación y la inhibición en el cerebro, ayudando a mantener un funcionamiento regulado y evitando una sobrecarga de actividad en ciertas áreas.
+       * 4. **Control de equilibrio**: En ciertos procesos neuronales, la correlación negativa puede ser una forma de control del equilibrio entre la activación y la inhibición en el cerebro, ayudando a mantener un funcionamiento regulado y evitando una sobrecarga de actividad en ciertas áreas.
 
 
   - **0** indica que no hay una relación lineal entre las señales. Una correlación cercana a cero indica que no hay una relación lineal clara entre las señales de los dos electrodos.
